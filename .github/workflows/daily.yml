@@ -1,0 +1,46 @@
+name: daily-job-check
+
+on:
+  schedule:
+    - cron: "0 0 * * *"      # 00:00 UTC = 08:00 Singapore time
+  workflow_dispatch:          # lets you start it by hand
+
+permissions:
+  contents: write             # save state/seen.json back to the repo
+  issues: write               # post the daily digest as an issue
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - run: pip install -r requirements.txt
+      - run: python -m playwright install --with-deps chromium
+
+      - name: Check careers pages and post the digest
+        run: python checker.py
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: output-and-debug
+          path: |
+            output/
+            debug/
+          if-no-files-found: ignore
+
+      - name: Remember which jobs were already reported
+        run: |
+          git config user.name "job-watcher"
+          git config user.email "job-watcher@users.noreply.github.com"
+          git add state/seen.json
+          git diff --cached --quiet || (git commit -m "update seen jobs" && git push)
