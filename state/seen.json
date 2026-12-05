@@ -1,0 +1,4322 @@
+{
+ "health": {
+  "ABBYY": {
+   "fails": 0,
+   "last_ok": "2026-12-05",
+   "raw": 30
+  },
+  "AMD": {
+   "fails": 0,
+   "last_ok": "2026-12-05",
+   "raw": 1
+  },
+  "AWS": {
+   "fails": 0,
+   "last_ok": "2026-12-05",
+   "raw": 121
+  },
+  "Accenture": {
+   "fails": 1,
+   "last_ok": null,
+   "raw": 0
+  },
+  "Acronis": {
+   "fails": 0,
+   "last_ok": "2026-12-05",
+   "raw": 13
+  },
+  "Adyen": {
+   "fails": 0,
+   "last_ok": "2026-12-05",
+   "raw": 5
+  },
+  "Airwallex": {
+   "fails": 0,
+   "last_ok": "2026-12-05",
+   "raw": 12
+  },
+  "AlphaSense": {
+   "fails": 0,
+   "last_ok": "2026-12-05",
+   "raw": 166
+  },
+  "Alteryx": {
+   "fails": 0,
+   "last_ok": "2026-12-05",
+   "raw": 1
+  },
+  "Anthropic": {
+   "fails": 0,
+   "last_ok": "2026-12-05",
+   "raw": 11
+  },
+  "Apple": {
+   "fails": 0,
+   "last_ok": "2026-12-05",
+   "raw": 15
+  },
+  "Arista": {
+   "fails": 1,
+   "last_ok": null,
+   "raw": 0
+  },
+  "Autodesk": {
+   "fails": 0,
+   "last_ok": "2026-12-05",
+   "raw": 19
+  },
+  "AvePoint": {
+   "fails": 0,
+   "last_ok": "2026-12-05",
+   "raw": 10
+  },
+  "Brandwatch": {
+   "fails": 0,
+   "last_ok": "2026-12-05",
+   "raw": 1
+  },
+  "Broadcom": {
+   "fails": 1,
+   "last_ok": null,
+   "raw": 0
+  },
+  "ByteDance": {
+   "fails": 1,
+   "last_ok": null,
+   "raw": 0
+  },
+  "Check Point": {
+   "fails": 1,
+   "last_ok": null,
+   "raw": 0
+  },
+  "Cisco": {
+   "fails": 0,
+   "last_ok": "2026-12-05",
+   "raw": 80
+  },
+  "Cloudera": {
+   "fails": 0,
+   "last_ok": "2026-12-05",
+   "raw": 5
+  },
+  "Cloudflare": {
+   "fails": 0,
+   "last_ok": "2026-12-05",
+   "raw": 539
+  },
+  "Cognizant": {
+   "fails": 0,
+   "last_ok": "2026-12-05",
+   "raw": 48
+  },
+  "Cohesity": {
+   "fails": 1,
+   "last_ok": null,
+   "raw": 0
+  },
+  "Couchbase": {
+   "fails": 1,
+   "last_ok": null,
+   "raw": 0
+  },
+  "Criteo": {
+   "fails": 0,
+   "last_ok": "2026-12-05",
+   "raw": 3
+  },
+  "CrowdStrike": {
+   "fails": 0,
+   "last_ok": "2026-12-05",
+   "raw": 9
+  },
+  "Cursor": {
+   "fails": 1,
+   "last_ok": null,
+   "raw": 0
+  },
+  "DXC": {
+   "fails": 1,
+   "last_ok": null,
+   "raw": 0
+  },
+  "Databricks": {
+   "fails": 0,
+   "last_ok": "2026-12-05",
+   "raw": 17
+  },
+  "Datadog": {
+   "fails": 0,
+   "last_ok": "2026-12-05",
+   "raw": 13
+  },
+  "Deel": {
+   "fails": 0,
+   "last_ok": "2026-12-05",
+   "raw": 1
+  },
+  "Dell": {
+   "fails": 0,
+   "last_ok": "2026-12-05",
+   "raw": 33
+  },
+  "DevRev": {
+   "fails": 1,
+   "last_ok": null,
+   "raw": 0
+  },
+  "DocuSign": {
+   "fails": 0,
+   "last_ok": "2026-12-05",
+   "raw": 160
+  },
+  "Dynatrace": {
+   "fails": 0,
+   "last_ok": "2026-12-05",
+   "raw": 88
+  },
+  "ElevenLabs": {
+   "fails": 0,
+   "last_ok": "2026-12-05",
+   "raw": 1
+  },
+  "Ensign": {
+   "fails": 1,
+   "last_ok": null,
+   "raw": 0
+  },
+  "Equinix": {
+   "fails": 0,
+   "last_ok": "2026-12-05",
+   "raw": 3
+  },
+  "Everpure": {
+   "fails": 0,
+   "last_ok": "2026-12-05",
+   "raw": 438
+  },
+  "ExpressVPN": {
+   "fails": 1,
+   "last_ok": null,
+   "raw": 0
+  },
+  "Finastra": {
+   "fails": 1,
+   "last_ok": null,
+   "raw": 0
+  },
+  "Firmable": {
+   "fails": 0,
+   "last_ok": "2026-12-05",
+   "raw": 9
+  },
+  "Fortinet": {
+   "fails": 0,
+   "last_ok": "2026-12-05",
+   "raw": 2
+  },
+  "Gartner": {
+   "fails": 0,
+   "last_ok": "2026-12-05",
+   "raw": 14
+  },
+  "Gong": {
+   "fails": 0,
+   "last_ok": "2026-12-05",
+   "raw": 76
+  },
+  "Google": {
+   "fails": 0,
+   "last_ok": "2026-12-05",
+   "raw": 21
+  },
+  "HP": {
+   "fails": 0,
+   "last_ok": "2026-12-05",
+   "raw": 3
+  },
+  "HPE": {
+   "fails": 0,
+   "last_ok": "2026-12-05",
+   "raw": 84
+  },
+  "Hitachi Solutions": {
+   "fails": 1,
+   "last_ok": null,
+   "raw": 0
+  },
+  "HubSpot": {
+   "fails": 0,
+   "last_ok": "2026-12-05",
+   "raw": 71
+  },
+  "IBM": {
+   "fails": 0,
+   "last_ok": "2026-12-05",
+   "raw": 33
+  },
+  "Infor": {
+   "fails": 0,
+   "last_ok": "2026-12-05",
+   "raw": 13
+  },
+  "Intel": {
+   "fails": 1,
+   "last_ok": null,
+   "raw": 0
+  },
+  "Kong": {
+   "fails": 0,
+   "last_ok": "2026-12-05",
+   "raw": 120
+  },
+  "Kpler": {
+   "fails": 0,
+   "last_ok": "2026-12-05",
+   "raw": 97
+  },
+  "Meta": {
+   "fails": 0,
+   "last_ok": "2026-12-05",
+   "raw": 11
+  },
+  "Microsoft": {
+   "fails": 0,
+   "last_ok": "2026-12-05",
+   "raw": 12
+  },
+  "Mistral": {
+   "fails": 0,
+   "last_ok": "2026-12-05",
+   "raw": 288
+  },
+  "MongoDB": {
+   "fails": 0,
+   "last_ok": "2026-12-05",
+   "raw": 10
+  },
+  "NiCE": {
+   "fails": 0,
+   "last_ok": "2026-12-05",
+   "raw": 2
+  },
+  "Nutanix": {
+   "fails": 1,
+   "last_ok": null,
+   "raw": 0
+  },
+  "Okta": {
+   "fails": 0,
+   "last_ok": "2026-12-05",
+   "raw": 8
+  },
+  "OpenAI": {
+   "fails": 0,
+   "last_ok": "2026-12-05",
+   "raw": 41
+  },
+  "Oracle": {
+   "fails": 0,
+   "last_ok": "2026-12-05",
+   "raw": 3
+  },
+  "Palo Alto Networks": {
+   "fails": 0,
+   "last_ok": "2026-12-05",
+   "raw": 31
+  },
+  "Postman": {
+   "fails": 0,
+   "last_ok": "2026-12-05",
+   "raw": 49
+  },
+  "Red Hat": {
+   "fails": 1,
+   "last_ok": null,
+   "raw": 0
+  },
+  "Redis": {
+   "fails": 0,
+   "last_ok": "2026-12-05",
+   "raw": 3
+  },
+  "Revolut": {
+   "fails": 0,
+   "last_ok": "2026-12-05",
+   "raw": 7
+  },
+  "SAP": {
+   "fails": 0,
+   "last_ok": "2026-12-05",
+   "raw": 104
+  },
+  "SAS": {
+   "fails": 1,
+   "last_ok": null,
+   "raw": 0
+  },
+  "Salesforce": {
+   "fails": 1,
+   "last_ok": null,
+   "raw": 0
+  },
+  "Sensata Technologies": {
+   "fails": 0,
+   "last_ok": "2026-12-05",
+   "raw": 1
+  },
+  "SentinelOne": {
+   "fails": 0,
+   "last_ok": "2026-12-05",
+   "raw": 8
+  },
+  "ServiceNow": {
+   "fails": 0,
+   "last_ok": "2026-12-05",
+   "raw": 32
+  },
+  "Silverfort": {
+   "fails": 0,
+   "last_ok": "2026-12-05",
+   "raw": 31
+  },
+  "Snowflake": {
+   "fails": 0,
+   "last_ok": "2026-12-05",
+   "raw": 72
+  },
+  "Stripe": {
+   "fails": 0,
+   "last_ok": "2026-12-05",
+   "raw": 115
+  },
+  "TD SYNNEX": {
+   "fails": 0,
+   "last_ok": "2026-12-05",
+   "raw": 23
+  },
+  "Twilio": {
+   "fails": 0,
+   "last_ok": "2026-12-05",
+   "raw": 10
+  },
+  "Veeam": {
+   "fails": 0,
+   "last_ok": "2026-12-05",
+   "raw": 12
+  },
+  "Verkada": {
+   "fails": 0,
+   "last_ok": "2026-12-05",
+   "raw": 342
+  },
+  "Visa": {
+   "fails": 0,
+   "last_ok": "2026-12-05",
+   "raw": 4
+  },
+  "Wise": {
+   "fails": 0,
+   "last_ok": "2026-12-05",
+   "raw": 18
+  },
+  "Wiz": {
+   "fails": 0,
+   "last_ok": "2026-12-05",
+   "raw": 4
+  },
+  "Workday": {
+   "fails": 0,
+   "last_ok": "2026-12-05",
+   "raw": 8
+  },
+  "Zendesk": {
+   "fails": 0,
+   "last_ok": "2026-12-05",
+   "raw": 16
+  },
+  "Zscaler": {
+   "fails": 0,
+   "last_ok": "2026-12-05",
+   "raw": 8
+  }
+ },
+ "seen": {
+  "ABBYY": {
+   "https://job-boards.eu.greenhouse.io/abbyy/jobs/5047646101": {
+    "d": "2026-12-05",
+    "t": "Product Owner"
+   },
+   "https://job-boards.eu.greenhouse.io/abbyy/jobs/5055294101": {
+    "d": "2026-12-05",
+    "t": "Sr. Manager, Revenue Integrity"
+   }
+  },
+  "AMD": {},
+  "AWS": {
+   "10451334": {
+    "d": "2026-12-05",
+    "t": "Sr. Database Sales Specialist, ASEAN, AWS, Data and Database Team"
+   },
+   "10474850": {
+    "d": "2026-12-05",
+    "t": "Strategic GTM Specialist, APJC Strategic GTM"
+   },
+   "10486991": {
+    "d": "2026-12-05",
+    "t": "Solutions Architect, APJ Early Career Talent"
+   },
+   "10500993": {
+    "d": "2026-12-05",
+    "t": "Technical Account Manager, ES \u2013 APJC-ASEAN"
+   },
+   "10523290": {
+    "d": "2026-12-05",
+    "t": "Security Solution Architect, APJC Customer Security, APJC Customer Security"
+   },
+   "10523294": {
+    "d": "2026-12-05",
+    "t": "Associate Security Solution Architect, APJC Customer Security, APJC Customer Security"
+   },
+   "10523351": {
+    "d": "2026-12-05",
+    "t": "Senior Technical Account Manager, ES \u2013 APJC-ASEAN"
+   },
+   "10538224": {
+    "d": "2026-12-05",
+    "t": "Senior Security Solution Architect, APJC Customer Security, APJC Customer Security"
+   },
+   "10538435": {
+    "d": "2026-12-05",
+    "t": "Senior Partner Account Manager, Singapore Public Sector , ASEAN Partner and Specialist Organisation "
+   },
+   "10548624": {
+    "d": "2026-12-05",
+    "t": "Senior Financial Analyst, Startup Sales - AWS APJC Finance"
+   },
+   "10553199": {
+    "d": "2026-12-05",
+    "t": "Associate Solutions Architect, Startup, APJ ECT SA"
+   },
+   "10569357": {
+    "d": "2026-12-05",
+    "t": "APJ Customer Success Manager, Supply Chain, Applied AI Solutions Decisions GTM"
+   },
+   "10570278": {
+    "d": "2026-12-05",
+    "t": "Principal Security Solutions Architect, FSI Security and Compliance  APJ , FSI Security and Compliance "
+   },
+   "10576381": {
+    "d": "2026-12-05",
+    "t": "Senior AI Specialist Solutions Architect, AWS"
+   },
+   "10578161": {
+    "d": "2026-12-05",
+    "t": "Sr Product Manager, Technical, AWS Forward Deployed Engineering (FDE)"
+   },
+   "10578997": {
+    "d": "2026-12-05",
+    "t": "Sr Forward Deployed Engineer, AWS Forward Deployed Engineering"
+   },
+   "10584792": {
+    "d": "2026-12-05",
+    "t": "Sr Forward Deployed Engineer, AWS Forward Deployed Engineering"
+   },
+   "10584793": {
+    "d": "2026-12-05",
+    "t": "Forward Deployed Engineer, AWS Forward Deployed Engineering"
+   },
+   "10588323": {
+    "d": "2026-12-05",
+    "t": "Sales Account Manager, Amazon Ads, SEA"
+   },
+   "10589523": {
+    "d": "2026-12-05",
+    "t": "Field Engineer Intern, Fielding Engineering"
+   },
+   "10593523": {
+    "d": "2026-12-05",
+    "t": "Assurance Solutions Architect, AWS Security Assurance Services "
+   },
+   "10597743": {
+    "d": "2026-12-05",
+    "t": "Senior Partner Solutions Architect, Co-Sell and AI , APJ Partner Core Technology"
+   },
+   "10598809": {
+    "d": "2026-12-05",
+    "t": "Business Development Manager (Distribution Partnerships), Amazon Fuse and MBD "
+   },
+   "10606812": {
+    "d": "2026-12-05",
+    "t": "Snr AI Strategist, Generative AI Innovation Center, Quick Deployment Engineering - QDE"
+   },
+   "10609068": {
+    "d": "2026-12-05",
+    "t": "Principal Business Development Manager, FSI DNB"
+   },
+   "10614071": {
+    "d": "2026-12-05",
+    "t": "Singapore Strategic Partner Development Manager, ASEAN AWS Partner Organization (APO)"
+   },
+   "10618548": {
+    "d": "2026-12-05",
+    "t": "Principal Account Manager"
+   },
+   "10618664": {
+    "d": "2026-12-05",
+    "t": "Technical Account Manager, ES \u2013 APJC-ASEAN"
+   },
+   "10619406": {
+    "d": "2026-12-05",
+    "t": "Senior Customer Success Specialist, Amazon Connect "
+   },
+   "10620678": {
+    "d": "2026-12-05",
+    "t": "APJ GTM Business Development Manager, APJ Go-to-Market (GTM)"
+   }
+  },
+  "Acronis": {
+   "https://www.acronis.com/en/careers/job/r-101272/": {
+    "d": "2026-12-05",
+    "t": "Cloud Sales Representative"
+   },
+   "https://www.acronis.com/en/careers/job/r-101357/": {
+    "d": "2026-12-05",
+    "t": "Senior Product Manager (Backup & Data Protection)"
+   }
+  },
+  "Adyen": {},
+  "Airwallex": {
+   "https://careers.airwallex.com/job/0176529c-bc86-478f-8af1-88c5ad2baa88/manager-sales-development-sme-growth/": {
+    "d": "2026-12-05",
+    "t": "Manager, Sales Development, SME & Growth"
+   },
+   "https://careers.airwallex.com/job/051e74b8-d4a3-4563-a6f0-e64829843d24/account-executive-sme-growth/": {
+    "d": "2026-12-05",
+    "t": "Account Executive, SME & Growth"
+   },
+   "https://careers.airwallex.com/job/0b58bb77-43ca-4d1e-b638-eb400a8fc914/sales-development-representative-mid-market/": {
+    "d": "2026-12-05",
+    "t": "Sales Development Representative, Mid-Market"
+   },
+   "https://careers.airwallex.com/job/59da3339-15fe-4a78-9541-e2bf340bc2bc/account-executive-enterprise/": {
+    "d": "2026-12-05",
+    "t": "Account Executive, Enterprise"
+   },
+   "https://careers.airwallex.com/job/843e9be9-acf4-4fc9-a004-d8ec4e923073/account-executive-payments-billing/": {
+    "d": "2026-12-05",
+    "t": "Account Executive, Payments & Billing"
+   },
+   "https://careers.airwallex.com/job/947c82d4-e8e4-4701-b45c-8bbf84532f95/account-manager-sme-growth/": {
+    "d": "2026-12-05",
+    "t": "Account Manager, SME & Growth"
+   },
+   "https://careers.airwallex.com/job/963d63f1-5b72-474c-bd65-08763b8d3c3d/account-manager-enterprise/": {
+    "d": "2026-12-05",
+    "t": "Account Manager, Enterprise"
+   },
+   "https://careers.airwallex.com/job/9dd3a91c-529e-4472-b11a-ac1ec7ed43d1/gtm-partnerships-manager-sme-growth-philippines-market/": {
+    "d": "2026-12-05",
+    "t": "GTM Partnerships Manager, SME & Growth (Philippines Market)"
+   },
+   "https://careers.airwallex.com/job/cb30e5b1-dcc5-4e75-92d7-1d8a5be0c269/customer-success-manager-sme-growth/": {
+    "d": "2026-12-05",
+    "t": "Customer Success Manager, SME & Growth"
+   },
+   "https://careers.airwallex.com/job/ccdc619d-c1de-477e-abc7-84c69e76e797/account-manager-sme-growth/": {
+    "d": "2026-12-05",
+    "t": "Account Manager, SME & Growth"
+   },
+   "https://careers.airwallex.com/jobs/?e-page-9075d2b=2&team%5B0%5D=sales&location%5B0%5D=singapore&order=newest": {
+    "d": "2026-12-05",
+    "t": "Customer Success Manager, SME & Growth"
+   }
+  },
+  "AlphaSense": {
+   "https://job-boards.greenhouse.io/alphasense/jobs/8191964002": {
+    "d": "2026-12-05",
+    "t": "Customer Success Manager, Corporate"
+   },
+   "https://job-boards.greenhouse.io/alphasense/jobs/8192097002": {
+    "d": "2026-12-05",
+    "t": "Pre-Sales Consultant, Financial Services"
+   },
+   "https://job-boards.greenhouse.io/alphasense/jobs/8515925002": {
+    "d": "2026-12-05",
+    "t": "Solutions Engineer"
+   },
+   "https://job-boards.greenhouse.io/alphasense/jobs/8515927002": {
+    "d": "2026-12-05",
+    "t": "Solutions Engineer"
+   },
+   "https://job-boards.greenhouse.io/alphasense/jobs/8600927002": {
+    "d": "2026-12-05",
+    "t": "Pre-Sales Consultant, Corporate"
+   },
+   "https://job-boards.greenhouse.io/alphasense/jobs/8605543002": {
+    "d": "2026-12-05",
+    "t": "Senior Product Manager, Curated Experiences"
+   },
+   "https://job-boards.greenhouse.io/alphasense/jobs/8609652002": {
+    "d": "2026-12-05",
+    "t": "Sales Development Representative"
+   },
+   "https://job-boards.greenhouse.io/alphasense/jobs/8634651002": {
+    "d": "2026-12-05",
+    "t": "Manager, Global Revenue Operations"
+   },
+   "https://job-boards.greenhouse.io/alphasense/jobs/8644403002": {
+    "d": "2026-12-05",
+    "t": "Customer Success Manager, Corporate"
+   },
+   "https://job-boards.greenhouse.io/alphasense/jobs/8658094002": {
+    "d": "2026-12-05",
+    "t": "Senior Manager, Customer Success Operations"
+   },
+   "https://job-boards.greenhouse.io/alphasense/jobs/8661699002": {
+    "d": "2026-12-05",
+    "t": "Pre-Sales Consultant, Corporate"
+   },
+   "https://job-boards.greenhouse.io/alphasense/jobs/8676367002": {
+    "d": "2026-12-05",
+    "t": "Principal Product Manager, Security and Identity Platform"
+   },
+   "https://job-boards.greenhouse.io/alphasense/jobs/8699047002": {
+    "d": "2026-12-05",
+    "t": "Director, Corporate Sales, APAC"
+   },
+   "https://job-boards.greenhouse.io/alphasense/jobs/8712167002": {
+    "d": "2026-12-05",
+    "t": "Account Manager, Financial Services - Chinese/Mandarin Speaker"
+   },
+   "https://job-boards.greenhouse.io/alphasense/jobs/8712194002": {
+    "d": "2026-12-05",
+    "t": "Sales Development Representative"
+   },
+   "https://job-boards.greenhouse.io/alphasense/jobs/8724864002": {
+    "d": "2026-12-05",
+    "t": "Senior Director, Revenue Systems"
+   },
+   "https://job-boards.greenhouse.io/alphasense/jobs/8756741002": {
+    "d": "2026-12-05",
+    "t": "Senior Account Executive, Strategic Growth"
+   },
+   "https://job-boards.greenhouse.io/alphasense/jobs/8784167002": {
+    "d": "2026-12-05",
+    "t": "Senior Product Manager, Developer Experience"
+   },
+   "https://job-boards.greenhouse.io/alphasense/jobs/8794166002": {
+    "d": "2026-12-05",
+    "t": "Product Manager I"
+   },
+   "https://job-boards.greenhouse.io/alphasense/jobs/8813574002": {
+    "d": "2026-12-05",
+    "t": "Principal Product Manager - Enterprise Admin Experience"
+   },
+   "https://job-boards.greenhouse.io/alphasense/jobs/8817804002": {
+    "d": "2026-12-05",
+    "t": "Account Executive, New Business - Financial Services"
+   },
+   "https://job-boards.greenhouse.io/alphasense/jobs/8826885002": {
+    "d": "2026-12-05",
+    "t": "Sales Enablement Lead (Product Enablement)"
+   },
+   "https://job-boards.greenhouse.io/alphasense/jobs/8827437002": {
+    "d": "2026-12-05",
+    "t": "Account Executive, Financial Services - Investment Banking"
+   },
+   "https://job-boards.greenhouse.io/alphasense/jobs/8846082002": {
+    "d": "2026-12-05",
+    "t": "Team Lead of Customer Success, Financial Services, High Growth"
+   },
+   "https://job-boards.greenhouse.io/alphasense/jobs/8853248002": {
+    "d": "2026-12-05",
+    "t": "Senior Account Executive, Strategic Growth - Financial Services"
+   },
+   "https://job-boards.greenhouse.io/alphasense/jobs/8856332002": {
+    "d": "2026-12-05",
+    "t": "Enterprise Account Executive, Life Sciences"
+   },
+   "https://job-boards.greenhouse.io/alphasense/jobs/8856333002": {
+    "d": "2026-12-05",
+    "t": "Enterprise Account Executive, Corporate"
+   },
+   "https://job-boards.greenhouse.io/alphasense/jobs/8856336002": {
+    "d": "2026-12-05",
+    "t": "Strategic Account Executive, Corporate"
+   },
+   "https://job-boards.greenhouse.io/alphasense/jobs/8857624002": {
+    "d": "2026-12-05",
+    "t": "Product Manager II, Financial Data - Screening & Search"
+   },
+   "https://job-boards.greenhouse.io/alphasense/jobs/8859162002": {
+    "d": "2026-12-05",
+    "t": "Principal Product Manager, Financial Data"
+   },
+   "https://job-boards.greenhouse.io/alphasense/jobs/8860806002": {
+    "d": "2026-12-05",
+    "t": "Product Manager, New Content Initiatives and Analysis"
+   },
+   "https://job-boards.greenhouse.io/alphasense/jobs/8868451002": {
+    "d": "2026-12-05",
+    "t": "Account Manager, Life Sciences"
+   },
+   "https://job-boards.greenhouse.io/alphasense/jobs/8869743002": {
+    "d": "2026-12-05",
+    "t": "Sales Director, Corporate"
+   },
+   "https://job-boards.greenhouse.io/alphasense/jobs/8870248002": {
+    "d": "2026-12-05",
+    "t": "Senior Director, Corporate Sales"
+   },
+   "https://job-boards.greenhouse.io/alphasense/jobs/8870465002": {
+    "d": "2026-12-05",
+    "t": "Principal Revenue Applications Developer"
+   },
+   "https://job-boards.greenhouse.io/alphasense/jobs/8875557002": {
+    "d": "2026-12-05",
+    "t": "Senior Director, Corporate Strategic Sales"
+   },
+   "https://job-boards.greenhouse.io/alphasense/jobs/8878229002": {
+    "d": "2026-12-05",
+    "t": "Senior Manager, Sales Development"
+   },
+   "https://job-boards.greenhouse.io/alphasense/jobs/8883946002": {
+    "d": "2026-12-05",
+    "t": "Account Executive, Government & Public Sector"
+   },
+   "https://job-boards.greenhouse.io/alphasense/jobs/8887127002": {
+    "d": "2026-12-05",
+    "t": "Product Manager, New Content Initiatives and Analysis"
+   },
+   "https://job-boards.greenhouse.io/alphasense/jobs/8888096002": {
+    "d": "2026-12-05",
+    "t": "Senior Manager, Sales Development"
+   },
+   "https://job-boards.greenhouse.io/alphasense/jobs/8891192002": {
+    "d": "2026-12-05",
+    "t": "Enterprise Account Executive, Energy and Industrials"
+   },
+   "https://job-boards.greenhouse.io/alphasense/jobs/8891193002": {
+    "d": "2026-12-05",
+    "t": "Account Executive, Life Sciences"
+   },
+   "https://job-boards.greenhouse.io/alphasense/jobs/8893323002": {
+    "d": "2026-12-05",
+    "t": "Enterprise Account Executive, Strategic Accounts"
+   },
+   "https://job-boards.greenhouse.io/alphasense/jobs/8895053002": {
+    "d": "2026-12-05",
+    "t": "Product Manager II, Financial Data - Screening & Search"
+   },
+   "https://job-boards.greenhouse.io/alphasense/jobs/8900183002": {
+    "d": "2026-12-05",
+    "t": "Enterprise Account Executive, Consultancies & Professional Services"
+   },
+   "https://job-boards.greenhouse.io/alphasense/jobs/8902139002": {
+    "d": "2026-12-05",
+    "t": "Account Manager, Financial Services"
+   },
+   "https://job-boards.greenhouse.io/alphasense/jobs/8902160002": {
+    "d": "2026-12-05",
+    "t": "Account Manager, Corporate"
+   },
+   "https://job-boards.greenhouse.io/alphasense/jobs/8905095002": {
+    "d": "2026-12-05",
+    "t": "Account Executive, Corporate Global Sales (EMEA)"
+   },
+   "https://job-boards.greenhouse.io/alphasense/jobs/8910805002": {
+    "d": "2026-12-05",
+    "t": "Senior Associate Account Executive, Financial Services"
+   },
+   "https://job-boards.greenhouse.io/alphasense/jobs/8920908002": {
+    "d": "2026-12-05",
+    "t": "Enterprise Account Executive, Corporate Finance"
+   },
+   "https://job-boards.greenhouse.io/alphasense/jobs/8927805002": {
+    "d": "2026-12-05",
+    "t": "Mid-Market Account Executive, Corporate Finance"
+   },
+   "https://job-boards.greenhouse.io/alphasense/jobs/8929518002": {
+    "d": "2026-12-05",
+    "t": "Enterprise Account Executive, Corporate"
+   },
+   "https://job-boards.greenhouse.io/alphasense/jobs/8933232002": {
+    "d": "2026-12-05",
+    "t": "Sales Director - Financial Services"
+   },
+   "https://job-boards.greenhouse.io/alphasense/jobs/8934007002": {
+    "d": "2026-12-05",
+    "t": "Senior Program Manager, Revenue Operations"
+   },
+   "https://job-boards.greenhouse.io/alphasense/jobs/8936070002": {
+    "d": "2026-12-05",
+    "t": "Account Executive, Financial Services"
+   },
+   "https://job-boards.greenhouse.io/alphasense/jobs/8940504002": {
+    "d": "2026-12-05",
+    "t": "Enterprise Account Executive, Corporate Global Sales"
+   },
+   "https://job-boards.greenhouse.io/alphasense/jobs/8940861002": {
+    "d": "2026-12-05",
+    "t": "Sales Development Representative, Japanese-speaker"
+   },
+   "https://job-boards.greenhouse.io/alphasense/jobs/8942153002": {
+    "d": "2026-12-05",
+    "t": "Senior Product Manager - AI Workflows (Investment Banking)"
+   },
+   "https://job-boards.greenhouse.io/alphasense/jobs/8944249002": {
+    "d": "2026-12-05",
+    "t": "Director, Strategic Growth Sales (Financial Services)"
+   },
+   "https://job-boards.greenhouse.io/alphasense/jobs/8947202002": {
+    "d": "2026-12-05",
+    "t": "Sales Enablement Lead - Financial Services"
+   },
+   "https://job-boards.greenhouse.io/alphasense/jobs/8949613002": {
+    "d": "2026-12-05",
+    "t": "Strategic Lead Account Executive - Financial Services"
+   },
+   "https://job-boards.greenhouse.io/alphasense/jobs/8950177002": {
+    "d": "2026-12-05",
+    "t": "Senior Associate Account Executive, Financial Services"
+   },
+   "https://job-boards.greenhouse.io/alphasense/jobs/8951183002": {
+    "d": "2026-12-05",
+    "t": "Enterprise Account Executive, Corporate (Korean Speaker)"
+   },
+   "https://job-boards.greenhouse.io/alphasense/jobs/8951194002": {
+    "d": "2026-12-05",
+    "t": "Enterprise Account Executive, Corporate Finance (Japanese Speaker)"
+   },
+   "https://job-boards.greenhouse.io/alphasense/jobs/8951199002": {
+    "d": "2026-12-05",
+    "t": "Enterprise Account Executive, Corporate Finance (Chinese Speaker)"
+   },
+   "https://job-boards.greenhouse.io/alphasense/jobs/8958260002": {
+    "d": "2026-12-05",
+    "t": "Senior SDR Manager"
+   },
+   "https://job-boards.greenhouse.io/alphasense/jobs/8961824002": {
+    "d": "2026-12-05",
+    "t": "Sales Development Representative, Korean-Speaker"
+   },
+   "https://job-boards.greenhouse.io/alphasense/jobs/8961992002": {
+    "d": "2026-12-05",
+    "t": "Sales Development Representative"
+   },
+   "https://job-boards.greenhouse.io/alphasense/jobs/8961993002": {
+    "d": "2026-12-05",
+    "t": "Sales Development Representative (German Speaking)"
+   },
+   "https://job-boards.greenhouse.io/alphasense/jobs/8964900002": {
+    "d": "2026-12-05",
+    "t": "Pre-Sales Consultant, Financial Services (Japanese Speaker)"
+   },
+   "https://job-boards.greenhouse.io/alphasense/jobs/8965383002": {
+    "d": "2026-12-05",
+    "t": "Strategic Customer Success Manager, Corporate - Life Sciences"
+   },
+   "https://job-boards.greenhouse.io/alphasense/jobs/8966514002": {
+    "d": "2026-12-05",
+    "t": "Senior Strategic Account Executive, FS Corporates"
+   },
+   "https://job-boards.greenhouse.io/alphasense/jobs/8966744002": {
+    "d": "2026-12-05",
+    "t": "Pre-Sales Consultant, Financial Services"
+   },
+   "https://job-boards.greenhouse.io/alphasense/jobs/8966810002": {
+    "d": "2026-12-05",
+    "t": "Senior Customer Success Manager, Corporate"
+   },
+   "https://job-boards.greenhouse.io/alphasense/jobs/8966959002": {
+    "d": "2026-12-05",
+    "t": "Pre-Sales Consultant, Corporate"
+   },
+   "https://job-boards.greenhouse.io/alphasense/jobs/8967949002": {
+    "d": "2026-12-05",
+    "t": "Enterprise Account Executive, Strategic Consulting"
+   },
+   "https://job-boards.greenhouse.io/alphasense/jobs/8972089002": {
+    "d": "2026-12-05",
+    "t": "Senior Associate Strategic Account Executive, Financial Services"
+   }
+  },
+  "Alteryx": {},
+  "Anthropic": {
+   "https://job-boards.greenhouse.io/anthropic/jobs/5391372008": {
+    "d": "2026-12-05",
+    "t": "Enterprise Account Executive - Industries Generalist (ASEAN)"
+   },
+   "https://job-boards.greenhouse.io/anthropic/jobs/5391381008": {
+    "d": "2026-12-05",
+    "t": "Account Executive - Public Sector (ASEAN)"
+   },
+   "https://job-boards.greenhouse.io/anthropic/jobs/5448366008": {
+    "d": "2026-12-05",
+    "t": "Enterprise Account Executive - Manufacturing Industries, Taiwan"
+   }
+  },
+  "Apple": {
+   "https://jobs.apple.com/en-sg/details/200669974-3278/sales-regional-industry-enterprise-major-accounts-leader-south-asia?team=SLDEV": {
+    "d": "2026-12-05",
+    "t": "Sales - Regional Industry & Enterprise Major Accounts Leader, South Asia"
+   },
+   "https://jobs.apple.com/en-sg/details/200671308-3278/applecare-business-development-manager?team=SLDEV": {
+    "d": "2026-12-05",
+    "t": "AppleCare Business Development Manager"
+   },
+   "https://jobs.apple.com/en-sg/details/200675639-3278/sales-regional-industry-transformation-lead-enterprise-south-asia?team=SLDEV": {
+    "d": "2026-12-05",
+    "t": "Sales - Regional Industry & Transformation Lead, Enterprise, South Asia"
+   },
+   "https://jobs.apple.com/en-sg/details/200679801-3278/apple-ads-client-strategist-manager-japan-market?team=SLDEV": {
+    "d": "2026-12-05",
+    "t": "Apple Ads - Client Strategist Manager, Japan Market"
+   },
+   "https://jobs.apple.com/en-sg/details/200680879-3278/sales-carrier-account-manager-singapore?team=SLDEV": {
+    "d": "2026-12-05",
+    "t": "Sales - Carrier Account Manager (Singapore)"
+   },
+   "https://jobs.apple.com/en-sg/details/200683144-3278/business-development-manager-apple-pay-ecommerce-south-east-asia?team=SLDEV": {
+    "d": "2026-12-05",
+    "t": "Business Development Manager - Apple Pay eCommerce (South East Asia)"
+   },
+   "https://jobs.apple.com/en-sg/details/200683432-3278/sales-partner-technology-strategy-lead-southeast-asia-and-sage?team=SLDEV": {
+    "d": "2026-12-05",
+    "t": "Sales - Partner Technology Strategy Lead, Southeast Asia and SAGE"
+   },
+   "https://jobs.apple.com/en-sg/details/200690127-3278/applecare-channel-sales-senior-manager-ropac?team=SLDEV": {
+    "d": "2026-12-05",
+    "t": "AppleCare Channel Sales Senior Manager, RoPAC"
+   },
+   "https://jobs.apple.com/en-sg/details/200692859-3278/senior-business-development-manager-apple-service-payment-southeast-asia?team=SLDEV": {
+    "d": "2026-12-05",
+    "t": "Senior Business Development Manager, Apple Service Payment, Southeast Asia"
+   }
+  },
+  "Autodesk": {
+   "https://jobs.autodesk.com/careers/job/1443152973466": {
+    "d": "2026-12-05",
+    "t": "Account Executive, Enterprise Accounts, Singapore Market"
+   },
+   "https://jobs.autodesk.com/careers/job/1443153763508": {
+    "d": "2026-12-05",
+    "t": "Senior Customer Success Manager"
+   },
+   "https://jobs.autodesk.com/careers/job/1443154403424": {
+    "d": "2026-12-05",
+    "t": "Sr. Account Executive, Expansion Sales"
+   },
+   "https://jobs.autodesk.com/careers/job/1443154403532": {
+    "d": "2026-12-05",
+    "t": "Account Executive, Expansion Sales"
+   },
+   "https://jobs.autodesk.com/careers/job/1443154791567": {
+    "d": "2026-12-05",
+    "t": "Senior Account Executive, Expansion (Singapore )"
+   },
+   "https://jobs.autodesk.com/careers/job/1443154791590": {
+    "d": "2026-12-05",
+    "t": "Account Executive, Expansion (Singapore )"
+   },
+   "https://jobs.autodesk.com/careers/job/1443154843534": {
+    "d": "2026-12-05",
+    "t": "Product Manager - IAM"
+   },
+   "https://jobs.autodesk.com/careers/settings": {
+    "d": "2026-12-05",
+    "t": "Product Manager - IAM"
+   }
+  },
+  "AvePoint": {},
+  "Brandwatch": {},
+  "Cisco": {
+   "https://careers.cisco.com/global/en/job/2022551/Solutions-Engineer-Artificial-Intelligence-AI-Practitioner": {
+    "d": "2026-12-05",
+    "t": "Solutions Engineer - Artificial Intelligence (AI) Practitioner"
+   },
+   "https://careers.cisco.com/global/en/job/2023365/Director-Partner-Sales-Splunk-APJC": {
+    "d": "2026-12-05",
+    "t": "Director, Partner Sales (Splunk APJC)"
+   }
+  },
+  "Cloudera": {
+   "https://cloudera.wd5.myworkdayjobs.com/en-US/External_Career/job/Singapore--Singapore/Forward-Deployed-AI-Engineer_261130?Business_Area=f853f08c27131022d183ed2a2b4a292f&locationCountry=80938777cac5440fab50d729f9634969": {
+    "d": "2026-12-05",
+    "t": "Forward Deployed AI Engineer, Singapore (Senior/Principal Level)"
+   },
+   "https://cloudera.wd5.myworkdayjobs.com/en-US/External_Career/job/Singapore--Singapore/Sales-Account-Director_261524?Business_Area=f853f08c27131022d183ed2a2b4a292f&locationCountry=80938777cac5440fab50d729f9634969": {
+    "d": "2026-12-05",
+    "t": "Sales Account Director"
+   },
+   "https://cloudera.wd5.myworkdayjobs.com/en-US/External_Career/job/Singapore--Singapore/Sales-Executive--Applied-AI--Cloudera-Mistral-Partnership_261482-1?Business_Area=f853f08c27131022d183ed2a2b4a292f&locationCountry=80938777cac5440fab50d729f9634969": {
+    "d": "2026-12-05",
+    "t": "Sales Executive, Applied AI, Cloudera\u2013Mistral Partnership"
+   }
+  },
+  "Cloudflare": {},
+  "Cognizant": {
+   "https://careers.cognizant.com/global-en/jobs/00070297071/ai-strategist-senior-director/": {
+    "d": "2026-12-05",
+    "t": "AI Strategist - Senior Director"
+   },
+   "https://careers.cognizant.com/global-en/jobs/00070484911/service-line-sales-life-sciences-and-manufacturing/": {
+    "d": "2026-12-05",
+    "t": "Service Line Sales - Life Sciences and Manufacturing"
+   },
+   "https://careers.cognizant.com/global-en/jobs/00070862701/associate-director-commercial-operations-markets-mcu-apj/": {
+    "d": "2026-12-05",
+    "t": "Associate Director \u2013 Commercial Operations \u2013 Markets (MCU \u2013 APJ)"
+   }
+  },
+  "Criteo": {
+   "https://careers.criteo.com/en/jobs/r21301/sales-manager-singapore-direct-clients-agency-partnerships/": {
+    "d": "2026-12-05",
+    "t": "Sales Manager, Singapore (Direct Clients & Agency Partnerships)"
+   }
+  },
+  "CrowdStrike": {
+   "https://crowdstrike.wd5.myworkdayjobs.com/en-GB/crowdstrikecareers/job/Singapore/Channel-Solution-Architect_R30164?locations=27086a67c26901a5ebc912f241017d09&locationCountry=80938777cac5440fab50d729f9634969": {
+    "d": "2026-12-05",
+    "t": "Channel Solution Architect"
+   },
+   "https://crowdstrike.wd5.myworkdayjobs.com/en-GB/crowdstrikecareers/job/Singapore/Regional-Sales-Manager--Digital---AI-Native--Singapore-_R31065?locations=27086a67c26901a5ebc912f241017d09&locationCountry=80938777cac5440fab50d729f9634969": {
+    "d": "2026-12-05",
+    "t": "Regional Sales Manager, Digital & AI Native (Singapore)"
+   },
+   "https://crowdstrike.wd5.myworkdayjobs.com/en-GB/crowdstrikecareers/job/Singapore/Regional-Sales-Manager--Digital---AI-Native--Taiwan-and-Vietnam-Markets-_R31059?locations=27086a67c26901a5ebc912f241017d09&locationCountry=80938777cac5440fab50d729f9634969": {
+    "d": "2026-12-05",
+    "t": "Regional Sales Manager, Digital & AI Native (Taiwan and Vietnam Markets)"
+   },
+   "https://crowdstrike.wd5.myworkdayjobs.com/en-GB/crowdstrikecareers/job/Singapore/Regional-Sales-Manager_R31010?locations=27086a67c26901a5ebc912f241017d09&locationCountry=80938777cac5440fab50d729f9634969": {
+    "d": "2026-12-05",
+    "t": "Regional Sales Manager"
+   },
+   "https://crowdstrike.wd5.myworkdayjobs.com/en-GB/crowdstrikecareers/job/Singapore/Sales-Development-Representative_R30964?locations=27086a67c26901a5ebc912f241017d09&locationCountry=80938777cac5440fab50d729f9634969": {
+    "d": "2026-12-05",
+    "t": "Sales Development Representative"
+   },
+   "https://crowdstrike.wd5.myworkdayjobs.com/en-GB/crowdstrikecareers/job/Singapore/Sr-Regional-Sales-Manager_R30066-1?locations=27086a67c26901a5ebc912f241017d09&locationCountry=80938777cac5440fab50d729f9634969": {
+    "d": "2026-12-05",
+    "t": "Sr. Regional Sales Manager"
+   }
+  },
+  "Databricks": {
+   "https://www.databricks.com/company/careers/commercial--mid-market-sales/digital-native-hunter-account-executive-8644183002": {
+    "d": "2026-12-05",
+    "t": "Digital Native Hunter Account Executive"
+   },
+   "https://www.databricks.com/company/careers/enterprise-sales/account-executive---singapore-8874579002": {
+    "d": "2026-12-05",
+    "t": "Account Executive - Singapore"
+   },
+   "https://www.databricks.com/company/careers/enterprise-sales/core-account-executive---vietnam-8438948002": {
+    "d": "2026-12-05",
+    "t": "Core Account Executive - Vietnam"
+   },
+   "https://www.databricks.com/company/careers/enterprise-sales/digital-native-account-executive-thailand-8878095002": {
+    "d": "2026-12-05",
+    "t": "Digital Native Account Executive, Thailand"
+   },
+   "https://www.databricks.com/company/careers/enterprise-sales/enterprise-account-executive---china-8813191002": {
+    "d": "2026-12-05",
+    "t": "Enterprise Account Executive - China"
+   },
+   "https://www.databricks.com/company/careers/enterprise-sales/hunter-account-executive---indonesia-8878066002": {
+    "d": "2026-12-05",
+    "t": "Hunter Account Executive - Indonesia"
+   },
+   "https://www.databricks.com/company/careers/enterprise-sales/hunter-account-executive---philippines--7856268002": {
+    "d": "2026-12-05",
+    "t": "Hunter Account Executive - Philippines"
+   },
+   "https://www.databricks.com/company/careers/enterprise-sales/named-core-account-executive---thailand-8783602002": {
+    "d": "2026-12-05",
+    "t": "Named Core Account Executive - Thailand"
+   },
+   "https://www.databricks.com/company/careers/enterprise-sales/named-hunter-account-executive---singapore-8916466002": {
+    "d": "2026-12-05",
+    "t": "Named Hunter Account Executive - Singapore"
+   },
+   "https://www.databricks.com/company/careers/enterprise-sales/strategic-core-account-executive---fsi--8910854002": {
+    "d": "2026-12-05",
+    "t": "Strategic Core Account Executive - FSI"
+   },
+   "https://www.databricks.com/company/careers/enterprise-sales/strategic-core-account-executive---public-sector-8910842002": {
+    "d": "2026-12-05",
+    "t": "Strategic Core Account Executive - Public Sector"
+   },
+   "https://www.databricks.com/company/careers/enterprise-sales/strategic-core-account-executive---vietnam-singapore-based-8880406002": {
+    "d": "2026-12-05",
+    "t": "Strategic Core Account Executive - Vietnam (Singapore Based)"
+   },
+   "https://www.databricks.com/company/careers/enterprise-sales/strategic-dnb-hunter-account-executive-china-8585188002": {
+    "d": "2026-12-05",
+    "t": "Strategic DNB Hunter Account Executive (China)"
+   },
+   "https://www.databricks.com/company/careers/go-to-market-/apj-manufacturing--automotive-industry-gtm-leader-8495065002": {
+    "d": "2026-12-05",
+    "t": "APJ Manufacturing & Automotive Industry GTM Leader"
+   },
+   "https://www.databricks.com/company/careers/hq-management/lakebase-sales-specialist-8569594002": {
+    "d": "2026-12-05",
+    "t": "Lakebase Sales Specialist"
+   },
+   "https://www.databricks.com/company/careers/hq-management/lakebase-sales-specialist-greater-china-region-8569578002": {
+    "d": "2026-12-05",
+    "t": "Lakebase Sales Specialist (Greater China Region)"
+   }
+  },
+  "Datadog": {
+   "https://careers.datadoghq.com/detail/7439145/?gh_jid=7439145": {
+    "d": "2026-12-05",
+    "t": "Strategic Account Executive"
+   },
+   "https://careers.datadoghq.com/detail/7442122/?gh_jid=7442122": {
+    "d": "2026-12-05",
+    "t": "Strategic Account Executive (Hong Kong Market)"
+   },
+   "https://careers.datadoghq.com/detail/7515110/?gh_jid=7515110": {
+    "d": "2026-12-05",
+    "t": "Strategic Account Executive (Vietnam Market)"
+   },
+   "https://careers.datadoghq.com/detail/7919037/?gh_jid=7919037": {
+    "d": "2026-12-05",
+    "t": "Commercial Account Executive (Hong Kong and Taiwan Market)"
+   },
+   "https://careers.datadoghq.com/detail/8164588/?gh_jid=8164588": {
+    "d": "2026-12-05",
+    "t": "Senior Partner Manager - Channels (Security)"
+   },
+   "https://careers.datadoghq.com/detail/8247518/?gh_jid=8247518": {
+    "d": "2026-12-05",
+    "t": "Strategic Account Executive (Malaysia Market)"
+   },
+   "https://careers.datadoghq.com/detail/8255788/?gh_jid=8255788": {
+    "d": "2026-12-05",
+    "t": "Strategic Account Executive (Philippines Market)"
+   },
+   "https://careers.datadoghq.com/detail/8330344/?gh_jid=8330344": {
+    "d": "2026-12-05",
+    "t": "Customer Success Manager (Key Accounts)"
+   },
+   "https://careers.datadoghq.com/detail/8354556/?gh_jid=8354556": {
+    "d": "2026-12-05",
+    "t": "Commercial Account Executive (Singapore & Philippines Market)"
+   },
+   "https://careers.datadoghq.com/detail/8394802/?gh_jid=8394802": {
+    "d": "2026-12-05",
+    "t": "Mid Market Account Executive - GCR Market"
+   },
+   "https://careers.datadoghq.com/detail/8414181/?gh_jid=8414181": {
+    "d": "2026-12-05",
+    "t": "Mid Market Account Executive - Thai Market"
+   },
+   "https://careers.datadoghq.com/detail/8440361/?gh_jid=8440361": {
+    "d": "2026-12-05",
+    "t": "Sales Development Representative (Indonesia Market)"
+   }
+  },
+  "Deel": {},
+  "Dell": {
+   "293208": {
+    "d": "2026-12-05",
+    "t": "Product and Solutions Sales Specialist"
+   },
+   "298765": {
+    "d": "2026-12-05",
+    "t": "Senior Advisor, Strategic Business Development"
+   },
+   "300141": {
+    "d": "2026-12-05",
+    "t": "Presales Systems Engineer"
+   },
+   "300260": {
+    "d": "2026-12-05",
+    "t": "Senior Analyst, Product Marketing"
+   },
+   "300261": {
+    "d": "2026-12-05",
+    "t": "Analyst, Product Marketing"
+   },
+   "300493": {
+    "d": "2026-12-05",
+    "t": "Consultant, Strategic Business Development"
+   },
+   "300845": {
+    "d": "2026-12-05",
+    "t": "Consultant, Product Management"
+   },
+   "300846": {
+    "d": "2026-12-05",
+    "t": "Consultant, Product Management"
+   },
+   "R273268": {
+    "d": "2026-12-05",
+    "t": "Product Marketing Undergraduate Intern"
+   }
+  },
+  "DocuSign": {
+   "https://apjcareers-docusign.icims.com/jobs/29939/login": {
+    "d": "2026-12-05",
+    "t": "Account Executive, SMB"
+   },
+   "https://apjcareers-docusign.icims.com/jobs/31452/login": {
+    "d": "2026-12-05",
+    "t": "Partner Development, India Market"
+   },
+   "https://careers.docusign.com/careers-home/jobs/28822?lang=en-us&previousLocale=en-US": {
+    "d": "2026-12-05",
+    "t": "Lead Partner Solution Architect LATAM"
+   },
+   "https://careers.docusign.com/careers-home/jobs/29767?lang=en-us&previousLocale=en-US": {
+    "d": "2026-12-05",
+    "t": "Associate Solution Consultant - Upcoming Opportunities"
+   },
+   "https://careers.docusign.com/careers-home/jobs/29800?lang=en-us&previousLocale=en-US": {
+    "d": "2026-12-05",
+    "t": "Account Executive, Commercial - DACH (German Speaking)"
+   },
+   "https://careers.docusign.com/careers-home/jobs/29939?lang=en-us&previousLocale=en-US": {
+    "d": "2026-12-05",
+    "t": "Account Executive, SMB"
+   },
+   "https://careers.docusign.com/careers-home/jobs/30018?lang=en-us&previousLocale=en-US": {
+    "d": "2026-12-05",
+    "t": "GTM Strategy & Operations Analyst"
+   },
+   "https://careers.docusign.com/careers-home/jobs/30080?lang=en-us&previousLocale=en-US": {
+    "d": "2026-12-05",
+    "t": "Sr. Account Executive, Commercial Sales HLS (Future Opportunities)"
+   },
+   "https://careers.docusign.com/careers-home/jobs/30082?lang=en-us&previousLocale=en-US": {
+    "d": "2026-12-05",
+    "t": "Sr. Account Executive, Commercial Sales GEOS"
+   },
+   "https://careers.docusign.com/careers-home/jobs/30270?lang=en-us&previousLocale=en-US": {
+    "d": "2026-12-05",
+    "t": "Channel Account Manager"
+   },
+   "https://careers.docusign.com/careers-home/jobs/30314?lang=en-us&previousLocale=en-US": {
+    "d": "2026-12-05",
+    "t": "Senior Technical Account Manager"
+   },
+   "https://careers.docusign.com/careers-home/jobs/30440?lang=en-us&previousLocale=en-US": {
+    "d": "2026-12-05",
+    "t": "Sales Strategy & Operations Manager"
+   },
+   "https://careers.docusign.com/careers-home/jobs/30489?lang=en-us&previousLocale=en-US": {
+    "d": "2026-12-05",
+    "t": "Account Executive, Strategic Enterprise"
+   },
+   "https://careers.docusign.com/careers-home/jobs/30494?lang=en-us&previousLocale=en-US": {
+    "d": "2026-12-05",
+    "t": "Account Executive, Commercial - Italian Market"
+   },
+   "https://careers.docusign.com/careers-home/jobs/30521?lang=en-us&previousLocale=en-US": {
+    "d": "2026-12-05",
+    "t": "Account Executive, Commercial (Future Opportunities)"
+   },
+   "https://careers.docusign.com/careers-home/jobs/30634?lang=en-us&previousLocale=en-US": {
+    "d": "2026-12-05",
+    "t": "Account Executive, Strategic Enterprise"
+   },
+   "https://careers.docusign.com/careers-home/jobs/30693?lang=en-us&previousLocale=en-US": {
+    "d": "2026-12-05",
+    "t": "Senior Manager, Customer Success Management"
+   },
+   "https://careers.docusign.com/careers-home/jobs/30700?lang=en-us&previousLocale=en-US": {
+    "d": "2026-12-05",
+    "t": "Account Executive, Strategic Enterprise"
+   },
+   "https://careers.docusign.com/careers-home/jobs/30701?lang=en-us&previousLocale=en-US": {
+    "d": "2026-12-05",
+    "t": "Sr. Account Executive, Commercial Sales"
+   },
+   "https://careers.docusign.com/careers-home/jobs/30703?lang=en-us&previousLocale=en-US": {
+    "d": "2026-12-05",
+    "t": "GTM Analytics & AI Measurement Director"
+   },
+   "https://careers.docusign.com/careers-home/jobs/30990?lang=en-us&previousLocale=en-US": {
+    "d": "2026-12-05",
+    "t": "Senior Digital Customer Success Manager, Email Marketing"
+   },
+   "https://careers.docusign.com/careers-home/jobs/31026?lang=en-us&previousLocale=en-US": {
+    "d": "2026-12-05",
+    "t": "Account Executive, Small to Medium Business - French Market"
+   },
+   "https://careers.docusign.com/careers-home/jobs/31221?lang=en-us&previousLocale=en-US": {
+    "d": "2026-12-05",
+    "t": "Account Executive, Mid Market NewCo"
+   },
+   "https://careers.docusign.com/careers-home/jobs/31386?lang=en-us&previousLocale=en-US": {
+    "d": "2026-12-05",
+    "t": "Enterprise Account Executive, State Government"
+   },
+   "https://careers.docusign.com/careers-home/jobs/31419?lang=en-us&previousLocale=en-US": {
+    "d": "2026-12-05",
+    "t": "Business Development Representative"
+   },
+   "https://careers.docusign.com/careers-home/jobs/31452?lang=en-us&previousLocale=en-US": {
+    "d": "2026-12-05",
+    "t": "Partner Development, India Market"
+   },
+   "https://careers.docusign.com/careers-home/jobs/31495?lang=en-us&previousLocale=en-US": {
+    "d": "2026-12-05",
+    "t": "Sr. Enablement Business Partner - CBU SMB"
+   },
+   "https://careers.docusign.com/careers-home/jobs/31589?lang=en-us&previousLocale=en-US": {
+    "d": "2026-12-05",
+    "t": "Lead Engineer, AI Workflows-Post Sales"
+   },
+   "https://careers.docusign.com/careers-home/jobs/32013?lang=en-us&previousLocale=en-US": {
+    "d": "2026-12-05",
+    "t": "Account Executive, SMB DACH - German speaker"
+   },
+   "https://careers.docusign.com/careers-home/jobs/32212?lang=en-us&previousLocale=en-US": {
+    "d": "2026-12-05",
+    "t": "Product Manager Intern - Abuse Protection"
+   },
+   "https://careers.docusign.com/careers-home/jobs/32970?lang=en-us&previousLocale=en-US": {
+    "d": "2026-12-05",
+    "t": "Account Executive, Small to Medium Business"
+   },
+   "https://emeacareers-docusign.icims.com/jobs/30270/login": {
+    "d": "2026-12-05",
+    "t": "Channel Account Manager"
+   },
+   "https://uscareers-docusign.icims.com/jobs/32212/login": {
+    "d": "2026-12-05",
+    "t": "Product Manager Intern - Abuse Protection"
+   }
+  },
+  "Dynatrace": {
+   "https://www.dynatrace.com/careers/jobs/1301424300/": {
+    "d": "2026-12-05",
+    "t": "Sales Development Representative"
+   },
+   "https://www.dynatrace.com/careers/jobs/1304135500/": {
+    "d": "2026-12-05",
+    "t": "Sales Development Representative"
+   },
+   "https://www.dynatrace.com/careers/jobs/1365744500/": {
+    "d": "2026-12-05",
+    "t": "Strategic Enterprise Account Manager"
+   },
+   "https://www.dynatrace.com/careers/jobs/1389884800/": {
+    "d": "2026-12-05",
+    "t": "Federal Account Executive, Civilian (Remote, DMV)"
+   },
+   "https://www.dynatrace.com/careers/jobs/1390103700/": {
+    "d": "2026-12-05",
+    "t": "Japan Lead Solutions Engineer"
+   },
+   "https://www.dynatrace.com/careers/jobs/1409033800/": {
+    "d": "2026-12-05",
+    "t": "Enterprise Expansion Account Manager"
+   },
+   "https://www.dynatrace.com/careers/jobs/1409624000/": {
+    "d": "2026-12-05",
+    "t": "Enterprise Acquisition Account Executive"
+   },
+   "https://www.dynatrace.com/careers/jobs/1414752400/": {
+    "d": "2026-12-05",
+    "t": "Partner Sales Director - AI Alliances - App Builders and SAAS"
+   },
+   "https://www.dynatrace.com/careers/jobs/1417086500/": {
+    "d": "2026-12-05",
+    "t": "Partner Solution Architect - Cloud and AI Alliances (West Coast)"
+   },
+   "https://www.dynatrace.com/careers/jobs/1419036600/": {
+    "d": "2026-12-05",
+    "t": "Senior QA Engineer for Salesforce Sales Cloud"
+   },
+   "https://www.dynatrace.com/careers/jobs/1420388100/": {
+    "d": "2026-12-05",
+    "t": "Commercial Account Executive"
+   },
+   "https://www.dynatrace.com/careers/jobs/1422398000/": {
+    "d": "2026-12-05",
+    "t": "Solutions Engineer - FED CIV (D.C. Area Only) )"
+   },
+   "https://www.dynatrace.com/careers/jobs/1422474600/": {
+    "d": "2026-12-05",
+    "t": "Commercial Account Executive, Nordics"
+   },
+   "https://www.dynatrace.com/careers/jobs/1425477200/": {
+    "d": "2026-12-05",
+    "t": "Federal Regional Director of Sales, DOW/IC (Remote, DMV)"
+   },
+   "https://www.dynatrace.com/careers/jobs/1425483300/": {
+    "d": "2026-12-05",
+    "t": "Enterprise Expansion Account Executive, AI & Digital Native Accounts (Remote, Bay Area)"
+   },
+   "https://www.dynatrace.com/careers/jobs/1426339400/": {
+    "d": "2026-12-05",
+    "t": "Regional Director, Sales - Brasilia, Distrito Federal"
+   },
+   "https://www.dynatrace.com/careers/jobs/1426351900/": {
+    "d": "2026-12-05",
+    "t": "Strategic Acquisition Account Manager (Remote CDMX)"
+   },
+   "https://www.dynatrace.com/careers/jobs/1426354800/": {
+    "d": "2026-12-05",
+    "t": "Strategic Acquisition Account Manager (Remote Sao Paulo, Brazil)"
+   },
+   "https://www.dynatrace.com/careers/jobs/1428643400/": {
+    "d": "2026-12-05",
+    "t": "Commercial Account Executive"
+   },
+   "https://www.dynatrace.com/careers/jobs/1431105500/": {
+    "d": "2026-12-05",
+    "t": "Senior Product Manager (m/f/x) - Application Security"
+   },
+   "https://www.dynatrace.com/careers/jobs/1432193800/": {
+    "d": "2026-12-05",
+    "t": "Solutions Engineer (Remote-Los Angeles or Denver)"
+   },
+   "https://www.dynatrace.com/careers/jobs/1437152800/": {
+    "d": "2026-12-05",
+    "t": "Principal Product Manager - Cloud Integration (m/f/x)"
+   },
+   "https://www.dynatrace.com/careers/jobs/1438197600/": {
+    "d": "2026-12-05",
+    "t": "Expansion Account Manager - Chile"
+   },
+   "https://www.dynatrace.com/careers/jobs/1438959300/": {
+    "d": "2026-12-05",
+    "t": "Sales Development Representative (SDR)"
+   },
+   "https://www.dynatrace.com/careers/jobs/1439407700/": {
+    "d": "2026-12-05",
+    "t": "Solutions Engineer"
+   },
+   "https://www.dynatrace.com/careers/jobs/1441505500/": {
+    "d": "2026-12-05",
+    "t": "Partner Solution Architect - Cloud and AI Alliances (East Coast)"
+   },
+   "https://www.dynatrace.com/careers/jobs/1441832800/": {
+    "d": "2026-12-05",
+    "t": "Sales Development Representative"
+   },
+   "https://www.dynatrace.com/careers/jobs/1442387600/": {
+    "d": "2026-12-05",
+    "t": "Enterprise Acquisition Account Executive - Detroit"
+   },
+   "https://www.dynatrace.com/careers/jobs/1444630100/": {
+    "d": "2026-12-05",
+    "t": "Sr Customer Success Engineer"
+   },
+   "https://www.dynatrace.com/careers/jobs/1444923900/": {
+    "d": "2026-12-05",
+    "t": "Sr Technical Account Manager"
+   },
+   "https://www.dynatrace.com/careers/jobs/1445254400/": {
+    "d": "2026-12-05",
+    "t": "Sr Technical Account Manager"
+   },
+   "https://www.dynatrace.com/careers/jobs/1445255500/": {
+    "d": "2026-12-05",
+    "t": "Technical Account Manager"
+   },
+   "https://www.dynatrace.com/careers/jobs/1446942600/": {
+    "d": "2026-12-05",
+    "t": "Sr Technical Account Manager"
+   },
+   "https://www.dynatrace.com/careers/jobs/1446945000/": {
+    "d": "2026-12-05",
+    "t": "Lead Technical Account Manager"
+   },
+   "https://www.dynatrace.com/careers/jobs/1447207000/": {
+    "d": "2026-12-05",
+    "t": "Technical Account Manager"
+   },
+   "https://www.dynatrace.com/careers/jobs/1447251100/": {
+    "d": "2026-12-05",
+    "t": "Technical Account Manager"
+   },
+   "https://www.dynatrace.com/careers/jobs/1447489900/": {
+    "d": "2026-12-05",
+    "t": "Commercial Account Executive - Boston"
+   },
+   "https://www.dynatrace.com/careers/jobs/1449682000/": {
+    "d": "2026-12-05",
+    "t": "Solution Architect"
+   },
+   "https://www.dynatrace.com/careers/jobs/1449683200/": {
+    "d": "2026-12-05",
+    "t": "Solution Architect"
+   },
+   "https://www.dynatrace.com/careers/jobs/1450142600/": {
+    "d": "2026-12-05",
+    "t": "Sr Technical Account Manager"
+   },
+   "https://www.dynatrace.com/careers/jobs/1451134900/": {
+    "d": "2026-12-05",
+    "t": "Expansion Account Executive - NYC Metro"
+   },
+   "https://www.dynatrace.com/careers/jobs/1452154100/": {
+    "d": "2026-12-05",
+    "t": "Sr Sales Development Coordinator"
+   },
+   "https://www.dynatrace.com/careers/jobs/1453158400/": {
+    "d": "2026-12-05",
+    "t": "Product Manager II"
+   },
+   "https://www.dynatrace.com/careers/jobs/1454299100/": {
+    "d": "2026-12-05",
+    "t": "Lead Business Systems Analyst - GTM (Quote-To-Cash)"
+   },
+   "https://www.dynatrace.com/careers/jobs/1454654300/": {
+    "d": "2026-12-05",
+    "t": "Customer Success Engineer"
+   },
+   "https://www.dynatrace.com/careers/jobs/1455508200/": {
+    "d": "2026-12-05",
+    "t": "Senior Customer Success Engineer"
+   },
+   "https://www.dynatrace.com/careers/jobs/1455694100/": {
+    "d": "2026-12-05",
+    "t": "Post Sales Consultant"
+   },
+   "https://www.dynatrace.com/careers/jobs/1455835400/": {
+    "d": "2026-12-05",
+    "t": "Enterprise Expansion Account Executive (Remote, PNW)"
+   },
+   "https://www.dynatrace.com/careers/jobs/1455837300/": {
+    "d": "2026-12-05",
+    "t": "Sales Enablement Manager"
+   },
+   "https://www.dynatrace.com/careers/jobs/1455998900/": {
+    "d": "2026-12-05",
+    "t": "Enterprise Expansion Account Executive, California (Remote, Bay Area)"
+   },
+   "https://www.dynatrace.com/careers/jobs/1456057400/": {
+    "d": "2026-12-05",
+    "t": "Customer Success Manager, Public Sector"
+   }
+  },
+  "ElevenLabs": {},
+  "Equinix": {},
+  "Everpure": {
+   "https://job-boards.greenhouse.io/purestorage/jobs/7457367": {
+    "d": "2026-12-05",
+    "t": "ID: 16400Enterprise Account Executive - (\u516c\u5171\u55b6\u696d\u90e8 \u9632\u885b\u7701\u62c5\u5f53/\u30cf\u30a4\u30bf\u30c3\u30c1\u30bb\u30fc\u30eb\u30b9)"
+   },
+   "https://job-boards.greenhouse.io/purestorage/jobs/7464039": {
+    "d": "2026-12-05",
+    "t": "ID: 16417Strategic Account Executive -  (\u30b9\u30c8\u30e9\u30c6\u30b8\u30c3\u30af\u55b6\u696d\u90e8 \u793e\u4f1a\u30a4\u30f3\u30d5\u30e9\u62c5\u5f53/\u30cf\u30a4\u30bf\u30c3\u30c1\u30bb\u30fc\u30eb\u30b9)"
+   },
+   "https://job-boards.greenhouse.io/purestorage/jobs/7940253": {
+    "d": "2026-12-05",
+    "t": "ID: 17770Principal Product Manager, Commercial Systems"
+   },
+   "https://job-boards.greenhouse.io/purestorage/jobs/8024797": {
+    "d": "2026-12-05",
+    "t": "ID: 18042SKU Solution Architect"
+   },
+   "https://job-boards.greenhouse.io/purestorage/jobs/8027636": {
+    "d": "2026-12-05",
+    "t": "ID: 18060Sr. Manager, Customer Success - Data Management"
+   },
+   "https://job-boards.greenhouse.io/purestorage/jobs/8055027": {
+    "d": "2026-12-05",
+    "t": "ID: 18174SE Manager/Pre Sales, Enterprise (Tokyo, Japan)"
+   },
+   "https://job-boards.greenhouse.io/purestorage/jobs/8064601": {
+    "d": "2026-12-05",
+    "t": "ID: 18205Principal Technical Product Manager, Hyperscale Line of Business"
+   },
+   "https://job-boards.greenhouse.io/purestorage/jobs/8070140": {
+    "d": "2026-12-05",
+    "t": "ID: 18223Principal Product Manager, EXA"
+   },
+   "https://job-boards.greenhouse.io/purestorage/jobs/8078793": {
+    "d": "2026-12-05",
+    "t": "ID: 18247Senior Commercial Strategy & Transformation Manager"
+   },
+   "https://job-boards.greenhouse.io/purestorage/jobs/8090534": {
+    "d": "2026-12-05",
+    "t": "ID: 18267Service Account Manager / Product Advisor"
+   },
+   "https://job-boards.greenhouse.io/purestorage/jobs/8120026": {
+    "d": "2026-12-05",
+    "t": "ID: PURE-201System Test Enablement Manager"
+   },
+   "https://job-boards.greenhouse.io/purestorage/jobs/8123184": {
+    "d": "2026-12-05",
+    "t": "ID: 18398Senior Pre-Sales Systems Engineer, Everpure Resilience"
+   },
+   "https://job-boards.greenhouse.io/purestorage/jobs/8138504": {
+    "d": "2026-12-05",
+    "t": "ID: 18471Partner Account Manager"
+   },
+   "https://job-boards.greenhouse.io/purestorage/jobs/8145906": {
+    "d": "2026-12-05",
+    "t": "ID: 18506Account Executive, Commercial (Upstate New York)"
+   },
+   "https://job-boards.greenhouse.io/purestorage/jobs/8153050": {
+    "d": "2026-12-05",
+    "t": "ID: 18529Sr. Product Manager, FlashArray Foundation"
+   },
+   "https://job-boards.greenhouse.io/purestorage/jobs/8153316": {
+    "d": "2026-12-05",
+    "t": "ID: 18532Principal Product Manager, Systems FlashBlade"
+   },
+   "https://job-boards.greenhouse.io/purestorage/jobs/8164160": {
+    "d": "2026-12-05",
+    "t": "ID: 18584Principal Services Solutions Consultant, Americas WWSA"
+   },
+   "https://job-boards.greenhouse.io/purestorage/jobs/8180347": {
+    "d": "2026-12-05",
+    "t": "ID: LVM - PipelineLifecycle Account Manager"
+   },
+   "https://job-boards.greenhouse.io/purestorage/jobs/8181009": {
+    "d": "2026-12-05",
+    "t": "ID: 18704Principal Product Manager, Subscriptions Growth"
+   },
+   "https://job-boards.greenhouse.io/purestorage/jobs/8185793": {
+    "d": "2026-12-05",
+    "t": "ID: 18715Principal Services Solutions Architect - Cloud Native & Kubernetes"
+   },
+   "https://job-boards.greenhouse.io/purestorage/jobs/8189952": {
+    "d": "2026-12-05",
+    "t": "ID: 18729Territory Account Executive - Bay Area"
+   },
+   "https://job-boards.greenhouse.io/purestorage/jobs/8205452": {
+    "d": "2026-12-05",
+    "t": "ID: 18773Global Account Manager (Detroit)"
+   },
+   "https://job-boards.greenhouse.io/purestorage/jobs/8209899": {
+    "d": "2026-12-05",
+    "t": "ID: 18793Territory Account Executive - Central Region, Ohio and West Virginia"
+   },
+   "https://job-boards.greenhouse.io/purestorage/jobs/8210647": {
+    "d": "2026-12-05",
+    "t": "ID: 18804Territory Account Executive, Commercial (Germany) - Munich"
+   },
+   "https://job-boards.greenhouse.io/purestorage/jobs/8210911": {
+    "d": "2026-12-05",
+    "t": "ID: 18806Senior Pre-Sales Systems Engineer, SLED (California)"
+   },
+   "https://job-boards.greenhouse.io/purestorage/jobs/8212617": {
+    "d": "2026-12-05",
+    "t": "ID: 18813Program Manager, Global Sales Organization, PMO"
+   },
+   "https://job-boards.greenhouse.io/purestorage/jobs/8212900": {
+    "d": "2026-12-05",
+    "t": "ID: 18800Inside Sales Representative - Emerging Sales team"
+   },
+   "https://job-boards.greenhouse.io/purestorage/jobs/8225833": {
+    "d": "2026-12-05",
+    "t": "ID: 18842Sr. Business Partner, Sales Operations"
+   },
+   "https://job-boards.greenhouse.io/purestorage/jobs/8239197": {
+    "d": "2026-12-05",
+    "t": "ID: 18889Enterprise Account Executive - Manufacturing"
+   },
+   "https://job-boards.greenhouse.io/purestorage/jobs/8239357": {
+    "d": "2026-12-05",
+    "t": "ID: 18890OEM Solution Architect"
+   },
+   "https://job-boards.greenhouse.io/purestorage/jobs/8244584": {
+    "d": "2026-12-05",
+    "t": "ID: 18906Principal Solutions Architect, Technology Alliances"
+   },
+   "https://job-boards.greenhouse.io/purestorage/jobs/8245581": {
+    "d": "2026-12-05",
+    "t": "ID: 18909Presales System Engineer, Territory - PACA (Remote: Marseille or Aix-based)"
+   },
+   "https://job-boards.greenhouse.io/purestorage/jobs/8249402": {
+    "d": "2026-12-05",
+    "t": "ID: 18936Senior Pre-Sales Systems Engineer, Enterprise - Philadelphia"
+   },
+   "https://job-boards.greenhouse.io/purestorage/jobs/8250420": {
+    "d": "2026-12-05",
+    "t": "ID: 18942National Partner Manager, CDW Southeast"
+   },
+   "https://job-boards.greenhouse.io/purestorage/jobs/8261038": {
+    "d": "2026-12-05",
+    "t": "ID: PURE-208Data Engineer - Data Platform & AI Enablement"
+   },
+   "https://job-boards.greenhouse.io/purestorage/jobs/8261284": {
+    "d": "2026-12-05",
+    "t": "ID: 18959Commercial Account Executive - North Germany"
+   },
+   "https://job-boards.greenhouse.io/purestorage/jobs/8264045": {
+    "d": "2026-12-05",
+    "t": "ID: 18972Territory Account Executive NRW"
+   },
+   "https://job-boards.greenhouse.io/purestorage/jobs/8265207": {
+    "d": "2026-12-05",
+    "t": "ID: 18976Senior Pre-Sales Systems Engineer, Enterprise - Massachusetts"
+   },
+   "https://job-boards.greenhouse.io/purestorage/jobs/8265574": {
+    "d": "2026-12-05",
+    "t": "ID: 18978Principal Business Development Manager, Strategic Healthcare and Life Sciences Partnerships"
+   },
+   "https://job-boards.greenhouse.io/purestorage/jobs/8265636": {
+    "d": "2026-12-05",
+    "t": "ID: 18980Senior Pre-Sales Systems Engineer, SLED (OH)"
+   },
+   "https://job-boards.greenhouse.io/purestorage/jobs/8267376": {
+    "d": "2026-12-05",
+    "t": "ID: 18986Partner Account Manager - Toronto"
+   },
+   "https://job-boards.greenhouse.io/purestorage/jobs/8273996": {
+    "d": "2026-12-05",
+    "t": "ID: 18995Enterprise Account Executive - Financial Services FSI"
+   },
+   "https://job-boards.greenhouse.io/purestorage/jobs/8276302": {
+    "d": "2026-12-05",
+    "t": "ID: 19009Senior Services Solutions Architect \u2013 AI, Advanced Services"
+   },
+   "https://job-boards.greenhouse.io/purestorage/jobs/8279101": {
+    "d": "2026-12-05",
+    "t": "ID: 19014Global Account Manager | EMEA Strategic Manufacturing - Automotive"
+   },
+   "https://job-boards.greenhouse.io/purestorage/jobs/8279370": {
+    "d": "2026-12-05",
+    "t": "ID: 19016Account Executive, Commercial (NYC)"
+   },
+   "https://job-boards.greenhouse.io/purestorage/jobs/8280335": {
+    "d": "2026-12-05",
+    "t": "ID: 19022Inside Partner Account Manager"
+   },
+   "https://job-boards.greenhouse.io/purestorage/jobs/8280897": {
+    "d": "2026-12-05",
+    "t": "ID: 19025Consulting System Engineer ( pre-sales) - Germany, Strategic Accounts (Automotive and Manufacturing)"
+   },
+   "https://job-boards.greenhouse.io/purestorage/jobs/8282728": {
+    "d": "2026-12-05",
+    "t": "ID: 18090Sr. Solutions Architect - Storage Hardware & Networking"
+   },
+   "https://job-boards.greenhouse.io/purestorage/jobs/8289979": {
+    "d": "2026-12-05",
+    "t": "ID: 19053GTM Strategist"
+   },
+   "https://job-boards.greenhouse.io/purestorage/jobs/8289985": {
+    "d": "2026-12-05",
+    "t": "ID: 19054Partner Account Manager - Bay Area"
+   },
+   "https://job-boards.greenhouse.io/purestorage/jobs/8290018": {
+    "d": "2026-12-05",
+    "t": "ID: 19056Partner Account Manager - Los Angeles"
+   },
+   "https://job-boards.greenhouse.io/purestorage/jobs/8306076": {
+    "d": "2026-12-05",
+    "t": "ID: 19084Consulting (Presales) Systems Engineer, FSI, Strategic Accounts  - UK"
+   },
+   "https://job-boards.greenhouse.io/purestorage/jobs/8315041": {
+    "d": "2026-12-05",
+    "t": "ID: 19102Consulting Field Solutions Architect, Cyber Resilience - SLED West"
+   },
+   "https://job-boards.greenhouse.io/purestorage/jobs/8317537": {
+    "d": "2026-12-05",
+    "t": "ID: 19109Storage GSI Solution Architect (Japanese speaking)"
+   },
+   "https://job-boards.greenhouse.io/purestorage/jobs/8324819": {
+    "d": "2026-12-05",
+    "t": "ID: 19190Senior Product Manager"
+   },
+   "https://job-boards.greenhouse.io/purestorage/jobs/8325140": {
+    "d": "2026-12-05",
+    "t": "ID: 19191Lifecycle Account Manager"
+   },
+   "https://job-boards.greenhouse.io/purestorage/jobs/8326085": {
+    "d": "2026-12-05",
+    "t": "ID: 19197Consulting Pre-Sales Systems Engineer, Strategics - NYC"
+   },
+   "https://job-boards.greenhouse.io/purestorage/jobs/8327227": {
+    "d": "2026-12-05",
+    "t": "ID: 19198Sales Operations Business Partner, Commercial"
+   },
+   "https://job-boards.greenhouse.io/purestorage/jobs/8331163": {
+    "d": "2026-12-05",
+    "t": "ID: PURE-275AI Enablement Engineer"
+   },
+   "https://job-boards.greenhouse.io/purestorage/jobs/8334312": {
+    "d": "2026-12-05",
+    "t": "ID: 19214Senior Pre-Sales Systems Engineer, Higher Education (IN/MI)"
+   },
+   "https://job-boards.greenhouse.io/purestorage/jobs/8334476": {
+    "d": "2026-12-05",
+    "t": "ID: FY27Q1 - Pipeline - Talent Sourcer (Sales/GTM )"
+   },
+   "https://job-boards.greenhouse.io/purestorage/jobs/8334904": {
+    "d": "2026-12-05",
+    "t": "ID: 19216Senior Pre-Sales Systems Engineer, Higher Education (Texas)"
+   },
+   "https://job-boards.greenhouse.io/purestorage/jobs/8335741": {
+    "d": "2026-12-05",
+    "t": "ID: 19224Inside Partner Account Manager - Santa Clara"
+   },
+   "https://job-boards.greenhouse.io/purestorage/jobs/8336766": {
+    "d": "2026-12-05",
+    "t": "ID: 19236Principal Product Manager, Data Protection"
+   },
+   "https://job-boards.greenhouse.io/purestorage/jobs/8336781": {
+    "d": "2026-12-05",
+    "t": "ID: 19237Principal Product Manager, File"
+   },
+   "https://job-boards.greenhouse.io/purestorage/jobs/8337663": {
+    "d": "2026-12-05",
+    "t": "ID: 19241Lifecycle Value Manager (Enterprise Customer Success/ Expansion), UK"
+   },
+   "https://job-boards.greenhouse.io/purestorage/jobs/8337734": {
+    "d": "2026-12-05",
+    "t": "ID: 19244Global Account Manager, Strategics  (NY/NJ)"
+   },
+   "https://job-boards.greenhouse.io/purestorage/jobs/8337904": {
+    "d": "2026-12-05",
+    "t": "ID: 19245Senior Account Executive, Subscription Sales (West)"
+   },
+   "https://job-boards.greenhouse.io/purestorage/jobs/8337941": {
+    "d": "2026-12-05",
+    "t": "ID: 19246Senior Account Executive, Subscription Sales (Central)"
+   },
+   "https://job-boards.greenhouse.io/purestorage/jobs/8338000": {
+    "d": "2026-12-05",
+    "t": "ID: 19247Senior Account Executive, Subscription Sales (Strategics)"
+   },
+   "https://job-boards.greenhouse.io/purestorage/jobs/8348085": {
+    "d": "2026-12-05",
+    "t": "ID: 19254Consulting (Presales) Engineer SE - Strategics, Pharmaceuticals (Spain)"
+   },
+   "https://job-boards.greenhouse.io/purestorage/jobs/8348284": {
+    "d": "2026-12-05",
+    "t": "ID: 19256Executive Assistant, Global Sales Organization (GSO)"
+   },
+   "https://job-boards.greenhouse.io/purestorage/jobs/8350087": {
+    "d": "2026-12-05",
+    "t": "ID: Object-pipelinePrincipal Product Manager, Object Storage"
+   },
+   "https://job-boards.greenhouse.io/purestorage/jobs/8350625": {
+    "d": "2026-12-05",
+    "t": "ID: 19260Senior Pre-Sales Systems Engineer, Federal Civilian"
+   },
+   "https://job-boards.greenhouse.io/purestorage/jobs/8351551": {
+    "d": "2026-12-05",
+    "t": "ID: 19265Manager, National Partner Sales (CDW)"
+   },
+   "https://job-boards.greenhouse.io/purestorage/jobs/8353197": {
+    "d": "2026-12-05",
+    "t": "ID: PURE-389HR Transformation & Enablement Manager"
+   },
+   "https://job-boards.greenhouse.io/purestorage/jobs/8353765": {
+    "d": "2026-12-05",
+    "t": "ID: 19272Senior Pre-Sales Systems Engineer, SLED (San Francisco / East Bay)"
+   },
+   "https://job-boards.greenhouse.io/purestorage/jobs/8354442": {
+    "d": "2026-12-05",
+    "t": "ID: 19278Global Account Manager- Telcos, Canada"
+   },
+   "https://job-boards.greenhouse.io/purestorage/jobs/8354506": {
+    "d": "2026-12-05",
+    "t": "ID: 19279Senior Pre-Sales Systems Engineer, Enterprise - Denver"
+   },
+   "https://job-boards.greenhouse.io/purestorage/jobs/8356055": {
+    "d": "2026-12-05",
+    "t": "ID: 19292Regional MSP Partner Manager, EMEA South (Paris)"
+   },
+   "https://job-boards.greenhouse.io/purestorage/jobs/8356094": {
+    "d": "2026-12-05",
+    "t": "ID: 19294Regional MSP Partner Manager, Germany"
+   },
+   "https://job-boards.greenhouse.io/purestorage/jobs/8357148": {
+    "d": "2026-12-05",
+    "t": "ID: 19303Director, Partner Services Product Management"
+   },
+   "https://job-boards.greenhouse.io/purestorage/jobs/8357196": {
+    "d": "2026-12-05",
+    "t": "ID: 19304Global Account Manager, Strategics (NY/NJ)"
+   },
+   "https://job-boards.greenhouse.io/purestorage/jobs/8359074": {
+    "d": "2026-12-05",
+    "t": "ID: 19295Regional MSP Partner Manager, Benelux"
+   },
+   "https://job-boards.greenhouse.io/purestorage/jobs/8360631": {
+    "d": "2026-12-05",
+    "t": "ID: 19316Principal Product Manager, Fusion"
+   },
+   "https://job-boards.greenhouse.io/purestorage/jobs/8370266": {
+    "d": "2026-12-05",
+    "t": "ID: 19327Account Executive, Commercial (Columbus)"
+   },
+   "https://job-boards.greenhouse.io/purestorage/jobs/8370309": {
+    "d": "2026-12-05",
+    "t": "ID: 19328Account Executive, Commercial (Richmond, Virginia)"
+   },
+   "https://job-boards.greenhouse.io/purestorage/jobs/8370315": {
+    "d": "2026-12-05",
+    "t": "ID: 19329Account Executive, Commercial (Westchester County, New York)"
+   },
+   "https://job-boards.greenhouse.io/purestorage/jobs/8370849": {
+    "d": "2026-12-05",
+    "t": "ID: 19332Regional MSP Partner Manager, Nordics"
+   },
+   "https://job-boards.greenhouse.io/purestorage/jobs/8382546": {
+    "d": "2026-12-05",
+    "t": "ID: 19360Cloud Sales Specialist, EMEA"
+   },
+   "https://job-boards.greenhouse.io/purestorage/jobs/8383196": {
+    "d": "2026-12-05",
+    "t": "ID: 19365Cloud Sales Specialist (Portworx)"
+   },
+   "https://job-boards.greenhouse.io/purestorage/jobs/8383481": {
+    "d": "2026-12-05",
+    "t": "ID: 19367Cloud Sales Specialist (Portworx)"
+   },
+   "https://job-boards.greenhouse.io/purestorage/jobs/8383506": {
+    "d": "2026-12-05",
+    "t": "ID: 19369Cloud Sales Specialist (Portworx)"
+   },
+   "https://job-boards.greenhouse.io/purestorage/jobs/8383532": {
+    "d": "2026-12-05",
+    "t": "ID: 19370Cloud Sales Specialist (Portworx)"
+   },
+   "https://job-boards.greenhouse.io/purestorage/jobs/8384551": {
+    "d": "2026-12-05",
+    "t": "ID: 19382Global Account Manager, Strategics, FSI"
+   },
+   "https://job-boards.greenhouse.io/purestorage/jobs/8387603": {
+    "d": "2026-12-05",
+    "t": "ID: 19397Distribution Account Manager"
+   },
+   "https://job-boards.greenhouse.io/purestorage/jobs/8394780": {
+    "d": "2026-12-05",
+    "t": "ID: 19414Market Intelligence Strategist"
+   },
+   "https://job-boards.greenhouse.io/purestorage/jobs/8395858": {
+    "d": "2026-12-05",
+    "t": "ID: 19415Sr. Account Executive, AI & HPC"
+   },
+   "https://job-boards.greenhouse.io/purestorage/jobs/8396658": {
+    "d": "2026-12-05",
+    "t": "ID: 19418Account Executive, Commercial (Chicago)"
+   },
+   "https://job-boards.greenhouse.io/purestorage/jobs/8396750": {
+    "d": "2026-12-05",
+    "t": "ID: 19421Account Executive, Commercial (Colorado)"
+   },
+   "https://job-boards.greenhouse.io/purestorage/jobs/8396789": {
+    "d": "2026-12-05",
+    "t": "ID: 19423Account Executive, Commercial (Honolulu)"
+   },
+   "https://job-boards.greenhouse.io/purestorage/jobs/8396949": {
+    "d": "2026-12-05",
+    "t": "ID: 19425Account Executive, Commercial (Oregon/Washington)"
+   },
+   "https://job-boards.greenhouse.io/purestorage/jobs/8398724": {
+    "d": "2026-12-05",
+    "t": "ID: 18947Territory Account Executive - BW/Hessen"
+   },
+   "https://job-boards.greenhouse.io/purestorage/jobs/8398810": {
+    "d": "2026-12-05",
+    "t": "ID: 19432Global Account Manager, Strategic Accounts (Nordics)"
+   },
+   "https://job-boards.greenhouse.io/purestorage/jobs/8400912": {
+    "d": "2026-12-05",
+    "t": "ID: 19440Cloud Technical Specialist (Everpure Cloud), EMEA"
+   },
+   "https://job-boards.greenhouse.io/purestorage/jobs/8405725": {
+    "d": "2026-12-05",
+    "t": "ID: 19465System (Presales) Engineer - France"
+   },
+   "https://job-boards.greenhouse.io/purestorage/jobs/8406055": {
+    "d": "2026-12-05",
+    "t": "ID: 19466System (Presales) Engineer, France - Large Public Sector"
+   },
+   "https://job-boards.greenhouse.io/purestorage/jobs/8410564": {
+    "d": "2026-12-05",
+    "t": "ID: 19469Enterprise Account Executive - (KDDI\u30b0\u30eb\u30fc\u30d7\u4f1a\u793e\u30fb\u5bcc\u58eb\u901a\u62c5\u5f53/\u30cf\u30a4\u30bf\u30c3\u30c1\u30bb\u30fc\u30eb\u30b9)"
+   },
+   "https://job-boards.greenhouse.io/purestorage/jobs/8410582": {
+    "d": "2026-12-05",
+    "t": "ID: 19470Enterprise Account Executive - Financial Services (\u91d1\u878d\u55b6\u696d\u90e8 \u5730\u65b9\u9280\u884c\u7b49\u62c5\u5f53/\u30cf\u30a4\u30bf\u30c3\u30c1\u30bb\u30fc\u30eb\u30b9)"
+   },
+   "https://job-boards.greenhouse.io/purestorage/jobs/8414302": {
+    "d": "2026-12-05",
+    "t": "ID: 19489Director, Commercial Systems Engineering - TX/GA/FL"
+   },
+   "https://job-boards.greenhouse.io/purestorage/jobs/8414364": {
+    "d": "2026-12-05",
+    "t": "ID: 19490Director, Commercial Systems Engineering - Chicago"
+   },
+   "https://job-boards.greenhouse.io/purestorage/jobs/8414918": {
+    "d": "2026-12-05",
+    "t": "ID: 19492Senior Pre-Sales Systems Engineer, Commercial - Seattle"
+   },
+   "https://job-boards.greenhouse.io/purestorage/jobs/8415344": {
+    "d": "2026-12-05",
+    "t": "ID: 19496Pre-Sales Systems Engineer, Commercial - Columbus"
+   },
+   "https://job-boards.greenhouse.io/purestorage/jobs/8416609": {
+    "d": "2026-12-05",
+    "t": "ID: 19508Principal Competitive Strategist"
+   },
+   "https://job-boards.greenhouse.io/purestorage/jobs/8418417": {
+    "d": "2026-12-05",
+    "t": "ID: 19520Sales District Manager \u2013 Financial Services (Hi-Touch Sales)"
+   },
+   "https://job-boards.greenhouse.io/purestorage/jobs/8419458": {
+    "d": "2026-12-05",
+    "t": "ID: 19527Account Executive, Commercial - East Germany"
+   },
+   "https://job-boards.greenhouse.io/purestorage/jobs/8431571": {
+    "d": "2026-12-05",
+    "t": "ID: 19542Account Executive, Commercial (SMB/PME) - France (Paris-based)"
+   },
+   "https://job-boards.greenhouse.io/purestorage/jobs/8431717": {
+    "d": "2026-12-05",
+    "t": "ID: 19544Account Executive, Commercial / Mid-Market, Northeast France (Lille-area)"
+   },
+   "https://job-boards.greenhouse.io/purestorage/jobs/8435013": {
+    "d": "2026-12-05",
+    "t": "ID: 19550Partner Account Manager, SLED (TOLAM)"
+   }
+  },
+  "Firmable": {
+   "https://firmable.au.teamtailor.com/jobs/135-sales-development-representative": {
+    "d": "2026-12-05",
+    "t": "Sales Development Representative"
+   },
+   "https://firmable.au.teamtailor.com/jobs/199-account-executive": {
+    "d": "2026-12-05",
+    "t": "Account Executive"
+   },
+   "https://firmable.au.teamtailor.com/jobs/2196-account-executive": {
+    "d": "2026-12-05",
+    "t": "Account Executive"
+   },
+   "https://firmable.au.teamtailor.com/jobs/3072-sdr-team-lead": {
+    "d": "2026-12-05",
+    "t": "SDR Team Lead"
+   },
+   "https://firmable.au.teamtailor.com/jobs/3208-gtm-operations-analyst": {
+    "d": "2026-12-05",
+    "t": "GTM Operations Analyst"
+   }
+  },
+  "Fortinet": {},
+  "Gartner": {
+   "https://jobs.gartner.com/jobs/job/107463-account-executive-mse-gts/": {
+    "d": "2026-12-05",
+    "t": "Account Executive, MSE, GTS"
+   },
+   "https://jobs.gartner.com/jobs/job/108440-account-executive-le-ge-gts/": {
+    "d": "2026-12-05",
+    "t": "Account Executive, LE/GE, GTS"
+   },
+   "https://jobs.gartner.com/jobs/job/111082-business-development-executive-le-ge-gts/": {
+    "d": "2026-12-05",
+    "t": "Business Development Executive, LE/GE, GTS"
+   },
+   "https://jobs.gartner.com/jobs/job/111469-sr-account-executive-bfsi/": {
+    "d": "2026-12-05",
+    "t": "(Sr.) Account Executive - BFSI"
+   },
+   "https://jobs.gartner.com/jobs/job/111471-account-executive-public-sector/": {
+    "d": "2026-12-05",
+    "t": "Account Executive - Public Sector"
+   },
+   "https://jobs.gartner.com/jobs/job/112855-account-executive-le-ge-gts-indonesia-territory/": {
+    "d": "2026-12-05",
+    "t": "Account Executive, LE/GE, GTS (Indonesia territory)"
+   },
+   "https://jobs.gartner.com/jobs/job/114563-account-executive-le-gbs-supply-chain/": {
+    "d": "2026-12-05",
+    "t": "Account Executive, LE, GBS Supply Chain"
+   },
+   "https://jobs.gartner.com/jobs/job/114892-business-development-executive-le-gbs-hr/": {
+    "d": "2026-12-05",
+    "t": "Business Development Executive, LE, GBS (HR)"
+   },
+   "https://jobs.gartner.com/jobs/job/116401-account-executive-le-ge-gts-vietnam-territory/": {
+    "d": "2026-12-05",
+    "t": "Account Executive, LE/GE, GTS (Vietnam territory)"
+   }
+  },
+  "Gong": {
+   "https://job-boards.greenhouse.io/gongio/jobs/4395205006": {
+    "d": "2026-12-05",
+    "t": "Mid-Market Account Executive, Foundations"
+   },
+   "https://job-boards.greenhouse.io/gongio/jobs/4409262006": {
+    "d": "2026-12-05",
+    "t": "Sales Development Representative, UKI (Outbound)"
+   },
+   "https://job-boards.greenhouse.io/gongio/jobs/4591517006": {
+    "d": "2026-12-05",
+    "t": "Mid Market Account Executive, SEA & Australia - Expression of Interest"
+   },
+   "https://job-boards.greenhouse.io/gongio/jobs/4618840006": {
+    "d": "2026-12-05",
+    "t": "Commercial Account Executive ( Australia and SEA focus )"
+   },
+   "https://job-boards.greenhouse.io/gongio/jobs/4655714006": {
+    "d": "2026-12-05",
+    "t": "Mid-Market Account Executive - Financial Services & Healthcare"
+   },
+   "https://job-boards.greenhouse.io/gongio/jobs/4664543006": {
+    "d": "2026-12-05",
+    "t": "Mid-Market Account Executive, Foundations"
+   },
+   "https://job-boards.greenhouse.io/gongio/jobs/4682508006": {
+    "d": "2026-12-05",
+    "t": "Mid-Market Account Executive - Financial Services & Healthcare"
+   },
+   "https://job-boards.greenhouse.io/gongio/jobs/4699486006": {
+    "d": "2026-12-05",
+    "t": "Senior Manager, GTM Field Operations"
+   },
+   "https://job-boards.greenhouse.io/gongio/jobs/4704232006": {
+    "d": "2026-12-05",
+    "t": "Mid-Market Account Executive - Financial Services & Healthcare"
+   },
+   "https://job-boards.greenhouse.io/gongio/jobs/4708432006": {
+    "d": "2026-12-05",
+    "t": "Mid-Market Account Executive, Foundations"
+   },
+   "https://job-boards.greenhouse.io/gongio/jobs/4713267006": {
+    "d": "2026-12-05",
+    "t": "Senior Consultant, Professional Services (Revenue AI)"
+   },
+   "https://job-boards.greenhouse.io/gongio/jobs/4714036006": {
+    "d": "2026-12-05",
+    "t": "Manager, Mid-Market Sales, Foundations"
+   },
+   "https://job-boards.greenhouse.io/gongio/jobs/4714119006": {
+    "d": "2026-12-05",
+    "t": "Mid-Market Account Executive, Foundations"
+   },
+   "https://job-boards.greenhouse.io/gongio/jobs/4715343006": {
+    "d": "2026-12-05",
+    "t": "Manager, IX Mid-Market Sales, Foundations"
+   },
+   "https://job-boards.greenhouse.io/gongio/jobs/4717487006": {
+    "d": "2026-12-05",
+    "t": "Enterprise Account Executive, Foundations"
+   },
+   "https://job-boards.greenhouse.io/gongio/jobs/4719097006": {
+    "d": "2026-12-05",
+    "t": "Mid-Market Account Executive, Foundations"
+   },
+   "https://job-boards.greenhouse.io/gongio/jobs/4724060006": {
+    "d": "2026-12-05",
+    "t": "Manager, Mid-Market Sales"
+   },
+   "https://job-boards.greenhouse.io/gongio/jobs/4724255006": {
+    "d": "2026-12-05",
+    "t": "Lead Solutions Engineer"
+   },
+   "https://job-boards.greenhouse.io/gongio/jobs/4730039006": {
+    "d": "2026-12-05",
+    "t": "Commercial Account Executive, Foundations"
+   },
+   "https://job-boards.greenhouse.io/gongio/jobs/4730286006": {
+    "d": "2026-12-05",
+    "t": "IX Mid-Market Account Executive, Foundations"
+   },
+   "https://job-boards.greenhouse.io/gongio/jobs/4730288006": {
+    "d": "2026-12-05",
+    "t": "IX Commercial Account Executive, Foundations"
+   },
+   "https://job-boards.greenhouse.io/gongio/jobs/4732440006": {
+    "d": "2026-12-05",
+    "t": "Senior Manager, International & Growth Enablement"
+   }
+  },
+  "Google": {
+   "https://www.google.com/about/careers/applications/jobs/results/106554052275249862-business-development-manager-new-business-sales-web-urdu?target_level=EARLY&location=Singapore&sort_by=date": {
+    "d": "2026-12-05",
+    "t": "Business Development Manager, New Business Sales, Web (Urdu)"
+   },
+   "https://www.google.com/about/careers/applications/jobs/results/107330031532810950-analytical-lead-planning-and-measurement-large-customer-sales?target_level=EARLY&location=Singapore&sort_by=date": {
+    "d": "2026-12-05",
+    "t": "Analytical Lead, Planning and Measurement, Large Customer Sales"
+   },
+   "https://www.google.com/about/careers/applications/jobs/results/113042358437585606-product-deployment-engineer-gtech-ads-english-urdu?target_level=EARLY&location=Singapore&sort_by=date": {
+    "d": "2026-12-05",
+    "t": "Product Deployment Engineer, gTech Ads (English, Urdu)"
+   },
+   "https://www.google.com/about/careers/applications/jobs/results/114366438872883910-product-analyst-strategy-and-operations?target_level=EARLY&location=Singapore&sort_by=date": {
+    "d": "2026-12-05",
+    "t": "Product Analyst, Strategy and Operations"
+   },
+   "https://www.google.com/about/careers/applications/jobs/results/121790188106982086-account-executive-mba-intern-2027?target_level=EARLY&location=Singapore&sort_by=date": {
+    "d": "2026-12-05",
+    "t": "Account Executive, MBA Intern, 2027"
+   },
+   "https://www.google.com/about/careers/applications/jobs/results/128235955571040966-account-strategist-midmarket-sales-google-customer-solutions-urdu-english?target_level=EARLY&location=Singapore&sort_by=date": {
+    "d": "2026-12-05",
+    "t": "Account Strategist, Mid-Market Sales, Google Customer Solutions (Urdu, English)"
+   },
+   "https://www.google.com/about/careers/applications/jobs/results/143153615014372038-account-strategist-engage-google-customer-solutions?target_level=EARLY&location=Singapore&sort_by=date": {
+    "d": "2026-12-05",
+    "t": "Account Strategist, Engage, Google Customer Solutions"
+   },
+   "https://www.google.com/about/careers/applications/jobs/results/143702240178119366-business-development-manager-new-business-sales-apps-urdu?target_level=EARLY&location=Singapore&sort_by=date": {
+    "d": "2026-12-05",
+    "t": "Business Development Manager, New Business Sales, Apps (Urdu)"
+   },
+   "https://www.google.com/about/careers/applications/jobs/results/73687587062981318-genai-forward-deployed-engineer-google-cloud-english-korean?target_level=EARLY&location=Singapore&sort_by=date": {
+    "d": "2026-12-05",
+    "t": "GenAI Forward Deployed Engineer, Google Cloud (English, Korean)"
+   },
+   "https://www.google.com/about/careers/applications/jobs/results/85276578132435654-associate-partner-solutions-engineer-english?target_level=EARLY&location=Singapore&sort_by=date": {
+    "d": "2026-12-05",
+    "t": "Associate Partner Solutions Engineer (English)"
+   },
+   "https://www.google.com/about/careers/applications/jobs/results/87884007680680646-account-manager-large-customer-sales-south-east-asia?target_level=EARLY&location=Singapore&sort_by=date": {
+    "d": "2026-12-05",
+    "t": "Account Manager, Large Customer Sales, South East Asia"
+   },
+   "https://www.google.com/about/careers/applications/jobs/results/94611212808921798-content-partner-engineer-youtube-thai-english?target_level=EARLY&location=Singapore&sort_by=date": {
+    "d": "2026-12-05",
+    "t": "Content Partner Engineer, YouTube (Thai, English)"
+   }
+  },
+  "HP": {},
+  "HPE": {
+   "https://careers.hpe.com/us/en/job/1198181/Enterprise-Account-Manager-Public-Sector-%C2%A0": {
+    "d": "2026-12-05",
+    "t": "Enterprise Account Manager (Public Sector)"
+   }
+  },
+  "HubSpot": {
+   "https://careers.hubspot.com/en/jobs/5986119/senior-account-executive-mid-market-france/": {
+    "d": "2026-12-05",
+    "t": "Senior Account Executive, Mid-Market -France"
+   },
+   "https://careers.hubspot.com/en/jobs/5986120/senior-account-executive-mid-market-france/": {
+    "d": "2026-12-05",
+    "t": "Senior Account Executive, Mid-Market -France"
+   },
+   "https://careers.hubspot.com/en/jobs/5986215/lead-corporate-account-executive-france/": {
+    "d": "2026-12-05",
+    "t": "Lead Corporate Account Executive - France"
+   },
+   "https://careers.hubspot.com/en/jobs/5986216/lead-corporate-account-executive-france/": {
+    "d": "2026-12-05",
+    "t": "Lead Corporate Account Executive - France"
+   },
+   "https://careers.hubspot.com/en/jobs/5986217/lead-corporate-account-executive-france/": {
+    "d": "2026-12-05",
+    "t": "Lead Corporate Account Executive - France"
+   },
+   "https://careers.hubspot.com/en/jobs/5986345/senior-account-executive-mid-market-nordics-english-speaking/": {
+    "d": "2026-12-05",
+    "t": "Senior Account Executive, Mid Market - Nordics (English Speaking)"
+   },
+   "https://careers.hubspot.com/en/jobs/5986346/senior-account-executive-mid-market-nordics-english-speaking/": {
+    "d": "2026-12-05",
+    "t": "Senior Account Executive, Mid Market - Nordics (English Speaking)"
+   },
+   "https://careers.hubspot.com/en/jobs/5986425/account-executive-mid-market-dach/": {
+    "d": "2026-12-05",
+    "t": "Account Executive - Mid Market, DACH"
+   },
+   "https://careers.hubspot.com/en/jobs/5986426/account-executive-mid-market-dach-remote/": {
+    "d": "2026-12-05",
+    "t": "Account Executive - Mid Market, DACH (Remote)"
+   },
+   "https://careers.hubspot.com/en/jobs/5986427/vertriebsmitarbeiterin-sales-manager-mittelstand-dach/": {
+    "d": "2026-12-05",
+    "t": "Vertriebsmitarbeiter/in | Sales Manager - Mittelstand, DACH"
+   },
+   "https://careers.hubspot.com/en/jobs/5986428/vertriebsmitarbeiterin-sales-manager-mittelstand-dach-remote/": {
+    "d": "2026-12-05",
+    "t": "Vertriebsmitarbeiter/in | Sales Manager - Mittelstand, DACH (Remote)"
+   },
+   "https://careers.hubspot.com/en/jobs/5986430/mid-market-account-executive-dach-german-speaker-ireland-based/": {
+    "d": "2026-12-05",
+    "t": "Mid-Market Account Executive, DACH (German Speaker - Ireland Based)"
+   },
+   "https://careers.hubspot.com/en/jobs/5986433/mid-market-account-executive-dach-german-speaker-remote-ireland-based/": {
+    "d": "2026-12-05",
+    "t": "Mid-Market Account Executive, DACH (German Speaker - Remote, Ireland Based)"
+   },
+   "https://careers.hubspot.com/en/jobs/5990166/account-executive-mid-market-remote/": {
+    "d": "2026-12-05",
+    "t": "Account Executive - Mid-Market (Remote)"
+   },
+   "https://careers.hubspot.com/en/jobs/5990250/account-executive-enterprise/": {
+    "d": "2026-12-05",
+    "t": "Account Executive - Enterprise"
+   },
+   "https://careers.hubspot.com/en/jobs/5990844/account-executive-mid-market-north-asia/": {
+    "d": "2026-12-05",
+    "t": "Account Executive, Mid Market - North Asia"
+   },
+   "https://careers.hubspot.com/en/jobs/5990856/account-executive-enterprise-north-asia/": {
+    "d": "2026-12-05",
+    "t": "Account Executive, Enterprise - North Asia"
+   },
+   "https://careers.hubspot.com/en/jobs/5990858/corporate-account-executive-based-in-colombia/": {
+    "d": "2026-12-05",
+    "t": "Corporate Account Executive (Based in Colombia)"
+   },
+   "https://careers.hubspot.com/en/jobs/6046168/vertriebsmitarbeiterin-sales-manager-mittelstand-dach-ireland-basierend/": {
+    "d": "2026-12-05",
+    "t": "Vertriebsmitarbeiter/in | Sales Manager - Mittelstand, DACH (Ireland Basierend)"
+   },
+   "https://careers.hubspot.com/en/jobs/6046172/vertriebsmitarbeiterin-sales-manager-mittelstand-dach-ireland-basierend/": {
+    "d": "2026-12-05",
+    "t": "Vertriebsmitarbeiter/in | Sales Manager - Mittelstand, DACH (Ireland Basierend)"
+   },
+   "https://careers.hubspot.com/en/jobs/6225701/%E7%9B%B4%E8%B2%A9%E5%96%B6%E6%A5%AD-500%E5%90%8D-%E8%A6%8F%E6%A8%A1%E4%BC%81%E6%A5%AD%E6%8B%85%E5%BD%93-lead-account-executive-corporate-direct-sales/": {
+    "d": "2026-12-05",
+    "t": "\u76f4\u8ca9\u55b6\u696d (500\u540d\u301c\u898f\u6a21\u4f01\u696d\u62c5\u5f53) / Lead Account Executive, Corporate (Direct Sales)"
+   },
+   "https://careers.hubspot.com/en/jobs/6879960/senior-account-executive-mid-market-uki-market-uk-based-office-flex-or-remote/": {
+    "d": "2026-12-05",
+    "t": "Senior Account Executive - Mid Market, UK/I Market (UK Based: Office, Flex or Remote)"
+   },
+   "https://careers.hubspot.com/en/jobs/6879961/senior-account-executive-mid-market-uki-market-ireland-based-office-flex-or-remote/": {
+    "d": "2026-12-05",
+    "t": "Senior Account Executive - Mid Market, UK/I Market (Ireland Based: Office, Flex or Remote)"
+   },
+   "https://careers.hubspot.com/en/jobs/6887348/lead-presales-engineer-german-speaking/": {
+    "d": "2026-12-05",
+    "t": "Lead PreSales Engineer - German Speaking"
+   },
+   "https://careers.hubspot.com/en/jobs/7083778/%E3%82%A4%E3%83%B3%E3%82%B5%E3%82%A4%E3%83%89%E3%82%BB%E3%83%BC%E3%83%AB%E3%82%B9-business-development-rep-bdr/": {
+    "d": "2026-12-05",
+    "t": "\u30a4\u30f3\u30b5\u30a4\u30c9\u30bb\u30fc\u30eb\u30b9 / Business Development Rep (BDR)"
+   },
+   "https://careers.hubspot.com/en/jobs/7741758/senior-solutions-engineer-polish-speaking/": {
+    "d": "2026-12-05",
+    "t": "Senior Solutions Engineer - Polish speaking"
+   },
+   "https://careers.hubspot.com/en/jobs/7873690/lead-solutions-engineer-upmarket-anz/": {
+    "d": "2026-12-05",
+    "t": "Lead Solutions Engineer | Upmarket, ANZ"
+   },
+   "https://careers.hubspot.com/en/jobs/8031160/outbound-business-development-representative-bdr/": {
+    "d": "2026-12-05",
+    "t": "Outbound Business Development Representative (BDR)"
+   },
+   "https://careers.hubspot.com/en/jobs/8034906/outbound-business-development-representative-anz/": {
+    "d": "2026-12-05",
+    "t": "Outbound Business Development Representative - ANZ"
+   },
+   "https://careers.hubspot.com/en/jobs/8035238/outbound-business-development-representative-bdr/": {
+    "d": "2026-12-05",
+    "t": "Outbound Business Development Representative (BDR)"
+   },
+   "https://careers.hubspot.com/en/jobs/8035828/business-development-representative-dach/": {
+    "d": "2026-12-05",
+    "t": "Business Development Representative - DACH"
+   },
+   "https://careers.hubspot.com/en/jobs/8038099/business-development-representative-english-speaking-uki-and-nordilux/": {
+    "d": "2026-12-05",
+    "t": "Business Development Representative - English Speaking (UKI and Nordilux)"
+   },
+   "https://careers.hubspot.com/en/jobs/8038103/business-development-representative-french/": {
+    "d": "2026-12-05",
+    "t": "Business Development Representative - French"
+   },
+   "https://careers.hubspot.com/en/jobs/8038105/business-development-representative-iberia/": {
+    "d": "2026-12-05",
+    "t": "Business Development Representative - Iberia"
+   },
+   "https://careers.hubspot.com/en/jobs/8040674/outbound-business-development-representative-anz/": {
+    "d": "2026-12-05",
+    "t": "Outbound Business Development Representative - ANZ"
+   },
+   "https://careers.hubspot.com/en/jobs/8174449/bdr-canada-university-graduates-ah-p-p/": {
+    "d": "2026-12-05",
+    "t": "BDR - Canada & University Graduates (AH-P) (P)"
+   },
+   "https://careers.hubspot.com/en/jobs/8209830/bdr-canada-university-graduates-ah-p-p/": {
+    "d": "2026-12-05",
+    "t": "BDR - Canada - University Graduates (AH-P) (P)"
+   },
+   "https://careers.hubspot.com/en/jobs/8222830/lead-solutions-engineer-german-speaking/": {
+    "d": "2026-12-05",
+    "t": "Lead Solutions Engineer - German Speaking"
+   },
+   "https://careers.hubspot.com/en/jobs/8223099/lead-presales-engineer-german-speaking/": {
+    "d": "2026-12-05",
+    "t": "Lead PreSales Engineer - German Speaking"
+   },
+   "https://careers.hubspot.com/en/jobs/8223123/senior-solutions-engineer-polish-speaking/": {
+    "d": "2026-12-05",
+    "t": "Senior Solutions Engineer - Polish speaking"
+   },
+   "https://careers.hubspot.com/en/jobs/8223364/graduate-opportunity-sales-business-development-representative/": {
+    "d": "2026-12-05",
+    "t": "Graduate Opportunity: Sales & Business Development Representative"
+   },
+   "https://careers.hubspot.com/en/jobs/8316770/partner-development-manager-growth-accounts/": {
+    "d": "2026-12-05",
+    "t": "Partner Development Manager, Growth Accounts"
+   },
+   "https://careers.hubspot.com/en/jobs/8333090/outbound-business-development-representative-anz/": {
+    "d": "2026-12-05",
+    "t": "Outbound Business Development Representative - ANZ"
+   },
+   "https://careers.hubspot.com/en/jobs/8354521/graduate-opportunity-business-development-representative/": {
+    "d": "2026-12-05",
+    "t": "Graduate Opportunity: Business Development Representative"
+   },
+   "https://careers.hubspot.com/en/jobs/8385609/senior-solution-architect-german-speaking/": {
+    "d": "2026-12-05",
+    "t": "Senior Solution Architect - German Speaking"
+   },
+   "https://careers.hubspot.com/en/jobs/8401399/lead-solutions-engineer-upmarket-anz/": {
+    "d": "2026-12-05",
+    "t": "Lead Solutions Engineer | Upmarket, ANZ"
+   }
+  },
+  "IBM": {
+   "https://careers.ibm.com/en_US/careers/JobDetail?jobId=135896": {
+    "d": "2026-12-05",
+    "t": "Sales"
+   },
+   "https://careers.ibm.com/en_US/careers/JobDetail?jobId=145670": {
+    "d": "2026-12-05",
+    "t": "Sales"
+   },
+   "https://careers.ibm.com/en_US/careers/JobDetail?jobId=145673": {
+    "d": "2026-12-05",
+    "t": "Sales"
+   }
+  },
+  "Infor": {
+   "https://careers.infor.com/en/postings/0f17d4e9-bea2-4b5b-a50c-09f4b4611bc4": {
+    "d": "2026-12-05",
+    "t": "Solution Consultant \u2013 IT Finance Solutions"
+   },
+   "https://careers.infor.com/en/postings/217b845a-a61e-4d0c-b9a8-5b5ccbd99b85": {
+    "d": "2026-12-05",
+    "t": "Account Manager, Senior - MES (Spanish Speaker)"
+   },
+   "https://careers.infor.com/en/postings/77901974-043f-4d78-ab78-65966cd15a1f": {
+    "d": "2026-12-05",
+    "t": "Account Manager, Sr. - Automotive"
+   },
+   "https://careers.infor.com/en/postings/b343bf93-2b20-45da-a26c-98cb2ee42343": {
+    "d": "2026-12-05",
+    "t": "Account Executive, ERP Install Base"
+   },
+   "https://careers.infor.com/en/postings/b90a73e2-0fd1-428a-8293-3729c71a8dbd": {
+    "d": "2026-12-05",
+    "t": "(Sr.) Solution Consultant (Pre-Sales) ERP - Automotive Industry m/f/d"
+   }
+  },
+  "Kong": {
+   "3968fffe-daf6-4a1e-9458-404981608c06": {
+    "d": "2026-12-05",
+    "t": "Senior Technical Customer Success Manager - Thailand"
+   },
+   "79823f9d-9833-4eea-9cf4-67656eb72cda": {
+    "d": "2026-12-05",
+    "t": "Forward Deployed Engineer,  AI Adoption Acceleration (APJ)"
+   }
+  },
+  "Kpler": {
+   "253cb923-88b8-4dac-abd6-e498852ebb95": {
+    "d": "2026-12-05",
+    "t": "Commercial Manager, South East Asia  - Maritime/ Shipping (New Business)"
+   },
+   "3aba2e72-9f7a-4ff7-bc57-902da0779c6c": {
+    "d": "2026-12-05",
+    "t": "Account Manager, Maritime (SEA)"
+   },
+   "47fa1ed6-a4fd-41c6-9ae1-f1f3750f1fb7": {
+    "d": "2026-12-05",
+    "t": "Account Manager, Maritime (SEA, APAC)"
+   },
+   "a68b2429-bd36-4c7b-a9fd-8c2138fc4daa": {
+    "d": "2026-12-05",
+    "t": "Commercial Manager, Logistic & Automotive"
+   },
+   "e914f4a8-2a6a-41d1-9c0a-51fdd23a5e75": {
+    "d": "2026-12-05",
+    "t": "Engineer II (AI Enablement)"
+   },
+   "f36c44e8-c742-43c8-8e68-3dd27d934e07": {
+    "d": "2026-12-05",
+    "t": "Commercial Manager, SEA, New Business"
+   }
+  },
+  "Meta": {
+   "https://www.metacareers.com/profile/job_details/1435849028131194": {
+    "d": "2026-12-05",
+    "t": "Account Executive, Model AI API (Singapore)"
+   },
+   "https://www.metacareers.com/profile/job_details/1457340473156962": {
+    "d": "2026-12-05",
+    "t": "Technical Solutions Consultant"
+   },
+   "https://www.metacareers.com/profile/job_details/1562502325557783": {
+    "d": "2026-12-05",
+    "t": "Strategic Planning and Operations Lead, APAC Sales"
+   },
+   "https://www.metacareers.com/profile/job_details/1821743802191103": {
+    "d": "2026-12-05",
+    "t": "Product Marketing Manager, AI Growth Enterprise Products"
+   },
+   "https://www.metacareers.com/profile/job_details/1835802877704092": {
+    "d": "2026-12-05",
+    "t": "Account Manager"
+   },
+   "https://www.metacareers.com/profile/job_details/2091533434973305": {
+    "d": "2026-12-05",
+    "t": "Enterprise Technical Sales Specialist, APAC"
+   },
+   "https://www.metacareers.com/profile/job_details/2270377726700595": {
+    "d": "2026-12-05",
+    "t": "Enterprise Technical Sales Specialist, Singapore"
+   }
+  },
+  "Microsoft": {
+   "https://apply.careers.microsoft.com/careers/job/1970393557005287?hl=en": {
+    "d": "2026-12-05",
+    "t": "Strategic Consulting Sales Executive"
+   },
+   "https://apply.careers.microsoft.com/careers/job/1970393557006853?hl=en": {
+    "d": "2026-12-05",
+    "t": "Unified Global Black Belt Sales Specialist"
+   },
+   "https://apply.careers.microsoft.com/careers/job/1970393557110066?hl=en": {
+    "d": "2026-12-05",
+    "t": "Director, SMB Sales Lead, ASEAN"
+   }
+  },
+  "Mistral": {
+   "a2750775-f04f-4902-9137-8ea87fc4eec7": {
+    "d": "2026-12-05",
+    "t": "Lead AI Deployment Strategist, Neurips APAC"
+   },
+   "e84a6a9e-1e0b-4e69-9a78-24211001cff9": {
+    "d": "2026-12-05",
+    "t": "Applied AI, Technical Lead, Forward Deployed AI Engineer, Neurips APAC"
+   },
+   "fc7c3170-7e5c-4c6a-bceb-b3dacb025f84": {
+    "d": "2026-12-05",
+    "t": "AI Deployment Strategist, Industrial Engineering / Physics, Neurips APAC"
+   }
+  },
+  "MongoDB": {
+   "https://www.mongodb.com/careers/job/?gh_jid=7335567": {
+    "d": "2026-12-05",
+    "t": "Account Development Representative, French Speaking"
+   },
+   "https://www.mongodb.com/careers/job/?gh_jid=7337287": {
+    "d": "2026-12-05",
+    "t": "Account Development Representative, German Speaking"
+   },
+   "https://www.mongodb.com/careers/job/?gh_jid=8240010": {
+    "d": "2026-12-05",
+    "t": "Account Development Representative - Benelux/Nordics"
+   },
+   "https://www.mongodb.com/careers/job/?gh_jid=8273899": {
+    "d": "2026-12-05",
+    "t": "Account Development Representative - Arabic Speaking"
+   },
+   "https://www.mongodb.com/careers/job/?gh_jid=8305915": {
+    "d": "2026-12-05",
+    "t": "Account Development Representative - English Speaking (SDR/BDR)"
+   }
+  },
+  "NiCE": {
+   "https://boards.eu.greenhouse.io/nice/jobs/5006178101?gh_jid=5006178101": {
+    "d": "2026-12-05",
+    "t": "Senior Strategic Alliances Manager, GSI (SEA)"
+   },
+   "https://boards.eu.greenhouse.io/nice/jobs/5051937101?gh_jid=5051937101": {
+    "d": "2026-12-05",
+    "t": "Sales Enablement Strategist"
+   }
+  },
+  "Okta": {
+   "https://www.okta.com/company/careers/business-development/alliance-partnership-manager-8348116": {
+    "d": "2026-12-05",
+    "t": "Business Development"
+   },
+   "https://www.okta.com/company/careers/ga/apj-senior-sales-strategy-operations-manager-8433250": {
+    "d": "2026-12-05",
+    "t": "Business Development"
+   },
+   "https://www.okta.com/company/careers/marketing/head-of-apj-deal-desk-8222505": {
+    "d": "2026-12-05",
+    "t": "Business Development"
+   },
+   "https://www.okta.com/company/careers/sales/enterprise-account-executive-8288308": {
+    "d": "2026-12-05",
+    "t": "Business Development"
+   },
+   "https://www.okta.com/company/careers/sales/senior-solutions-engineer-asean-8333120": {
+    "d": "2026-12-05",
+    "t": "Business Development"
+   },
+   "https://www.okta.com/company/careers/sales/technical-enablement-business-partner-8397964": {
+    "d": "2026-12-05",
+    "t": "Business Development"
+   },
+   "https://www.okta.com/company/careers/sales/technical-enablement-business-partner-8401378": {
+    "d": "2026-12-05",
+    "t": "Technical Enablement Business Partner"
+   }
+  },
+  "OpenAI": {
+   "https://jobs.ashbyhq.com/openai/16596d69-1e40-499b-9d62-13e6f6a498de/application": {
+    "d": "2026-12-05",
+    "t": "Sales Development Leader, Singapore"
+   },
+   "https://jobs.ashbyhq.com/openai/1ddf1fcf-a647-4016-92c3-2da4b45d1b15/application": {
+    "d": "2026-12-05",
+    "t": "Manager, Deployment Lead, Forward Deployed Engineering (FDE) - Singapore"
+   },
+   "https://jobs.ashbyhq.com/openai/4c078f82-93b9-427c-8fd8-95de198884b4/application": {
+    "d": "2026-12-05",
+    "t": "Forward Deployed Engineer - Singapore"
+   },
+   "https://jobs.ashbyhq.com/openai/6dc6b517-c0e3-453d-924a-ffe13e36d28b/application": {
+    "d": "2026-12-05",
+    "t": "Sales Enablement Lead"
+   }
+  },
+  "Oracle": {},
+  "Palo Alto Networks": {
+   "https://jobs.paloaltonetworks.com/en/job/singapore/business-development-manager-unit-42/47263/101683745232": {
+    "d": "2026-12-05",
+    "t": "Business Development Manager - Unit 42"
+   },
+   "https://jobs.paloaltonetworks.com/en/job/singapore/director-gtm-operations-idira-japac/47263/103500089408": {
+    "d": "2026-12-05",
+    "t": "Director, GTM Operations IDIRA - JAPAC"
+   },
+   "https://jobs.paloaltonetworks.com/en/job/singapore/named-account-manager-clmb/47263/103242882528": {
+    "d": "2026-12-05",
+    "t": "Named Account Manager, CLMB"
+   },
+   "https://jobs.paloaltonetworks.com/en/job/singapore/named-account-manager-digital-natives-singapore/47263/101114492560": {
+    "d": "2026-12-05",
+    "t": "Named Account Manager, Digital Natives (Singapore)"
+   },
+   "https://jobs.paloaltonetworks.com/en/job/singapore/named-account-manager-enterprise/47263/103106637600": {
+    "d": "2026-12-05",
+    "t": "Named Account Manager, Enterprise"
+   },
+   "https://jobs.paloaltonetworks.com/en/job/singapore/named-account-manager-public-sector-singapore/47263/99144473232": {
+    "d": "2026-12-05",
+    "t": "Named Account Manager, Public Sector Singapore"
+   },
+   "https://jobs.paloaltonetworks.com/en/job/singapore/named-account-manager-public-sector/47263/96174868832": {
+    "d": "2026-12-05",
+    "t": "Named Account Manager, Public Sector"
+   },
+   "https://jobs.paloaltonetworks.com/en/job/singapore/principal-quantum-and-ngts-gtm-strategy-japac/47263/100750635888": {
+    "d": "2026-12-05",
+    "t": "Principal, Quantum & NGTS GTM Strategy - JAPAC"
+   },
+   "https://jobs.paloaltonetworks.com/en/job/singapore/sase-sales-specialist/47263/100374512544": {
+    "d": "2026-12-05",
+    "t": "SASE Sales Specialist"
+   },
+   "https://jobs.paloaltonetworks.com/en/job/singapore/sem-strategist/47263/97492028912": {
+    "d": "2026-12-05",
+    "t": "SEM Strategist"
+   },
+   "https://jobs.paloaltonetworks.com/en/job/singapore/senior-customer-success-engineer-cortex/47263/97159219952": {
+    "d": "2026-12-05",
+    "t": "Senior Customer Success Engineer (Cortex)"
+   },
+   "https://jobs.paloaltonetworks.com/en/job/singapore/senior-email-strategist/47263/96174869744": {
+    "d": "2026-12-05",
+    "t": "Senior Email Strategist"
+   },
+   "https://jobs.paloaltonetworks.com/en/job/singapore/solutions-consultant-2-enterprise/47263/100750635776": {
+    "d": "2026-12-05",
+    "t": "Solutions Consultant 2 (Enterprise)"
+   },
+   "https://jobs.paloaltonetworks.com/en/job/singapore/solutions-consultant-cambodia-laos-myanmar/47263/100055557024": {
+    "d": "2026-12-05",
+    "t": "Solutions Consultant (Cambodia, Laos, Myanmar)"
+   }
+  },
+  "Postman": {
+   "https://postman.wd108.myworkdayjobs.com/careers/job/Bangalore-India/Customer-Success-Engineer_JR1000152-1": {
+    "d": "2026-12-05",
+    "t": "Customer Success Engineer"
+   },
+   "https://postman.wd108.myworkdayjobs.com/careers/job/Bangalore-India/Solutions-Architect_JR1000160-1": {
+    "d": "2026-12-05",
+    "t": "Solutions Architect"
+   },
+   "https://postman.wd108.myworkdayjobs.com/careers/job/Cupertino-CA-US/Head-of-GTM-Systems---Engineering_JR1000090": {
+    "d": "2026-12-05",
+    "t": "Head of GTM Systems & Engineering"
+   },
+   "https://postman.wd108.myworkdayjobs.com/careers/job/Cupertino-CA-US/Senior-Commercial-Counsel_JR1000161": {
+    "d": "2026-12-05",
+    "t": "Senior Commercial Counsel"
+   },
+   "https://postman.wd108.myworkdayjobs.com/careers/job/London-UK/Solutions-Architect_JR1000166-1": {
+    "d": "2026-12-05",
+    "t": "Solutions Architect"
+   },
+   "https://postman.wd108.myworkdayjobs.com/careers/job/NYC-NY-US/Solutions-Engineer--New-Products_JR1000078": {
+    "d": "2026-12-05",
+    "t": "Solutions Engineer, New Products"
+   },
+   "https://postman.wd108.myworkdayjobs.com/careers/job/Remote-DC-US/Key-Account-Director_JR1000072-1": {
+    "d": "2026-12-05",
+    "t": "Key Account Director"
+   },
+   "https://postman.wd108.myworkdayjobs.com/careers/job/Remote-South-Korea/Account-Development_JR1000121": {
+    "d": "2026-12-05",
+    "t": "Account Development"
+   },
+   "https://postman.wd108.myworkdayjobs.com/careers/job/Remote-UK/Business-Development-Associate_JR1000125-1": {
+    "d": "2026-12-05",
+    "t": "Business Development Associate"
+   },
+   "https://postman.wd108.myworkdayjobs.com/careers/job/San-Francisco-CA-US/Commercial-Counsel_JR1000034": {
+    "d": "2026-12-05",
+    "t": "Commercial Counsel"
+   },
+   "https://postman.wd108.myworkdayjobs.com/careers/job/San-Francisco-CA-US/Customer-Success-Engineer_JR1000156": {
+    "d": "2026-12-05",
+    "t": "Customer Success Engineer"
+   },
+   "https://postman.wd108.myworkdayjobs.com/careers/job/San-Francisco-CA-US/Senior-Strategic-Solutions-Engineer_JR1000143": {
+    "d": "2026-12-05",
+    "t": "Senior Strategic Solutions Engineer"
+   },
+   "https://postman.wd108.myworkdayjobs.com/careers/job/San-Francisco-CA-US/Staff-Product-Manager_JR1000039": {
+    "d": "2026-12-05",
+    "t": "Staff Product Manager"
+   }
+  },
+  "Redis": {
+   "https://redis.io/company/careers/sales-development-representative-singapore-7af1f389-5b17-4e70-be49-7f0eee49621e/": {
+    "d": "2026-12-05",
+    "t": "Sales Development Representative - Singapore"
+   }
+  },
+  "Revolut": {
+   "https://www.revolut.com/en-SG/careers/position/enterprise-account-executive-mandarin-speaking-4b5c5c41-b16a-4876-bb9e-0d850c4af48a/": {
+    "d": "2026-12-05",
+    "t": "Enterprise Account Executive (Mandarin-Speaking)"
+   },
+   "https://www.revolut.com/en-SG/careers/team/business-development/": {
+    "d": "2026-12-05",
+    "t": "Business Development"
+   },
+   "https://www.revolut.com/en-SG/careers/team/credit/": {
+    "d": "2026-12-05",
+    "t": "Business Development"
+   },
+   "https://www.revolut.com/en-SG/careers/team/data/": {
+    "d": "2026-12-05",
+    "t": "Business Development"
+   },
+   "https://www.revolut.com/en-SG/careers/team/engineering/": {
+    "d": "2026-12-05",
+    "t": "Business Development"
+   }
+  },
+  "SAP": {
+   "https://jobs.sap.com/en/jobs/744000165074279/solution-sales-executive-business-ai-platform-baip/": {
+    "d": "2026-12-05",
+    "t": "Solution Sales Executive - Business AI & Platform (BAIP)"
+   },
+   "https://jobs.sap.com/en/jobs/744000165076411/solution-advisor-associate-sap-academy-for-customer-success-usa-newport-beach/": {
+    "d": "2026-12-05",
+    "t": "Solution Advisor Associate- SAP Academy for Customer Success - USA (Newport Beach)"
+   },
+   "https://jobs.sap.com/en/jobs/744000165091813/partner-enablement-specialist-fixed-term-contract/": {
+    "d": "2026-12-05",
+    "t": "Partner Enablement Specialist (fixed-term contract)"
+   },
+   "https://jobs.sap.com/en/jobs/744000165186412/digital-sales-executive-swedish-speaker/": {
+    "d": "2026-12-05",
+    "t": "Digital Sales Executive \u2014 Swedish Speaker"
+   },
+   "https://jobs.sap.com/en/jobs/744000165213058/senior-solution-sales-executive-ai-expertise/": {
+    "d": "2026-12-05",
+    "t": "Senior Solution Sales Executive - AI Expertise"
+   },
+   "https://jobs.sap.com/en/jobs/744000165227139/senior-solution-sales-executive-fmd-sap-walkme/": {
+    "d": "2026-12-05",
+    "t": "Senior Solution Sales Executive (f/m/d) SAP WalkMe"
+   },
+   "https://jobs.sap.com/en/jobs/744000165248959/senior-product-manager-for-sap-document-and-reporting-compliance/": {
+    "d": "2026-12-05",
+    "t": "(Senior) Product Manager for SAP Document and Reporting Compliance"
+   },
+   "https://jobs.sap.com/en/jobs/744000165251795/expert-product-manager-for-sap-document-and-reporting-compliance/": {
+    "d": "2026-12-05",
+    "t": "(Expert) Product Manager for SAP Document and Reporting Compliance"
+   },
+   "https://jobs.sap.com/en/jobs/744000165256499/senior-product-manager-for-sap-document-and-reporting-compliance/": {
+    "d": "2026-12-05",
+    "t": "(Senior) Product Manager for SAP Document and Reporting Compliance"
+   },
+   "https://jobs.sap.com/en/jobs/744000165304998/ixp-intern-commercial-finance-team/": {
+    "d": "2026-12-05",
+    "t": "iXp Intern - Commercial Finance Team"
+   },
+   "https://jobs.sap.com/en/jobs/744000165308565/sap-concur-senior-solution-sales-executive-nationals-southeast-region/": {
+    "d": "2026-12-05",
+    "t": "SAP Concur- Senior Solution Sales Executive, Nationals (Southeast Region)"
+   },
+   "https://jobs.sap.com/en/jobs/744000165310180/sap-concur-senior-solution-sales-executive-nationals-west-region/": {
+    "d": "2026-12-05",
+    "t": "SAP Concur- Senior Solution Sales Executive, Nationals(West Region)"
+   },
+   "https://jobs.sap.com/en/jobs/744000165310909/sap-concur-senior-solution-sales-executive-nationals-southeast-region/": {
+    "d": "2026-12-05",
+    "t": "SAP Concur- Senior Solution Sales Executive, Nationals (Southeast Region)"
+   },
+   "https://jobs.sap.com/en/jobs/744000165310919/sap-concur-senior-solution-sales-executive-nationals-southeast-region/": {
+    "d": "2026-12-05",
+    "t": "SAP Concur- Senior Solution Sales Executive, Nationals (Southeast Region)"
+   },
+   "https://jobs.sap.com/en/jobs/744000165311520/sap-concur-senior-solution-sales-executive-nationals-west-region/": {
+    "d": "2026-12-05",
+    "t": "SAP Concur- Senior Solution Sales Executive, Nationals(West Region)"
+   },
+   "https://jobs.sap.com/en/jobs/744000165316999/sap-concur-senior-solution-sales-executive-nationals-southeast-region/": {
+    "d": "2026-12-05",
+    "t": "SAP Concur- Senior Solution Sales Executive, Nationals (Southeast Region)"
+   },
+   "https://jobs.sap.com/en/jobs/744000165320269/product-management-specialist/": {
+    "d": "2026-12-05",
+    "t": "Product Management Specialist"
+   },
+   "https://jobs.sap.com/en/jobs/744000165327119/principal-product-manager-for-sap-business-data-cloud-context-and-ontology/": {
+    "d": "2026-12-05",
+    "t": "Principal Product Manager for SAP Business Data Cloud Context and Ontology"
+   }
+  },
+  "Sensata Technologies": {},
+  "SentinelOne": {
+   "https://www.sentinelone.com/jobs/?l=Singapore&gh_jid=7992713003": {
+    "d": "2026-12-05",
+    "t": "Enterprise Sales Representative"
+   },
+   "https://www.sentinelone.com/jobs/?l=Singapore&gh_jid=8011328003": {
+    "d": "2026-12-05",
+    "t": "MSSP Partner Development Manager"
+   },
+   "https://www.sentinelone.com/jobs/?l=Singapore&gh_jid=8203632003": {
+    "d": "2026-12-05",
+    "t": "Director, Channel Sales"
+   }
+  },
+  "ServiceNow": {
+   "https://careers.servicenow.com/jobs/jbr0001020/solution-architect/": {
+    "d": "2026-12-05",
+    "t": "Solution Architect"
+   },
+   "https://careers.servicenow.com/jobs/jbr0001033/senior-solution-sales-executive-crm-cpq/": {
+    "d": "2026-12-05",
+    "t": "Senior Solution Sales Executive - CRM - CPQ"
+   },
+   "https://careers.servicenow.com/jobs/jbr0001072/account-executive-crm-asean/": {
+    "d": "2026-12-05",
+    "t": "Account Executive \u2013 CRM (Asean)"
+   },
+   "https://careers.servicenow.com/jobs/jbr0001104/solution-architect/": {
+    "d": "2026-12-05",
+    "t": "Solution Architect"
+   },
+   "https://careers.servicenow.com/jobs/jbr0001184/sr-advisory-solution-consultant-crm-industry-workflows/": {
+    "d": "2026-12-05",
+    "t": "Sr Advisory Solution Consultant - CRM & Industry Workflows"
+   },
+   "https://careers.servicenow.com/jobs/jbr0001636/sr-sales-enablement-manager/": {
+    "d": "2026-12-05",
+    "t": "Sr Sales Enablement Manager"
+   },
+   "https://careers.servicenow.com/jobs/jbr0001924/senior-account-executive-crm-asean/": {
+    "d": "2026-12-05",
+    "t": "Senior Account Executive \u2013 CRM (Asean)"
+   },
+   "https://careers.servicenow.com/jobs/jbr0001997/advisory-solution-consultant-crm-industry-workflows/": {
+    "d": "2026-12-05",
+    "t": "Advisory Solution Consultant - CRM & Industry Workflows"
+   },
+   "https://careers.servicenow.com/jobs/jbr0002190/vp-risk-security-sales-apac/": {
+    "d": "2026-12-05",
+    "t": "VP, Risk & Security Sales, APAC"
+   },
+   "https://careers.servicenow.com/jobs/jbr0002225/enterprise-account-executive-public-sector/": {
+    "d": "2026-12-05",
+    "t": "Enterprise Account Executive, Public Sector"
+   },
+   "https://careers.servicenow.com/jobs/jbr0002487/partner-manager-singapore/": {
+    "d": "2026-12-05",
+    "t": "Partner Manager, Singapore"
+   },
+   "https://careers.servicenow.com/jobs/jbr0002843/advisory-specialist-solutions-consultant-asia/": {
+    "d": "2026-12-05",
+    "t": "Advisory Specialist Solutions Consultant (Asia)"
+   },
+   "https://careers.servicenow.com/jobs/jbr0002858/senior-advisory-specialist-solutions-consultant-asia/": {
+    "d": "2026-12-05",
+    "t": "Senior Advisory Specialist Solutions Consultant (Asia)"
+   },
+   "https://careers.servicenow.com/jobs/jbr0002866/partner-sales-manager-vnplussgplusmy/": {
+    "d": "2026-12-05",
+    "t": "Partner Sales Manager, VN+SG+MY"
+   },
+   "https://careers.servicenow.com/jobs/jbr0003063/crm-account-executive/": {
+    "d": "2026-12-05",
+    "t": "CRM Account Executive"
+   },
+   "https://careers.servicenow.com/jobs/jbr0003226/sr-advisory-solution-consultant-crm-industry-workflows/": {
+    "d": "2026-12-05",
+    "t": "Sr Advisory Solution Consultant - CRM & Industry Workflows"
+   },
+   "https://careers.servicenow.com/jobs/jbr0003437/senior-advisory-specialist-solutions-consultant-asia/": {
+    "d": "2026-12-05",
+    "t": "Senior Advisory Specialist Solutions Consultant (Asia)"
+   },
+   "https://careers.servicenow.com/jobs/jbr0003596/account-executive-security-and-risk/": {
+    "d": "2026-12-05",
+    "t": "Account Executive, Security and Risk"
+   },
+   "https://careers.servicenow.com/jobs/jbr0003603/sr-enterprise-account-executive-public-sector/": {
+    "d": "2026-12-05",
+    "t": "Sr Enterprise Account Executive, Public Sector"
+   },
+   "https://careers.servicenow.com/jobs/jbr0003725/sales-director-data-analytics/": {
+    "d": "2026-12-05",
+    "t": "Sales Director - Data & Analytics"
+   },
+   "https://careers.servicenow.com/jobs/jbr0003849/partner-sales-manager-distributors-apac/": {
+    "d": "2026-12-05",
+    "t": "Partner Sales Manager, Distributors - APAC"
+   },
+   "https://careers.servicenow.com/jobs/jbr0003862/solution-sales-executive-cyber-security-risk-csr/": {
+    "d": "2026-12-05",
+    "t": "Solution Sales Executive - Cyber Security & Risk (CSR)"
+   }
+  },
+  "Silverfort": {
+   "https://www.silverfort.com/careers/co/atlanta-georgia/64.471/regional-sales-manager-atlanta/all/": {
+    "d": "2026-12-05",
+    "t": "Regional Sales Manager, Atlanta"
+   },
+   "https://www.silverfort.com/careers/co/bangalore-india/5E.471-B9.50B/field-and-channel-marketing-manager-southeast-asia-and-india/all/": {
+    "d": "2026-12-05",
+    "t": "Field and Channel Marketing Manager - Southeast Asia and India"
+   },
+   "https://www.silverfort.com/careers/co/boston-massachusetts/0C.477/regional-sales-manager-new-england/all/": {
+    "d": "2026-12-05",
+    "t": "Regional Sales Manager - New England"
+   },
+   "https://www.silverfort.com/careers/co/dallas-texas/9B.275/commercial-sales-manager/all/": {
+    "d": "2026-12-05",
+    "t": "Commercial Sales Manager"
+   },
+   "https://www.silverfort.com/careers/co/london-united-kingdom/DB.D61/regional-sales-manager-uk/all/": {
+    "d": "2026-12-05",
+    "t": "Regional Sales Manager - UK"
+   },
+   "https://www.silverfort.com/careers/co/melbourne-australia/9E.47D/field-and-channel-marketing-manager-anz/all/": {
+    "d": "2026-12-05",
+    "t": "Field and Channel Marketing Manager - ANZ"
+   },
+   "https://www.silverfort.com/careers/co/minneapolis-minnesota/24.47C/sales-engineer-minnesota/all/": {
+    "d": "2026-12-05",
+    "t": "Sales Engineer - Minnesota"
+   },
+   "https://www.silverfort.com/careers/co/mumbai-india/5E.471/field-and-channel-marketing-manager-southeast-asia-and-india/all/": {
+    "d": "2026-12-05",
+    "t": "Field and Channel Marketing Manager - Southeast Asia and India"
+   },
+   "https://www.silverfort.com/careers/co/new-jersey/9E.279-AF.50E/regional-sales-manager-ny-nj/all/": {
+    "d": "2026-12-05",
+    "t": "Regional Sales Manager - NY/NJ"
+   },
+   "https://www.silverfort.com/careers/co/new-york-new-york/9E.279/regional-sales-manager-ny-nj/all/": {
+    "d": "2026-12-05",
+    "t": "Regional Sales Manager - NY/NJ"
+   },
+   "https://www.silverfort.com/careers/co/ohio/8E.C61/regional-sales-manager-ohio/all/": {
+    "d": "2026-12-05",
+    "t": "Regional Sales Manager - Ohio"
+   },
+   "https://www.silverfort.com/careers/co/ontario/38.177/regional-sales-manager-canada-east/all/": {
+    "d": "2026-12-05",
+    "t": "Regional Sales Manager - Canada East"
+   },
+   "https://www.silverfort.com/careers/co/paris-france/1F.27E/regional-sales-manager-france/all/": {
+    "d": "2026-12-05",
+    "t": "Regional Sales Manager - France"
+   },
+   "https://www.silverfort.com/careers/co/philadelphia-pennsylvania/A7.476/regional-sales-manager-philadelphia/all/": {
+    "d": "2026-12-05",
+    "t": "Regional Sales Manager, Philadelphia"
+   },
+   "https://www.silverfort.com/careers/co/sydney-australia/9E.47D-E1.405/field-and-channel-marketing-manager-anz/all/": {
+    "d": "2026-12-05",
+    "t": "Field and Channel Marketing Manager - ANZ"
+   },
+   "https://www.silverfort.com/careers/co/tel-aviv-israel/18.E6F/technical-enablement-manager/all/": {
+    "d": "2026-12-05",
+    "t": "Technical Enablement Manager"
+   },
+   "https://www.silverfort.com/careers/co/tel-aviv-israel/72.E67/product-manager/all/": {
+    "d": "2026-12-05",
+    "t": "Product Manager"
+   },
+   "https://www.silverfort.com/careers/co/tel-aviv-israel/89.47C/solutions-architect-cloud-identity-security/all/": {
+    "d": "2026-12-05",
+    "t": "Solutions Architect, Cloud Identity Security"
+   },
+   "https://www.silverfort.com/careers/co/tel-aviv-israel/A0.477/product-manager-ai-platform/all/": {
+    "d": "2026-12-05",
+    "t": "Product Manager- AI Platform"
+   },
+   "https://www.silverfort.com/careers/co/united-states/5E.F6A/senior-sales-operations-analyst/all/": {
+    "d": "2026-12-05",
+    "t": "Senior Sales Operations Analyst"
+   },
+   "https://www.silverfort.com/careers/co/united-states/CB.F60/channel-account-manager-south-east/all/": {
+    "d": "2026-12-05",
+    "t": "Channel Account Manager - South East"
+   }
+  },
+  "Snowflake": {
+   "https://careers.snowflake.com/us/en/job/SNCOUS4F1EB3EA113A43118F22820E2A4EBBDFEXTERNALENUSC6B398BE85DB43909C41563185039DFB/Majors-Account-Executive": {
+    "d": "2026-12-05",
+    "t": "Majors Account Executive"
+   },
+   "https://careers.snowflake.com/us/en/job/SNCOUS614308373E2A4F73B50BCFFA61A8D1A6EXTERNALENUS2C5D58168A1449B8B6D76EC66B3595B0/Sales-Enablement-Principal": {
+    "d": "2026-12-05",
+    "t": "Sales Enablement, Principal"
+   },
+   "https://careers.snowflake.com/us/en/job/SNCOUSB7365BADB5264D9486611F0DEB47C149EXTERNALENUS98178A491AC941E8B8005E7990E20C5C/Global-Account-Manager-FSI": {
+    "d": "2026-12-05",
+    "t": "Global Account Manager, FSI"
+   },
+   "https://careers.snowflake.com/us/en/job/SNCOUSEB3032AA197F41389BE7A542A37467E0EXTERNALENUS87A3A6CEE7A24EC48B25F17A49BEFF4D/Account-Executive": {
+    "d": "2026-12-05",
+    "t": "Account Executive"
+   }
+  },
+  "Stripe": {
+   "https://stripe.com/careers/listing/account-executive-ai-sales/8332467": {
+    "d": "2026-12-05",
+    "t": "Account Executive, AI Sales"
+   },
+   "https://stripe.com/careers/listing/account-executive-amer-platform-growth-velocity/8274927": {
+    "d": "2026-12-05",
+    "t": "Account Executive, Amer Platform (Growth Velocity)"
+   },
+   "https://stripe.com/careers/listing/account-executive-commercial-grower-japan/8345653": {
+    "d": "2026-12-05",
+    "t": "Account Executive (Commercial Grower, Japan)"
+   },
+   "https://stripe.com/careers/listing/account-executive-commercial-grower/8123027": {
+    "d": "2026-12-05",
+    "t": "Account Executive, Commercial (Grower)"
+   },
+   "https://stripe.com/careers/listing/account-executive-commercial-hunter-japan/7789539": {
+    "d": "2026-12-05",
+    "t": "Account Executive, Commercial Hunter Japan"
+   },
+   "https://stripe.com/careers/listing/account-executive-commercial-hunter/7277406": {
+    "d": "2026-12-05",
+    "t": "Account Executive, Commercial (Hunter)"
+   },
+   "https://stripe.com/careers/listing/account-executive-commercial-hunter/8379538": {
+    "d": "2026-12-05",
+    "t": "Account Executive, Commercial Hunter"
+   },
+   "https://stripe.com/careers/listing/account-executive-commercial-scaled-grower/8411021": {
+    "d": "2026-12-05",
+    "t": "Account Executive, Commercial Scaled Grower"
+   },
+   "https://stripe.com/careers/listing/account-executive-commercial-smb-india/8352489": {
+    "d": "2026-12-05",
+    "t": "Account Executive, Commercial & SMB (India)"
+   },
+   "https://stripe.com/careers/listing/account-executive-dach-commercial-existing-business/8201690": {
+    "d": "2026-12-05",
+    "t": "Account Executive, DACH, Commercial (Existing Business)"
+   },
+   "https://stripe.com/careers/listing/account-executive-enterprise-grower-french-speaking/8284962": {
+    "d": "2026-12-05",
+    "t": "Account Executive - Enterprise (Grower) - French Speaking"
+   },
+   "https://stripe.com/careers/listing/account-executive-enterprise-grower-israel/8114458": {
+    "d": "2026-12-05",
+    "t": "Account Executive, Enterprise Grower (Israel)"
+   },
+   "https://stripe.com/careers/listing/account-executive-enterprise-grower/8319488": {
+    "d": "2026-12-05",
+    "t": "Account Executive- Enterprise Grower"
+   },
+   "https://stripe.com/careers/listing/account-executive-enterprise-hunter-belgium/8284970": {
+    "d": "2026-12-05",
+    "t": "Account Executive - Enterprise (Hunter) - Belgium"
+   },
+   "https://stripe.com/careers/listing/account-executive-enterprise-hunter-french-speaking/8202836": {
+    "d": "2026-12-05",
+    "t": "Account Executive, Enterprise Hunter (French-speaking)"
+   },
+   "https://stripe.com/careers/listing/account-executive-enterprise-hunter-japan/7528816": {
+    "d": "2026-12-05",
+    "t": "Account Executive, Enterprise Hunter Japan"
+   },
+   "https://stripe.com/careers/listing/account-executive-enterprise-irish-market/8420599": {
+    "d": "2026-12-05",
+    "t": "Account Executive, Enterprise, Irish Market"
+   },
+   "https://stripe.com/careers/listing/account-executive-enterprise-korean-speaking-singapore-based/8348835": {
+    "d": "2026-12-05",
+    "t": "Account Executive Enterprise (Korean-speaking, Singapore based)"
+   },
+   "https://stripe.com/careers/listing/account-executive-enterprise-platforms-grower/7576967": {
+    "d": "2026-12-05",
+    "t": "Account Executive, Enterprise Platforms (Grower)"
+   },
+   "https://stripe.com/careers/listing/account-executive-enterprise-southeast-asia/8348731": {
+    "d": "2026-12-05",
+    "t": "Account Executive, Enterprise (Southeast Asia)"
+   },
+   "https://stripe.com/careers/listing/account-executive-enterprise/8079514": {
+    "d": "2026-12-05",
+    "t": "Account Executive, Enterprise"
+   },
+   "https://stripe.com/careers/listing/account-executive-existing-business-central-eastern-europe/8119697": {
+    "d": "2026-12-05",
+    "t": "Account Executive, Existing Business (Central Eastern Europe)"
+   },
+   "https://stripe.com/careers/listing/account-executive-existing-business-french/8286680": {
+    "d": "2026-12-05",
+    "t": "Account Executive, Existing Business, French"
+   },
+   "https://stripe.com/careers/listing/account-executive-existing-business-iberia/8241322": {
+    "d": "2026-12-05",
+    "t": "Account Executive, Existing Business, Iberia"
+   },
+   "https://stripe.com/careers/listing/account-executive-existing-business/8241299": {
+    "d": "2026-12-05",
+    "t": "Account Executive, Existing Business"
+   },
+   "https://stripe.com/careers/listing/account-executive-financial-services-existing-business/8048193": {
+    "d": "2026-12-05",
+    "t": "Account Executive, Financial Services, Existing Business"
+   },
+   "https://stripe.com/careers/listing/account-executive-funded-startups-cee/8392755": {
+    "d": "2026-12-05",
+    "t": "Account Executive, Funded Startups (CEE)"
+   },
+   "https://stripe.com/careers/listing/account-executive-funded-startups-dach/8271659": {
+    "d": "2026-12-05",
+    "t": "Account Executive, Funded Startups DACH"
+   },
+   "https://stripe.com/careers/listing/account-executive-funded-startups-french/8328116": {
+    "d": "2026-12-05",
+    "t": "Account Executive - Funded Startups - French"
+   },
+   "https://stripe.com/careers/listing/account-executive-large-users-platforms-china-market/8349777": {
+    "d": "2026-12-05",
+    "t": "Account Executive, Large Users Platforms (China Market)"
+   },
+   "https://stripe.com/careers/listing/account-executive-money-management-issuing-and-treasury/8323732": {
+    "d": "2026-12-05",
+    "t": "Account Executive, Money Management- Issuing and Treasury"
+   },
+   "https://stripe.com/careers/listing/account-executive-new-business-italy/8421102": {
+    "d": "2026-12-05",
+    "t": "Account Executive , New Business - Italy"
+   },
+   "https://stripe.com/careers/listing/account-executive-new-business-smb-french/8328106": {
+    "d": "2026-12-05",
+    "t": "Account Executive, New Business - SMB - French"
+   },
+   "https://stripe.com/careers/listing/account-executive-new-business-uk-financial-services-banking/8395417": {
+    "d": "2026-12-05",
+    "t": "Account Executive, New Business, UK Financial Services, Banking"
+   },
+   "https://stripe.com/careers/listing/account-executive-nordics-hunter/8284974": {
+    "d": "2026-12-05",
+    "t": "Account Executive - Nordics (Hunter)"
+   },
+   "https://stripe.com/careers/listing/account-executive-platforms-enterprise-hunter-japan/8324997": {
+    "d": "2026-12-05",
+    "t": "Account Executive, Platforms Enterprise ( Hunter ) Japan"
+   },
+   "https://stripe.com/careers/listing/account-executive-platforms-hunter-german-fluency/8129702": {
+    "d": "2026-12-05",
+    "t": "Account Executive, Platforms Hunter (German fluency)"
+   },
+   "https://stripe.com/careers/listing/account-executive-platforms-hunter/8249652": {
+    "d": "2026-12-05",
+    "t": "Account Executive, Platforms (Hunter)"
+   },
+   "https://stripe.com/careers/listing/account-executive-platforms-large-users-grower/8330795": {
+    "d": "2026-12-05",
+    "t": "Account Executive, Platforms Large Users (Grower)"
+   },
+   "https://stripe.com/careers/listing/account-executive-platforms-large-users-india/8358823": {
+    "d": "2026-12-05",
+    "t": "Account Executive, Platforms Large Users (India)"
+   },
+   "https://stripe.com/careers/listing/account-executive-platforms-lfc-spanish-speaking/8284965": {
+    "d": "2026-12-05",
+    "t": "Account Executive - Platforms (LFC) - Spanish Speaking"
+   },
+   "https://stripe.com/careers/listing/account-executive-platforms-nordic-region/8241304": {
+    "d": "2026-12-05",
+    "t": "Account Executive, Platforms (Nordic Region)"
+   },
+   "https://stripe.com/careers/listing/account-executive-product-billing-japanese-fluency/8188088": {
+    "d": "2026-12-05",
+    "t": "Account Executive Product - Billing (Japanese Fluency)"
+   },
+   "https://stripe.com/careers/listing/account-executive-product-buy-now-pay-later-aunz/8174148": {
+    "d": "2026-12-05",
+    "t": "Account Executive, Product - Buy Now Pay Later (AUNZ)"
+   },
+   "https://stripe.com/careers/listing/account-executive-product-crypto-stablecoins/8412977": {
+    "d": "2026-12-05",
+    "t": "Account Executive, Product Crypto/Stablecoins"
+   },
+   "https://stripe.com/careers/listing/account-executive-product-crypto-stablecoins/8412983": {
+    "d": "2026-12-05",
+    "t": "Account Executive Product, Crypto/Stablecoins"
+   },
+   "https://stripe.com/careers/listing/account-executive-product-fraud-risk-aunz/8355353": {
+    "d": "2026-12-05",
+    "t": "Account Executive Product, Fraud & Risk (AUNZ)"
+   },
+   "https://stripe.com/careers/listing/account-executive-product-fraud-risk-mandarin-speaking/8355357": {
+    "d": "2026-12-05",
+    "t": "Account Executive Product, Fraud & Risk (Mandarin-speaking)"
+   },
+   "https://stripe.com/careers/listing/account-executive-product-fraud-risk/8181024": {
+    "d": "2026-12-05",
+    "t": "Account Executive Product - Fraud & Risk"
+   },
+   "https://stripe.com/careers/listing/account-executive-product-fraud-risk/8271657": {
+    "d": "2026-12-05",
+    "t": "Account Executive Product - Fraud & Risk"
+   },
+   "https://stripe.com/careers/listing/account-executive-product-global-payouts-hunter/8213481": {
+    "d": "2026-12-05",
+    "t": "Account Executive, Product (Global Payouts - Hunter)"
+   },
+   "https://stripe.com/careers/listing/account-executive-product-global-selling/8174141": {
+    "d": "2026-12-05",
+    "t": "Account Executive Product - Global Selling"
+   },
+   "https://stripe.com/careers/listing/account-executive-product-issuing-treasury-grower/8190044": {
+    "d": "2026-12-05",
+    "t": "Account Executive, Product - Issuing & Treasury (Grower)"
+   },
+   "https://stripe.com/careers/listing/account-executive-product-issuing-treasury/8203649": {
+    "d": "2026-12-05",
+    "t": "Account Executive Product - Issuing & Treasury"
+   },
+   "https://stripe.com/careers/listing/account-executive-product-local-payment-methods/8174160": {
+    "d": "2026-12-05",
+    "t": "Account Executive, Product - Local Payment Methods"
+   },
+   "https://stripe.com/careers/listing/account-executive-product-payouts-hunter/8196269": {
+    "d": "2026-12-05",
+    "t": "Account Executive, Product (Payouts) - Hunter"
+   },
+   "https://stripe.com/careers/listing/account-executive-product-sales-billing-french-speaking/8196254": {
+    "d": "2026-12-05",
+    "t": "Account Executive, Product Sales (Billing) - French speaking"
+   },
+   "https://stripe.com/careers/listing/account-executive-product-sales-billing-grower/8215758": {
+    "d": "2026-12-05",
+    "t": "Account Executive, Product Sales, Billing (Grower)"
+   },
+   "https://stripe.com/careers/listing/account-executive-product-sales-billing/8190050": {
+    "d": "2026-12-05",
+    "t": "Account Executive, Product Sales - Billing"
+   },
+   "https://stripe.com/careers/listing/account-executive-product-sales-data/8190059": {
+    "d": "2026-12-05",
+    "t": "Account Executive, Product Sales (Data)"
+   },
+   "https://stripe.com/careers/listing/account-executive-product-sales-link/8040940": {
+    "d": "2026-12-05",
+    "t": "Account Executive, Product Sales - Link"
+   },
+   "https://stripe.com/careers/listing/account-executive-product-sales-metronome-hunter/8029043": {
+    "d": "2026-12-05",
+    "t": "Account Executive, Product Sales, Metronome (Hunter)"
+   },
+   "https://stripe.com/careers/listing/account-executive-product-sales-metronome/8154295": {
+    "d": "2026-12-05",
+    "t": "Account Executive, Product Sales, Metronome"
+   },
+   "https://stripe.com/careers/listing/account-executive-product-sales-metronome/8190042": {
+    "d": "2026-12-05",
+    "t": "Account Executive, Product Sales, Metronome"
+   },
+   "https://stripe.com/careers/listing/account-executive-product-sales-open-issuance/8190057": {
+    "d": "2026-12-05",
+    "t": "Account Executive, Product Sales - Open Issuance"
+   },
+   "https://stripe.com/careers/listing/account-executive-product-sales-terminal-enterprise-retail/8316059": {
+    "d": "2026-12-05",
+    "t": "Account Executive, Product Sales (Terminal), Enterprise Retail"
+   },
+   "https://stripe.com/careers/listing/account-executive-saas-platforms-grower/8241294": {
+    "d": "2026-12-05",
+    "t": "Account Executive, SaaS Platforms Grower"
+   },
+   "https://stripe.com/careers/listing/account-executive-smb-benelux-english-speaking/8322584": {
+    "d": "2026-12-05",
+    "t": "Account Executive, SMB, Benelux (English speaking)"
+   },
+   "https://stripe.com/careers/listing/account-executive-smb-commercial-existing-business/8286655": {
+    "d": "2026-12-05",
+    "t": "Account Executive, SMB Commercial - Existing Business"
+   },
+   "https://stripe.com/careers/listing/account-executive-smb-grower-cee/8322582": {
+    "d": "2026-12-05",
+    "t": "Account Executive, SMB Grower (CEE)"
+   },
+   "https://stripe.com/careers/listing/account-executive-smb-grower-dach/8286685": {
+    "d": "2026-12-05",
+    "t": "Account Executive, SMB Grower (DACH)"
+   },
+   "https://stripe.com/careers/listing/account-executive-smb-grower-french-speaking/8250475": {
+    "d": "2026-12-05",
+    "t": "Account Executive, SMB Grower (French speaking)"
+   },
+   "https://stripe.com/careers/listing/account-executive-smb-grower-japan/8345657": {
+    "d": "2026-12-05",
+    "t": "Account Executive (SMB Grower, Japan )"
+   },
+   "https://stripe.com/careers/listing/account-executive-smb-grower/8156996": {
+    "d": "2026-12-05",
+    "t": "Account Executive, SMB (Grower)"
+   },
+   "https://stripe.com/careers/listing/account-executive-smb-hunter-dach/8213057": {
+    "d": "2026-12-05",
+    "t": "Account Executive, SMB Hunter (DACH)"
+   },
+   "https://stripe.com/careers/listing/account-executive-smb-hunter-southeast-asia/8354764": {
+    "d": "2026-12-05",
+    "t": "Account Executive - SMB Hunter - Southeast Asia"
+   },
+   "https://stripe.com/careers/listing/account-executive-smb-hunter/8287918": {
+    "d": "2026-12-05",
+    "t": "Account Executive, SMB Hunter"
+   },
+   "https://stripe.com/careers/listing/account-executive-smb-hunter/8330808": {
+    "d": "2026-12-05",
+    "t": "Account Executive, SMB Hunter"
+   },
+   "https://stripe.com/careers/listing/account-executive-smb-velocity-hunter-spanish-speaking/8318707": {
+    "d": "2026-12-05",
+    "t": "Account Executive, SMB, Velocity Hunter, Spanish speaking"
+   },
+   "https://stripe.com/careers/listing/account-executive-startup-china-market/7893199": {
+    "d": "2026-12-05",
+    "t": "Account Executive, Startup (China Market)"
+   },
+   "https://stripe.com/careers/listing/account-executive-startup-saas-platforms-scaled-uk-hunter/8288876": {
+    "d": "2026-12-05",
+    "t": "Account Executive - Startup SaaS Platforms, Scaled UK Hunter"
+   },
+   "https://stripe.com/careers/listing/account-executive-startups-ai-korean-speaking-singapore-based/8349481": {
+    "d": "2026-12-05",
+    "t": "Account Executive - Startups & AI (Korean Speaking, Singapore based)"
+   },
+   "https://stripe.com/careers/listing/account-executive-startups-ai-new-zealand/8349479": {
+    "d": "2026-12-05",
+    "t": "Account Executive - Startups & AI, New Zealand"
+   },
+   "https://stripe.com/careers/listing/account-executive-startups-existing-business/8319491": {
+    "d": "2026-12-05",
+    "t": "Account Executive, Startups - Existing Business"
+   },
+   "https://stripe.com/careers/listing/account-executive-startups-grower-australia/8351500": {
+    "d": "2026-12-05",
+    "t": "Account Executive - Startups (Grower), Australia"
+   },
+   "https://stripe.com/careers/listing/account-executive-startups-grower-india/8352487": {
+    "d": "2026-12-05",
+    "t": "Account Executive - Startups, Grower (India)"
+   },
+   "https://stripe.com/careers/listing/account-executive-startups-grower-italian-fluency/8319823": {
+    "d": "2026-12-05",
+    "t": "Account Executive, Startups - Grower (Italian Fluency)"
+   },
+   "https://stripe.com/careers/listing/account-executive-startups-grower/8280266": {
+    "d": "2026-12-05",
+    "t": "Account Executive, Startups (Grower)"
+   },
+   "https://stripe.com/careers/listing/account-executive-startups-grower/8287920": {
+    "d": "2026-12-05",
+    "t": "Account Executive, Startups (Grower)"
+   },
+   "https://stripe.com/careers/listing/account-executive-startups-platforms-scaled-grower-french-fluency/8119498": {
+    "d": "2026-12-05",
+    "t": "Account Executive, Startups Platforms Scaled Grower (French fluency)"
+   },
+   "https://stripe.com/careers/listing/account-executive-startups-southeast-asia/8349475": {
+    "d": "2026-12-05",
+    "t": "Account Executive - Startups, Southeast Asia"
+   },
+   "https://stripe.com/careers/listing/account-executive-startups-uki/8329747": {
+    "d": "2026-12-05",
+    "t": "Account Executive - Startups UKI"
+   },
+   "https://stripe.com/careers/listing/account-executive-strategics/8319452": {
+    "d": "2026-12-05",
+    "t": "Account Executive, Strategics"
+   },
+   "https://stripe.com/careers/listing/account-executive-travel-ticketing-hospitality-hunter/8284978": {
+    "d": "2026-12-05",
+    "t": "Account Executive - Travel, Ticketing & Hospitality (Hunter)"
+   },
+   "https://stripe.com/careers/listing/account-executive-uk-commercial-hunter/8130729": {
+    "d": "2026-12-05",
+    "t": "Account Executive, UK Commercial Hunter"
+   },
+   "https://stripe.com/careers/listing/account-executive-velocity-platforms-hunter/8267841": {
+    "d": "2026-12-05",
+    "t": "Account Executive, Velocity Platforms (Hunter)"
+   },
+   "https://stripe.com/careers/listing/account-executive-velocity-platforms-hunter/8304836": {
+    "d": "2026-12-05",
+    "t": "Account Executive, Velocity Platforms (Hunter)"
+   },
+   "https://stripe.com/careers/listing/account-executive-velocity-platforms-hunter/8304841": {
+    "d": "2026-12-05",
+    "t": "Account Executive, Velocity Platforms (Hunter)"
+   },
+   "https://stripe.com/careers/listing/account-executive-velocity-smb-grower/8195480": {
+    "d": "2026-12-05",
+    "t": "Account Executive - Velocity SMB Grower"
+   },
+   "https://stripe.com/careers/listing/account-executive-velocity-smb-hunter/8195478": {
+    "d": "2026-12-05",
+    "t": "Account Executive, Velocity SMB Hunter"
+   },
+   "https://stripe.com/careers/listing/amer-data-analyst-sales-strategy-and-operations/8354566": {
+    "d": "2026-12-05",
+    "t": "AMER Data Analyst - Sales Strategy and Operations"
+   }
+  },
+  "TD SYNNEX": {
+   "https://careers.tdsynnex.com/us/en/job/R44841/Product-Manager": {
+    "d": "2026-12-05",
+    "t": "Product Manager"
+   },
+   "https://careers.tdsynnex.com/us/en/job/R44842/Presales-Consultant": {
+    "d": "2026-12-05",
+    "t": "Presales Consultant"
+   },
+   "https://careers.tdsynnex.com/us/en/job/R51086/Product-Manager": {
+    "d": "2026-12-05",
+    "t": "Product Manager"
+   },
+   "https://careers.tdsynnex.com/us/en/job/R55190/Account-Manager": {
+    "d": "2026-12-05",
+    "t": "Account Manager"
+   },
+   "https://careers.tdsynnex.com/us/en/job/R55310/Product-Manager": {
+    "d": "2026-12-05",
+    "t": "Product Manager"
+   },
+   "https://careers.tdsynnex.com/us/en/job/R55657/Product-Manager-II-AP": {
+    "d": "2026-12-05",
+    "t": "Product Manager II (AP)"
+   },
+   "https://careers.tdsynnex.com/us/en/job/R55729/Product-Manager-Azure-ISV": {
+    "d": "2026-12-05",
+    "t": "Product Manager - Azure ISV"
+   },
+   "https://careers.tdsynnex.com/us/en/job/R56213/Product-Manager-HPE": {
+    "d": "2026-12-05",
+    "t": "Product Manager, HPE"
+   },
+   "https://careers.tdsynnex.com/us/en/job/R57126/Product-Manager": {
+    "d": "2026-12-05",
+    "t": "Product Manager"
+   }
+  },
+  "Twilio": {
+   "https://jobs.twilio.com/careers/job/1099537573634": {
+    "d": "2026-12-05",
+    "t": "New Business Account Executive"
+   },
+   "https://jobs.twilio.com/careers/job/1099555348453": {
+    "d": "2026-12-05",
+    "t": "Solution Engineer"
+   },
+   "https://jobs.twilio.com/careers/job/1099557115295": {
+    "d": "2026-12-05",
+    "t": "Senior Account Executive"
+   },
+   "https://jobs.twilio.com/careers/job/1099557271285": {
+    "d": "2026-12-05",
+    "t": "Presales Architect"
+   },
+   "https://jobs.twilio.com/careers/job/1099557271299": {
+    "d": "2026-12-05",
+    "t": "Presales Architect"
+   },
+   "https://jobs.twilio.com/careers/settings": {
+    "d": "2026-12-05",
+    "t": "Presales Architect"
+   }
+  },
+  "Veeam": {
+   "https://careers.veeam.com/job/alpharetta/sales-systems-engineer-ii/22681/104151963184": {
+    "d": "2026-12-05",
+    "t": "Sales Systems Engineer II"
+   },
+   "https://careers.veeam.com/job/singapore/partner-solution-architect-data-and-ai-security/22681/102500221808": {
+    "d": "2026-12-05",
+    "t": "Partner Solution Architect - Data & AI Security"
+   },
+   "https://careers.veeam.com/job/singapore/senior-partner-manager-data-and-ai-security/22681/102500224736": {
+    "d": "2026-12-05",
+    "t": "Senior Partner Manager - Data & AI Security"
+   },
+   "https://careers.veeam.com/job/singapore/technical-account-manager/22681/98162355840": {
+    "d": "2026-12-05",
+    "t": "Technical Account Manager"
+   }
+  },
+  "Verkada": {
+   "https://job-boards.greenhouse.io/verkada/jobs/4086535007": {
+    "d": "2026-12-05",
+    "t": "Sales Development Representative (AAE), Bay Area"
+   },
+   "https://job-boards.greenhouse.io/verkada/jobs/4086576007": {
+    "d": "2026-12-05",
+    "t": "Sales Strategy and Operations Associate"
+   },
+   "https://job-boards.greenhouse.io/verkada/jobs/4086589007": {
+    "d": "2026-12-05",
+    "t": "Account Executive, Sydney"
+   },
+   "https://job-boards.greenhouse.io/verkada/jobs/4087046007": {
+    "d": "2026-12-05",
+    "t": "Account Executive, Territory (Mid-Market)"
+   },
+   "https://job-boards.greenhouse.io/verkada/jobs/4087051007": {
+    "d": "2026-12-05",
+    "t": "Account Executive, Territory (Mid-Market)"
+   },
+   "https://job-boards.greenhouse.io/verkada/jobs/4087134007": {
+    "d": "2026-12-05",
+    "t": "Account Executive, France"
+   },
+   "https://job-boards.greenhouse.io/verkada/jobs/4087164007": {
+    "d": "2026-12-05",
+    "t": "Solutions Engineer"
+   },
+   "https://job-boards.greenhouse.io/verkada/jobs/4087170007": {
+    "d": "2026-12-05",
+    "t": "Sales Development Representative (AAE), Salt Lake City"
+   },
+   "https://job-boards.greenhouse.io/verkada/jobs/4103490007": {
+    "d": "2026-12-05",
+    "t": "Account Executive, Territory (Mid-Market)"
+   },
+   "https://job-boards.greenhouse.io/verkada/jobs/4103493007": {
+    "d": "2026-12-05",
+    "t": "Account Executive, Territory (Mid-Market)"
+   },
+   "https://job-boards.greenhouse.io/verkada/jobs/4128860007": {
+    "d": "2026-12-05",
+    "t": "Global Enterprise Account Executive"
+   },
+   "https://job-boards.greenhouse.io/verkada/jobs/4134175007": {
+    "d": "2026-12-05",
+    "t": "Account Executive, Territory (Mid-Market)"
+   },
+   "https://job-boards.greenhouse.io/verkada/jobs/4135236007": {
+    "d": "2026-12-05",
+    "t": "Account Executive, Territory (Mid-Market)"
+   },
+   "https://job-boards.greenhouse.io/verkada/jobs/4135260007": {
+    "d": "2026-12-05",
+    "t": "Account Executive, UK"
+   },
+   "https://job-boards.greenhouse.io/verkada/jobs/4135267007": {
+    "d": "2026-12-05",
+    "t": "Sales Development Representative (AAE), Phoenix"
+   },
+   "https://job-boards.greenhouse.io/verkada/jobs/4135271007": {
+    "d": "2026-12-05",
+    "t": "Sales Development Representative (AAE), Tampa"
+   },
+   "https://job-boards.greenhouse.io/verkada/jobs/4135277007": {
+    "d": "2026-12-05",
+    "t": "Associate Solutions Engineer, San Mateo"
+   },
+   "https://job-boards.greenhouse.io/verkada/jobs/4140280007": {
+    "d": "2026-12-05",
+    "t": "Account Executive\u3000\uff08TOKYO)"
+   },
+   "https://job-boards.greenhouse.io/verkada/jobs/4140391007": {
+    "d": "2026-12-05",
+    "t": "Channel Sales Manager, Sydney (NSW)"
+   },
+   "https://job-boards.greenhouse.io/verkada/jobs/4140486007": {
+    "d": "2026-12-05",
+    "t": "Enterprise Account Executive - France"
+   },
+   "https://job-boards.greenhouse.io/verkada/jobs/4140525007": {
+    "d": "2026-12-05",
+    "t": "Enterprise Account Executive, NSW"
+   },
+   "https://job-boards.greenhouse.io/verkada/jobs/4140713007": {
+    "d": "2026-12-05",
+    "t": "Global Solutions Engineer"
+   },
+   "https://job-boards.greenhouse.io/verkada/jobs/4140723007": {
+    "d": "2026-12-05",
+    "t": "Enterprise Account Executive, M\u00e9xico"
+   },
+   "https://job-boards.greenhouse.io/verkada/jobs/4144772007": {
+    "d": "2026-12-05",
+    "t": "Marketing (Sales) Development Representative"
+   },
+   "https://job-boards.greenhouse.io/verkada/jobs/4185105007": {
+    "d": "2026-12-05",
+    "t": "Solutions Engineering Manager, Select & Territory"
+   },
+   "https://job-boards.greenhouse.io/verkada/jobs/4247993007": {
+    "d": "2026-12-05",
+    "t": "Account Executive, Select, Phoenix"
+   },
+   "https://job-boards.greenhouse.io/verkada/jobs/4247996007": {
+    "d": "2026-12-05",
+    "t": "Account Executive, Select, Salt Lake City (Mid-Market)"
+   },
+   "https://job-boards.greenhouse.io/verkada/jobs/4248001007": {
+    "d": "2026-12-05",
+    "t": "Account Executive, Select, Austin"
+   },
+   "https://job-boards.greenhouse.io/verkada/jobs/4248006007": {
+    "d": "2026-12-05",
+    "t": "Account Executive, Select, New York City (Mid-Market)"
+   },
+   "https://job-boards.greenhouse.io/verkada/jobs/4388198007": {
+    "d": "2026-12-05",
+    "t": "Account Executive, Select, San Mateo"
+   },
+   "https://job-boards.greenhouse.io/verkada/jobs/4520965007": {
+    "d": "2026-12-05",
+    "t": "Sales Development Representative (AAE), New York City"
+   },
+   "https://job-boards.greenhouse.io/verkada/jobs/4669998007": {
+    "d": "2026-12-05",
+    "t": "Enterprise Solutions Engineer, Central Corp"
+   },
+   "https://job-boards.greenhouse.io/verkada/jobs/4733685007": {
+    "d": "2026-12-05",
+    "t": "Enterprise Sales Enablement Manager"
+   },
+   "https://job-boards.greenhouse.io/verkada/jobs/4763013007": {
+    "d": "2026-12-05",
+    "t": "Account Executive, New Zealand"
+   },
+   "https://job-boards.greenhouse.io/verkada/jobs/4775290007": {
+    "d": "2026-12-05",
+    "t": "Sales Development Representative - Sydney"
+   },
+   "https://job-boards.greenhouse.io/verkada/jobs/4866484007": {
+    "d": "2026-12-05",
+    "t": "Account Executive (Osaka)"
+   },
+   "https://job-boards.greenhouse.io/verkada/jobs/4911923007": {
+    "d": "2026-12-05",
+    "t": "Account Executive, Seoul"
+   },
+   "https://job-boards.greenhouse.io/verkada/jobs/4913872007": {
+    "d": "2026-12-05",
+    "t": "Enterprise Account Executive, Tokyo"
+   },
+   "https://job-boards.greenhouse.io/verkada/jobs/4987436007": {
+    "d": "2026-12-05",
+    "t": "Lead Product Manager, New Alarms Product"
+   },
+   "https://job-boards.greenhouse.io/verkada/jobs/5009999007": {
+    "d": "2026-12-05",
+    "t": "Channel Sales Manager, Sweden"
+   },
+   "https://job-boards.greenhouse.io/verkada/jobs/5023364007": {
+    "d": "2026-12-05",
+    "t": "Lead Product Manager, New Alarms Product"
+   },
+   "https://job-boards.greenhouse.io/verkada/jobs/5026955007": {
+    "d": "2026-12-05",
+    "t": "Account Executive, Territory (Mid-Market)"
+   },
+   "https://job-boards.greenhouse.io/verkada/jobs/5027198007": {
+    "d": "2026-12-05",
+    "t": "Account Executive, Territory (Mid-Market)"
+   },
+   "https://job-boards.greenhouse.io/verkada/jobs/5029695007": {
+    "d": "2026-12-05",
+    "t": "Enterprise Sales Account Executive, State - VA, WV, NC"
+   },
+   "https://job-boards.greenhouse.io/verkada/jobs/5035168007": {
+    "d": "2026-12-05",
+    "t": "Enterprise Sales Enablement Manager"
+   },
+   "https://job-boards.greenhouse.io/verkada/jobs/5041521007": {
+    "d": "2026-12-05",
+    "t": "Account Executive, Territory, Chicago"
+   },
+   "https://job-boards.greenhouse.io/verkada/jobs/5106586007": {
+    "d": "2026-12-05",
+    "t": "Channel Sales Manager, Ohio Valley"
+   },
+   "https://job-boards.greenhouse.io/verkada/jobs/5106588007": {
+    "d": "2026-12-05",
+    "t": "Channel Sales Manager, Ohio Valley"
+   },
+   "https://job-boards.greenhouse.io/verkada/jobs/5113097007": {
+    "d": "2026-12-05",
+    "t": "Sr. Channel Enablement Program Manager"
+   },
+   "https://job-boards.greenhouse.io/verkada/jobs/5118329007": {
+    "d": "2026-12-05",
+    "t": "Channel Sales Manager - Osaka, Japan"
+   },
+   "https://job-boards.greenhouse.io/verkada/jobs/5140198007": {
+    "d": "2026-12-05",
+    "t": "Sales Compensation Manager"
+   },
+   "https://job-boards.greenhouse.io/verkada/jobs/5150337007": {
+    "d": "2026-12-05",
+    "t": "Senior Product Marketing Manager, Privacy and Data Security"
+   },
+   "https://job-boards.greenhouse.io/verkada/jobs/5152703007": {
+    "d": "2026-12-05",
+    "t": "State Enterprise Account Executive - VA, WV, NC"
+   },
+   "https://job-boards.greenhouse.io/verkada/jobs/5156789007": {
+    "d": "2026-12-05",
+    "t": "Enterprise Account Executive (New York City - Muni)"
+   },
+   "https://job-boards.greenhouse.io/verkada/jobs/5158264007": {
+    "d": "2026-12-05",
+    "t": "Sales Strategy & Operations Renewals Associate (Sr)"
+   },
+   "https://job-boards.greenhouse.io/verkada/jobs/5170485007": {
+    "d": "2026-12-05",
+    "t": "Account Executive, Territory (Mid-Market)"
+   },
+   "https://job-boards.greenhouse.io/verkada/jobs/5170725007": {
+    "d": "2026-12-05",
+    "t": "Enterprise Account Executive (New Jersey - Muni)"
+   },
+   "https://job-boards.greenhouse.io/verkada/jobs/5173135007": {
+    "d": "2026-12-05",
+    "t": "Business Systems - Product Manager"
+   },
+   "https://job-boards.greenhouse.io/verkada/jobs/5176478007": {
+    "d": "2026-12-05",
+    "t": "Lead Product Manager, Users & Permissions"
+   },
+   "https://job-boards.greenhouse.io/verkada/jobs/5186731007": {
+    "d": "2026-12-05",
+    "t": "Senior People Business Partner, Sales"
+   },
+   "https://job-boards.greenhouse.io/verkada/jobs/5188795007": {
+    "d": "2026-12-05",
+    "t": "Channel Solutions Engineer"
+   },
+   "https://job-boards.greenhouse.io/verkada/jobs/5190957007": {
+    "d": "2026-12-05",
+    "t": "Global Solutions Engineer, LATAM"
+   },
+   "https://job-boards.greenhouse.io/verkada/jobs/5193539007": {
+    "d": "2026-12-05",
+    "t": "Channel Sales Manager, LATAM"
+   },
+   "https://job-boards.greenhouse.io/verkada/jobs/5197606007": {
+    "d": "2026-12-05",
+    "t": "Strategic Account Executive, Federal Government (Australia)"
+   },
+   "https://job-boards.greenhouse.io/verkada/jobs/5198695007": {
+    "d": "2026-12-05",
+    "t": "Federal Enterprise Account Executive"
+   },
+   "https://job-boards.greenhouse.io/verkada/jobs/5199323007": {
+    "d": "2026-12-05",
+    "t": "Regional Sales Manager, DACH"
+   },
+   "https://job-boards.greenhouse.io/verkada/jobs/5199658007": {
+    "d": "2026-12-05",
+    "t": "Enterprise Account Executive (St. Louis - Corporate)"
+   },
+   "https://job-boards.greenhouse.io/verkada/jobs/5199808007": {
+    "d": "2026-12-05",
+    "t": "State Enterprise Account Executive - MD, PA, DE"
+   },
+   "https://job-boards.greenhouse.io/verkada/jobs/5201944007": {
+    "d": "2026-12-05",
+    "t": "Enterprise Account Executive, Denmark"
+   },
+   "https://job-boards.greenhouse.io/verkada/jobs/5205130007": {
+    "d": "2026-12-05",
+    "t": "Lead Product Manager, Perimeter & Intrusion Security"
+   },
+   "https://job-boards.greenhouse.io/verkada/jobs/5207756007": {
+    "d": "2026-12-05",
+    "t": "Solutions Engineer, Sydney"
+   },
+   "https://job-boards.greenhouse.io/verkada/jobs/5207764007": {
+    "d": "2026-12-05",
+    "t": "Solutions Engineer, Auckland"
+   },
+   "https://job-boards.greenhouse.io/verkada/jobs/5210779007": {
+    "d": "2026-12-05",
+    "t": "Enterprise Account Executive (Virginia - ED)"
+   },
+   "https://job-boards.greenhouse.io/verkada/jobs/5216322007": {
+    "d": "2026-12-05",
+    "t": "Sales Strategy and Operations Division Lead"
+   },
+   "https://job-boards.greenhouse.io/verkada/jobs/5221556007": {
+    "d": "2026-12-05",
+    "t": "Director of Sales - NYC"
+   },
+   "https://job-boards.greenhouse.io/verkada/jobs/5222016007": {
+    "d": "2026-12-05",
+    "t": "Senior Product Manager, Access Management"
+   },
+   "https://job-boards.greenhouse.io/verkada/jobs/5222017007": {
+    "d": "2026-12-05",
+    "t": "Lead Product Manager, Access Management"
+   },
+   "https://job-boards.greenhouse.io/verkada/jobs/5226851007": {
+    "d": "2026-12-05",
+    "t": "Regional Sales Manager, Mid-Market, Austin"
+   },
+   "https://job-boards.greenhouse.io/verkada/jobs/5226852007": {
+    "d": "2026-12-05",
+    "t": "Regional Sales Manager, Mid-Market, Atlanta"
+   },
+   "https://job-boards.greenhouse.io/verkada/jobs/5228046007": {
+    "d": "2026-12-05",
+    "t": "Regional Sales Manager, LATAM"
+   },
+   "https://job-boards.greenhouse.io/verkada/jobs/5228832007": {
+    "d": "2026-12-05",
+    "t": "Product Manager, Partner Commerce & Ecosystem"
+   },
+   "https://job-boards.greenhouse.io/verkada/jobs/5233268007": {
+    "d": "2026-12-05",
+    "t": "Enterprise Solutions Engineer - Finnish Speaking"
+   },
+   "https://job-boards.greenhouse.io/verkada/jobs/5233774007": {
+    "d": "2026-12-05",
+    "t": "Product Marketing Manager, Workplace"
+   },
+   "https://job-boards.greenhouse.io/verkada/jobs/5236672007": {
+    "d": "2026-12-05",
+    "t": "Enterprise Solutions Engineer"
+   },
+   "https://job-boards.greenhouse.io/verkada/jobs/5236674007": {
+    "d": "2026-12-05",
+    "t": "Enterprise Solutions Engineer - German Speaking"
+   },
+   "https://job-boards.greenhouse.io/verkada/jobs/5236678007": {
+    "d": "2026-12-05",
+    "t": "Enterprise Solutions Engineer"
+   },
+   "https://job-boards.greenhouse.io/verkada/jobs/5238218007": {
+    "d": "2026-12-05",
+    "t": "Solutions Engineering Manager, Select & Territory"
+   },
+   "https://job-boards.greenhouse.io/verkada/jobs/5245706007": {
+    "d": "2026-12-05",
+    "t": "Enterprise Account Executive (PA - LED)"
+   },
+   "https://job-boards.greenhouse.io/verkada/jobs/5252633007": {
+    "d": "2026-12-05",
+    "t": "Lead Product Manager, Connectivity / Gateways"
+   },
+   "https://job-boards.greenhouse.io/verkada/jobs/5253735007": {
+    "d": "2026-12-05",
+    "t": "Solutions Engineering Manager, Select & Territory"
+   },
+   "https://job-boards.greenhouse.io/verkada/jobs/5253751007": {
+    "d": "2026-12-05",
+    "t": "Enterprise Solutions Engineer, Quebec"
+   },
+   "https://job-boards.greenhouse.io/verkada/jobs/5255097007": {
+    "d": "2026-12-05",
+    "t": "Product Marketing Manager, Solutions"
+   },
+   "https://job-boards.greenhouse.io/verkada/jobs/5255170007": {
+    "d": "2026-12-05",
+    "t": "Senior Product Marketing Manager, Solutions"
+   },
+   "https://job-boards.greenhouse.io/verkada/jobs/5255988007": {
+    "d": "2026-12-05",
+    "t": "Lead Product Manager, Security Trailers"
+   },
+   "https://job-boards.greenhouse.io/verkada/jobs/5256796007": {
+    "d": "2026-12-05",
+    "t": "Account Executive, Benelux"
+   },
+   "https://job-boards.greenhouse.io/verkada/jobs/5258774007": {
+    "d": "2026-12-05",
+    "t": "Channel Sales Manager, France"
+   },
+   "https://job-boards.greenhouse.io/verkada/jobs/5259049007": {
+    "d": "2026-12-05",
+    "t": "Federal Enterprise Account Executive (U.S. Navy)"
+   },
+   "https://job-boards.greenhouse.io/verkada/jobs/5259963007": {
+    "d": "2026-12-05",
+    "t": "Federal Enterprise Account Executive (Veteran Affairs)"
+   },
+   "https://job-boards.greenhouse.io/verkada/jobs/5264933007": {
+    "d": "2026-12-05",
+    "t": "Enterprise Account Executive, Montreal"
+   },
+   "https://job-boards.greenhouse.io/verkada/jobs/5265168007": {
+    "d": "2026-12-05",
+    "t": "Senior Associate, Pricing & Commercial Operations"
+   },
+   "https://job-boards.greenhouse.io/verkada/jobs/5265322007": {
+    "d": "2026-12-05",
+    "t": "Enterprise Account Executive, DACH"
+   },
+   "https://job-boards.greenhouse.io/verkada/jobs/5266264007": {
+    "d": "2026-12-05",
+    "t": "Enterprise Solutions Engineer, Melbourne"
+   },
+   "https://job-boards.greenhouse.io/verkada/jobs/5267870007": {
+    "d": "2026-12-05",
+    "t": "Sales Strategy & Operations (Sr.) Associate, Enterprise"
+   },
+   "https://job-boards.greenhouse.io/verkada/jobs/5268227007": {
+    "d": "2026-12-05",
+    "t": "Regional Sales Manager, Northern Europe"
+   },
+   "https://job-boards.greenhouse.io/verkada/jobs/5268248007": {
+    "d": "2026-12-05",
+    "t": "Account Executive, EMEA"
+   },
+   "https://job-boards.greenhouse.io/verkada/jobs/5268914007": {
+    "d": "2026-12-05",
+    "t": "Lead Product Manager, Video Platform"
+   },
+   "https://job-boards.greenhouse.io/verkada/jobs/5268917007": {
+    "d": "2026-12-05",
+    "t": "Group Product Manager, Video Platform"
+   },
+   "https://job-boards.greenhouse.io/verkada/jobs/5270698007": {
+    "d": "2026-12-05",
+    "t": "Enterprise Solutions Engineer, State"
+   },
+   "https://job-boards.greenhouse.io/verkada/jobs/5271481007": {
+    "d": "2026-12-05",
+    "t": "Enterprise Solutions Engineer, State"
+   },
+   "https://job-boards.greenhouse.io/verkada/jobs/5271734007": {
+    "d": "2026-12-05",
+    "t": "Channel Solutions Engineer"
+   },
+   "https://job-boards.greenhouse.io/verkada/jobs/5271742007": {
+    "d": "2026-12-05",
+    "t": "Channel Solutions Engineer"
+   },
+   "https://job-boards.greenhouse.io/verkada/jobs/5271745007": {
+    "d": "2026-12-05",
+    "t": "Channel Solutions Engineer"
+   },
+   "https://job-boards.greenhouse.io/verkada/jobs/5272647007": {
+    "d": "2026-12-05",
+    "t": "Channel Solutions Engineer"
+   },
+   "https://job-boards.greenhouse.io/verkada/jobs/5273275007": {
+    "d": "2026-12-05",
+    "t": "Channel Solutions Engineer"
+   },
+   "https://job-boards.greenhouse.io/verkada/jobs/5273993007": {
+    "d": "2026-12-05",
+    "t": "Senior Product Manager, Intercom Calling"
+   },
+   "https://job-boards.greenhouse.io/verkada/jobs/5273995007": {
+    "d": "2026-12-05",
+    "t": "Lead Product Manager, Intercom Calling"
+   },
+   "https://job-boards.greenhouse.io/verkada/jobs/5274927007": {
+    "d": "2026-12-05",
+    "t": "Senior Associate, Pricing & Commercial Operations"
+   },
+   "https://job-boards.greenhouse.io/verkada/jobs/5275057007": {
+    "d": "2026-12-05",
+    "t": "MBA Full-Time Hire - Sales Strategy & Operations"
+   },
+   "https://job-boards.greenhouse.io/verkada/jobs/5275094007": {
+    "d": "2026-12-05",
+    "t": "MBA Full-Time Hire - Product Marketing"
+   },
+   "https://job-boards.greenhouse.io/verkada/jobs/5275655007": {
+    "d": "2026-12-05",
+    "t": "Federal Solutions Engineer, West Coast"
+   },
+   "https://job-boards.greenhouse.io/verkada/jobs/5277555007": {
+    "d": "2026-12-05",
+    "t": "Regional Sales Manager, Mid-Market, Tampa"
+   },
+   "https://job-boards.greenhouse.io/verkada/jobs/5278618007": {
+    "d": "2026-12-05",
+    "t": "Channel Sales Manager, Los Angeles"
+   },
+   "https://job-boards.greenhouse.io/verkada/jobs/5280624007": {
+    "d": "2026-12-05",
+    "t": "Channel Marketing Associate"
+   },
+   "https://job-boards.greenhouse.io/verkada/jobs/5281762007": {
+    "d": "2026-12-05",
+    "t": "Regional Sales Director, Enterprise - Muni"
+   },
+   "https://job-boards.greenhouse.io/verkada/jobs/5282307007": {
+    "d": "2026-12-05",
+    "t": "Enterprise Account Executive (Texas - Education)"
+   },
+   "https://job-boards.greenhouse.io/verkada/jobs/5283729007": {
+    "d": "2026-12-05",
+    "t": "Enterprise Account Executive (Northern CA - Local Government)"
+   },
+   "https://job-boards.greenhouse.io/verkada/jobs/5283736007": {
+    "d": "2026-12-05",
+    "t": "Enterprise Account Executive (Houston - Local Government)"
+   },
+   "https://job-boards.greenhouse.io/verkada/jobs/5291075007": {
+    "d": "2026-12-05",
+    "t": "Enterprise Account Executive, Colombia"
+   },
+   "https://job-boards.greenhouse.io/verkada/jobs/5291122007": {
+    "d": "2026-12-05",
+    "t": "Enterprise Account Executive, Brazil"
+   },
+   "https://job-boards.greenhouse.io/verkada/jobs/5291267007": {
+    "d": "2026-12-05",
+    "t": "Sales Strategy and Operations | Channel Programs Specialist"
+   },
+   "https://job-boards.greenhouse.io/verkada/jobs/5291572007": {
+    "d": "2026-12-05",
+    "t": "Mid-Market Account Executive, M\u00e9xico"
+   },
+   "https://job-boards.greenhouse.io/verkada/jobs/5291581007": {
+    "d": "2026-12-05",
+    "t": "Account Executive Public Sector, M\u00e9xico"
+   },
+   "https://job-boards.greenhouse.io/verkada/jobs/5291606007": {
+    "d": "2026-12-05",
+    "t": "Channel Sales Manager, Colombia"
+   },
+   "https://job-boards.greenhouse.io/verkada/jobs/5293022007": {
+    "d": "2026-12-05",
+    "t": "Enterprise Sales Development Representative"
+   },
+   "https://job-boards.greenhouse.io/verkada/jobs/5294009007": {
+    "d": "2026-12-05",
+    "t": "Executive Assistant to VP of Sales"
+   },
+   "https://job-boards.greenhouse.io/verkada/jobs/5294459007": {
+    "d": "2026-12-05",
+    "t": "Channel Development Manager, State Government - East"
+   },
+   "https://job-boards.greenhouse.io/verkada/jobs/5297849007": {
+    "d": "2026-12-05",
+    "t": "Enterprise Account Executive, Public Sector North - UK"
+   },
+   "https://job-boards.greenhouse.io/verkada/jobs/5298284007": {
+    "d": "2026-12-05",
+    "t": "Regional Sales Manager, Mid-Market, Philadelphia"
+   },
+   "https://job-boards.greenhouse.io/verkada/jobs/5299023007": {
+    "d": "2026-12-05",
+    "t": "Regional Sales Director (Southern California - Education)"
+   },
+   "https://job-boards.greenhouse.io/verkada/jobs/5299092007": {
+    "d": "2026-12-05",
+    "t": "Sr. Manager Mid Market Field Enablement"
+   },
+   "https://job-boards.greenhouse.io/verkada/jobs/5300387007": {
+    "d": "2026-12-05",
+    "t": "Enterprise Account Executive, Public Sector South - UK"
+   },
+   "https://job-boards.greenhouse.io/verkada/jobs/5301442007": {
+    "d": "2026-12-05",
+    "t": "Channel Solutions Engineer, ANZ"
+   },
+   "https://job-boards.greenhouse.io/verkada/jobs/5301451007": {
+    "d": "2026-12-05",
+    "t": "Regional Sales Director, TOK"
+   },
+   "https://job-boards.greenhouse.io/verkada/jobs/5303026007": {
+    "d": "2026-12-05",
+    "t": "Enterprise Account Executive, UK"
+   },
+   "https://job-boards.greenhouse.io/verkada/jobs/5309874007": {
+    "d": "2026-12-05",
+    "t": "Enterprise Account Executive (Dallas/Austin - Higher Education)"
+   },
+   "https://job-boards.greenhouse.io/verkada/jobs/5309878007": {
+    "d": "2026-12-05",
+    "t": "Enterprise Account Executive (Houston - Higher Education)"
+   },
+   "https://job-boards.greenhouse.io/verkada/jobs/5312102007": {
+    "d": "2026-12-05",
+    "t": "Enterprise Account Executive (Phoenix - LED)"
+   },
+   "https://job-boards.greenhouse.io/verkada/jobs/5313274007": {
+    "d": "2026-12-05",
+    "t": "Sales Data Associate"
+   },
+   "https://job-boards.greenhouse.io/verkada/jobs/5313910007": {
+    "d": "2026-12-05",
+    "t": "Staff Backend Engineer - Licensing & Revenue Platform"
+   },
+   "https://job-boards.greenhouse.io/verkada/jobs/5315156007": {
+    "d": "2026-12-05",
+    "t": "Enterprise Account Executive (Toronto)"
+   }
+  },
+  "Visa": {
+   "https://www.visa.com.sg/en_sg/jobs/REF077864W": {
+    "d": "2026-12-05",
+    "t": "Sr. Manager, Sales Engineering"
+   },
+   "https://www.visa.com.sg/en_sg/jobs/REF077913W": {
+    "d": "2026-12-05",
+    "t": "Senior Manager, Sales Executive"
+   }
+  },
+  "Wise": {},
+  "Wiz": {
+   "https://www.wiz.io/careers/job/4685265006/solutions-engineer-taiwan-hong-kong?gh_jid=4685265006": {
+    "d": "2026-12-05",
+    "t": "Solutions Engineer - Taiwan & Hong KongSales/SERemote - Singapore"
+   },
+   "https://www.wiz.io/careers/job/4711935006/enterprise-account-executive-taiwan-hong-kong?gh_jid=4711935006": {
+    "d": "2026-12-05",
+    "t": "Enterprise Account Executive - Taiwan & Hong KongSales/Field SalesRemote - Singapore"
+   },
+   "https://www.wiz.io/careers/job/4722520006/sr-partner-solutions-architect-csp-apj?gh_jid=4722520006": {
+    "d": "2026-12-05",
+    "t": "Sr. Partner Solutions Architect - CSP, APJSales/SERemote - Singapore"
+   }
+  },
+  "Workday": {
+   "https://workday.wd5.myworkdayjobs.com/en-US/Workday/job/Singapore/Business-Development-Representative---Hong-Kong_JR-0111386?locations=85a05eb6af5b4562bcd9490a0f696374": {
+    "d": "2026-12-05",
+    "t": "Business Development Representative - Hong Kong"
+   },
+   "https://workday.wd5.myworkdayjobs.com/en-US/Workday/job/Singapore/Business-Development-Representative---Hong-Kong_JR-0111883?locations=85a05eb6af5b4562bcd9490a0f696374": {
+    "d": "2026-12-05",
+    "t": "Business Development Representative - Hong Kong"
+   },
+   "https://workday.wd5.myworkdayjobs.com/en-US/Workday/job/Singapore/Enterprise-Account-Executive---Financial-Services-Industry_JR-0111926-1?locations=85a05eb6af5b4562bcd9490a0f696374": {
+    "d": "2026-12-05",
+    "t": "Enterprise Account Executive - Financial Services Industry"
+   },
+   "https://workday.wd5.myworkdayjobs.com/en-US/Workday/job/Singapore/Senior-Account-Executive---Philippines_JR-0110646-1?locations=85a05eb6af5b4562bcd9490a0f696374": {
+    "d": "2026-12-05",
+    "t": "Senior Account Executive - Philippines"
+   },
+   "https://workday.wd5.myworkdayjobs.com/en-US/Workday/job/Singapore/Senior-Account-Executive---Philippines_JR-0111774-1?locations=85a05eb6af5b4562bcd9490a0f696374": {
+    "d": "2026-12-05",
+    "t": "Senior Account Executive - Philippines"
+   },
+   "https://workday.wd5.myworkdayjobs.com/en-US/Workday/job/Singapore/Senior-Account-Executive--Singapore-Large-Enterprise--Expression-of-Interest-_JR-0111002?locations=85a05eb6af5b4562bcd9490a0f696374": {
+    "d": "2026-12-05",
+    "t": "Senior Account Executive, Large Enterprise"
+   },
+   "https://workday.wd5.myworkdayjobs.com/en-US/Workday/job/Singapore/Sr-Partner-Manager--Regional-System-Integrators_JR-0112013?locations=85a05eb6af5b4562bcd9490a0f696374": {
+    "d": "2026-12-05",
+    "t": "Sr Partner Manager, Regional System Integrators"
+   }
+  },
+  "Zendesk": {
+   "https://zendesk.wd1.myworkdayjobs.com/en-US/zendesk/job/Melbourne-Australia/Senior-Sales-Product-Specialist---ITSM_R35900?locationCountry=80938777cac5440fab50d729f9634969": {
+    "d": "2026-12-05",
+    "t": "Senior Sales Product Specialist - ITSM"
+   },
+   "https://zendesk.wd1.myworkdayjobs.com/en-US/zendesk/job/Remote-Singapore/Senior-Enterprise-Account-Executive_R35989?locationCountry=80938777cac5440fab50d729f9634969": {
+    "d": "2026-12-05",
+    "t": "Senior Enterprise Account Executive Public Sector"
+   },
+   "https://zendesk.wd1.myworkdayjobs.com/en-US/zendesk/job/Remote-Singapore/Senior-Enterprise-Account-Executive_R35990?locationCountry=80938777cac5440fab50d729f9634969": {
+    "d": "2026-12-05",
+    "t": "Senior Enterprise Account Executive FSI"
+   },
+   "https://zendesk.wd1.myworkdayjobs.com/en-US/zendesk/job/Remote-Singapore/Vice-President--SMB-Sales_R36002-1?locationCountry=80938777cac5440fab50d729f9634969": {
+    "d": "2026-12-05",
+    "t": "Vice President, SMB Sales"
+   },
+   "https://zendesk.wd1.myworkdayjobs.com/en-US/zendesk/job/Singapore-Singapore/Business-Development-Representative---Cantonese-Speaking_R35868?locationCountry=80938777cac5440fab50d729f9634969": {
+    "d": "2026-12-05",
+    "t": "Business Development Representative - Cantonese Speaking"
+   },
+   "https://zendesk.wd1.myworkdayjobs.com/en-US/zendesk/job/Singapore-Singapore/Forward-Deployed-Engineer_R35121?locationCountry=80938777cac5440fab50d729f9634969": {
+    "d": "2026-12-05",
+    "t": "Forward Deployed Engineer"
+   },
+   "https://zendesk.wd1.myworkdayjobs.com/en-US/zendesk/job/Singapore-Singapore/SMB---Account-Executive----Greater-China-Region-_R35921?locationCountry=80938777cac5440fab50d729f9634969": {
+    "d": "2026-12-05",
+    "t": "SMB - Account Executive - (Greater China Region)"
+   },
+   "https://zendesk.wd1.myworkdayjobs.com/en-US/zendesk/job/Singapore-Singapore/SMB-Account-Executive--Greater-China-Region-_R32964?locationCountry=80938777cac5440fab50d729f9634969": {
+    "d": "2026-12-05",
+    "t": "SMB Account Executive (Greater China Region)"
+   },
+   "https://zendesk.wd1.myworkdayjobs.com/en-US/zendesk/job/Singapore-Singapore/Senior-Commercial-Account-Executive--Greater-China-Region-_R34612?locationCountry=80938777cac5440fab50d729f9634969": {
+    "d": "2026-12-05",
+    "t": "Senior Commercial Account Executive - GCR/HK"
+   },
+   "https://zendesk.wd1.myworkdayjobs.com/en-US/zendesk/job/Singapore-Singapore/Senior-Sales-Manager--Enterprise--Greater-China-Region-_R33556?locationCountry=80938777cac5440fab50d729f9634969": {
+    "d": "2026-12-05",
+    "t": "Sales Leader, Enterprise (Greater China Region)"
+   },
+   "https://zendesk.wd1.myworkdayjobs.com/en-US/zendesk/job/Singapore/Senior-Commercial-Account-Executive--Greater-China-Region-_R34568?locationCountry=80938777cac5440fab50d729f9634969": {
+    "d": "2026-12-05",
+    "t": "Senior Commercial Account Executive \u2013 Hong Kong Market (Cantonese-speaking)"
+   }
+  },
+  "Zscaler": {
+   "https://job-boards.greenhouse.io/zscaler/jobs/5179034007": {
+    "d": "2026-12-05",
+    "t": "Principal Field Product Manager"
+   },
+   "https://job-boards.greenhouse.io/zscaler/jobs/5196205007": {
+    "d": "2026-12-05",
+    "t": "Senior Specialist Sales Engineer - ZT Cloud - ASEAN"
+   },
+   "https://job-boards.greenhouse.io/zscaler/jobs/5284098007": {
+    "d": "2026-12-05",
+    "t": "Renewals Account Manager"
+   },
+   "https://job-boards.greenhouse.io/zscaler/jobs/5295950007": {
+    "d": "2026-12-05",
+    "t": "Senior Sales Engineer"
+   },
+   "https://job-boards.greenhouse.io/zscaler/jobs/5306738007": {
+    "d": "2026-12-05",
+    "t": "Account Executive - Commercial"
+   }
+  }
+ }
+}
