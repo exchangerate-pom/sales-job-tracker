@@ -3,7 +3,7 @@ name: daily-job-check
 on:
   schedule:
     - cron: "0 0 * * *"      # 00:00 UTC = 08:00 Singapore time
-  workflow_dispatch:          # lets you start it by hand
+  workflow_dispatch:          # also lets you press "Run workflow" by hand
 
 permissions:
   contents: write             # save state/seen.json back to the repo
@@ -12,7 +12,7 @@ permissions:
 jobs:
   check:
     runs-on: ubuntu-latest
-    timeout-minutes: 60
+    timeout-minutes: 150
     steps:
       - uses: actions/checkout@v4
 
@@ -27,8 +27,11 @@ jobs:
       - name: Check careers pages and post the digest
         run: python checker.py
         env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}   # built in, nothing for you to create
+          JOB_TIME_BUDGET_MIN: "130"   # stop starting new work after this; the rest is picked up next run
+          JOB_BROWSER_PROCS: "3"
 
+      # Screenshots + saved HTML of any page that returned nothing, so a broken site can be fixed.
       - uses: actions/upload-artifact@v4
         if: always()
         with:
