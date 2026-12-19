@@ -1184,7 +1184,29 @@
    "ecaa81fb5c",
    "f29ab768dd",
    "76b15a6e96",
-   "fad512cbbe"
+   "fad512cbbe",
+   "22f2f7f74f",
+   "aae5dd3686",
+   "4b351c1fa5",
+   "3c4ad9a935",
+   "2dcb6e8716",
+   "5a51b41f00",
+   "6cb3642fa4",
+   "a86bbcf13e",
+   "3ea914d8ab",
+   "420b6bf12c",
+   "f9dbb1e2af",
+   "55c3c9252c",
+   "a74d932db6",
+   "3db6d92d84",
+   "b4aab19b3a",
+   "94bb1de990",
+   "0c36bfec37",
+   "6ef0064f36",
+   "2eb2229fa1",
+   "20889ea596",
+   "229228c789",
+   "1dfabad073"
   ],
   "Acronis": [
    "cccf729188",
@@ -1488,7 +1510,11 @@
    "b0261376ce",
    "b73f0438b8",
    "07e8e23c70",
-   "2009958965"
+   "2009958965",
+   "892c7870c0",
+   "abf299d92c",
+   "f9bbbbf48d",
+   "5d4d372f2d"
   ],
   "Autodesk": [
    "81b0dee5fc",
@@ -1513,7 +1539,8 @@
    "4833c10aa3",
    "426d877b5c",
    "5267a7edf8",
-   "4adec0152f"
+   "4adec0152f",
+   "e4b48d8e5d"
   ],
   "AvePoint": [
    "b7c1a0fca3",
@@ -1688,7 +1715,8 @@
    "d9ac300d85",
    "f49c5aa5bd",
    "5551932d34",
-   "0fa58dc9a8"
+   "0fa58dc9a8",
+   "b314e7c242"
   ],
   "Criteo": [
    "f6e3abfb1a",
@@ -1809,7 +1837,13 @@
    "cee660757b",
    "abd3e8a651",
    "54d8be15c5",
-   "fcea5b484f"
+   "fcea5b484f",
+   "94d923e4c1",
+   "0b2aa707aa",
+   "fef95330fa",
+   "669e892e37",
+   "668830d9c7",
+   "9a45bd4fa8"
   ],
   "Databricks": [
    "015eae9481",
@@ -1852,7 +1886,8 @@
    "d778ed9cd4",
    "17e8aeb77e",
    "c203f06f41",
-   "b4ffa71011"
+   "b4ffa71011",
+   "be7ba66189"
   ],
   "DocuSign": [
    "e7d3b64edf",
@@ -1906,7 +1941,8 @@
    "8c83d69387",
    "76d9a0954b",
    "a0fa598ee1",
-   "abd28d40cc"
+   "abd28d40cc",
+   "f2697f79fc"
   ],
   "ElevenLabs": [
    "3cec90ed5c"
@@ -1932,7 +1968,8 @@
    "d9015a31a3",
    "22b2f30507",
    "a8af89ec19",
-   "291f8095b0"
+   "291f8095b0",
+   "6adcab5cc0"
   ],
   "Everpure": [
    "981dc1e520",
@@ -2139,7 +2176,9 @@
    "2d1939b5db",
    "c90c4cdd5b",
    "4d72c744a3",
-   "c95b11dc37"
+   "c95b11dc37",
+   "a89bbadab6",
+   "0237e57c8e"
   ],
   "Finastra": [
    "07a73d4fea"
@@ -2195,7 +2234,8 @@
    "8151707988",
    "ed54e9a013",
    "d21555f006",
-   "77d40045c2"
+   "77d40045c2",
+   "d6305e4149"
   ],
   "Gartner": [
    "87780c2495",
@@ -2281,7 +2321,8 @@
    "8b1fc07e5f",
    "3e42b34bc4",
    "1e7706ffdb",
-   "25c349f53e"
+   "25c349f53e",
+   "e751104f1f"
   ],
   "HPE": [
    "80fa50555e",
@@ -2468,7 +2509,12 @@
    "46b3de7d2b",
    "58c3197f30",
    "56d3d23220",
-   "4f9de0e826"
+   "4f9de0e826",
+   "72c7e00e12",
+   "a81346e10f",
+   "85cabf40a2",
+   "82b4388aba",
+   "3b7053deee"
   ],
   "Infor": [
    "d7a30186b8"
@@ -2793,7 +2839,32 @@
    "4bbd6c074b",
    "2a421208b1",
    "1e887ba3e0",
-   "4fde595d49"
+   "4fde595d49",
+   "4361acbbc5",
+   "5f11aeac02",
+   "ecca196616",
+   "caab18713c",
+   "3854e7f92b",
+   "bb52484d93",
+   "c7e0582c86",
+   "4846965bee",
+   "8f3d6874cb",
+   "4ead453e1c",
+   "b6db380fef",
+   "693df7f3a0",
+   "277feb4157",
+   "bc5b0dda26",
+   "f22412782e",
+   "47601d47eb",
+   "56d20a1d13",
+   "943f8a63ad",
+   "ed03728f9a",
+   "945cb6bda3",
+   "e1068ac693",
+   "2dc922e3e0",
+   "6ea9341160",
+   "1259a0338b",
+   "37d2fddb99"
   ],
   "Kong": [
    "2d18106ed4",
@@ -2874,7 +2945,9 @@
    "2c8cd3e40e",
    "5c9af43794",
    "54abcda3e5",
-   "0d994fb56f"
+   "0d994fb56f",
+   "96f5217328",
+   "fe6bd5696d"
   ],
   "Microsoft": [
    "17d644b2b1",
@@ -3032,7 +3105,11 @@
    "3a783160e7",
    "7a364ba94c",
    "98ca2527aa",
-   "f211bd6342"
+   "f211bd6342",
+   "433125e035",
+   "f7fe191f8f",
+   "9a886aaef5",
+   "7149fb4de4"
   ],
   "Mistral": [
    "8fadb7692f",
@@ -3109,7 +3186,8 @@
    "507d3e07c0",
    "910c2f69bc",
    "b700d6abd0",
-   "8649efcc2b"
+   "8649efcc2b",
+   "bcc7688cd2"
   ],
   "MongoDB": [],
   "NiCE": [
@@ -3243,7 +3321,11 @@
    "151685ea89",
    "968003ef6a",
    "8fe296a36c",
-   "908ec85fda"
+   "908ec85fda",
+   "17b504ac91",
+   "6715afe298",
+   "19521f8c9d",
+   "06016fc67d"
   ],
   "Oracle": [
    "d34136c101",
@@ -3353,7 +3435,10 @@
    "48eacb5d32",
    "c5227a96c5",
    "64bfb92091",
-   "011e0e3429"
+   "011e0e3429",
+   "90583c63a1",
+   "6416e62278",
+   "e2df15433a"
   ],
   "SAP": [
    "050f70b236",
@@ -3425,7 +3510,14 @@
    "89268da101",
    "6e3596ee19",
    "ace56ec4e4",
-   "808fb2ba28"
+   "808fb2ba28",
+   "7595c586ee",
+   "c4d82ac0d7",
+   "f4b55cc5e0",
+   "548f46daa5",
+   "0e76d459b8",
+   "ab55ecd727",
+   "13e1095ef2"
   ],
   "Sensata Technologies": [
    "72b2ae36da",
@@ -3497,7 +3589,10 @@
    "6a94996e33",
    "9e76fbc09f",
    "711fa64024",
-   "b6b3717a4d"
+   "b6b3717a4d",
+   "9fe316913a",
+   "a11ed145ea",
+   "9e66ca3303"
   ],
   "Stripe": [],
   "TD SYNNEX": [
@@ -3713,7 +3808,10 @@
    "e448c8be5b",
    "903b920340",
    "c0371f202a",
-   "bb781a8ee1"
+   "bb781a8ee1",
+   "1cc016f2cb",
+   "517fe243d6",
+   "641b63ddaa"
   ],
   "Wiz": [
    "2df95dea2d",
@@ -3763,442 +3861,442 @@
  "health": {
   "ABBYY": {
    "fails": 0,
-   "last_ok": "2026-12-18",
+   "last_ok": "2026-12-19",
    "raw": 29
   },
   "AMD": {
-   "fails": 1,
+   "fails": 2,
    "last_ok": "2026-12-17",
    "raw": 79
   },
   "AWS": {
    "fails": 0,
-   "last_ok": "2026-12-18",
-   "raw": 1496
+   "last_ok": "2026-12-19",
+   "raw": 1479
   },
   "Accenture": {
-   "fails": 15,
+   "fails": 16,
    "last_ok": null,
    "raw": 0
   },
   "Acronis": {
    "fails": 0,
-   "last_ok": "2026-12-18",
+   "last_ok": "2026-12-19",
    "raw": 13
   },
   "Adyen": {
    "fails": 0,
-   "last_ok": "2026-12-18",
-   "raw": 5
+   "last_ok": "2026-12-19",
+   "raw": 12
   },
   "Airwallex": {
    "fails": 0,
-   "last_ok": "2026-12-18",
+   "last_ok": "2026-12-19",
    "raw": 14
   },
   "AlphaSense": {
    "fails": 0,
-   "last_ok": "2026-12-18",
-   "raw": 161
+   "last_ok": "2026-12-19",
+   "raw": 162
   },
   "Alteryx": {
    "fails": 0,
-   "last_ok": "2026-12-18",
+   "last_ok": "2026-12-19",
    "raw": 42
   },
   "Anthropic": {
    "fails": 0,
-   "last_ok": "2026-12-18",
+   "last_ok": "2026-12-19",
    "raw": 13
   },
   "Apple": {
    "fails": 0,
-   "last_ok": "2026-12-18",
-   "raw": 130
+   "last_ok": "2026-12-19",
+   "raw": 133
   },
   "Arista": {
-   "fails": 15,
+   "fails": 16,
    "last_ok": null,
    "raw": 0
   },
   "Autodesk": {
    "fails": 0,
-   "last_ok": "2026-12-18",
-   "raw": 16
+   "last_ok": "2026-12-19",
+   "raw": 17
   },
   "AvePoint": {
    "fails": 0,
-   "last_ok": "2026-12-18",
+   "last_ok": "2026-12-19",
    "raw": 10
   },
   "Brandwatch": {
    "fails": 0,
-   "last_ok": "2026-12-18",
+   "last_ok": "2026-12-19",
    "raw": 1
   },
   "Broadcom": {
-   "fails": 3,
+   "fails": 4,
    "last_ok": "2026-12-15",
    "raw": 533
   },
   "ByteDance": {
-   "fails": 15,
+   "fails": 16,
    "last_ok": null,
    "raw": 0
   },
   "Check Point": {
-   "fails": 15,
+   "fails": 16,
    "last_ok": null,
    "raw": 0
   },
   "Cisco": {
    "fails": 0,
-   "last_ok": "2026-12-18",
+   "last_ok": "2026-12-19",
    "raw": 80
   },
   "Cloudera": {
-   "fails": 3,
+   "fails": 4,
    "last_ok": "2026-12-15",
    "raw": 47
   },
   "Cloudflare": {
    "fails": 0,
-   "last_ok": "2026-12-18",
-   "raw": 554
+   "last_ok": "2026-12-19",
+   "raw": 560
   },
   "Cognizant": {
    "fails": 0,
-   "last_ok": "2026-12-18",
-   "raw": 55
+   "last_ok": "2026-12-19",
+   "raw": 57
   },
   "Cohesity": {
-   "fails": 15,
+   "fails": 16,
    "last_ok": null,
    "raw": 0
   },
   "Couchbase": {
-   "fails": 15,
+   "fails": 16,
    "last_ok": null,
    "raw": 0
   },
   "Criteo": {
    "fails": 0,
-   "last_ok": "2026-12-18",
+   "last_ok": "2026-12-19",
    "raw": 3
   },
   "CrowdStrike": {
    "fails": 0,
-   "last_ok": "2026-12-18",
+   "last_ok": "2026-12-19",
    "raw": 7
   },
   "Cursor": {
-   "fails": 15,
+   "fails": 16,
    "last_ok": null,
    "raw": 0
   },
   "DXC": {
    "fails": 0,
-   "last_ok": "2026-12-18",
+   "last_ok": "2026-12-19",
    "raw": 26
   },
   "Databricks": {
    "fails": 0,
-   "last_ok": "2026-12-18",
+   "last_ok": "2026-12-19",
    "raw": 26
   },
   "Datadog": {
    "fails": 0,
-   "last_ok": "2026-12-18",
+   "last_ok": "2026-12-19",
    "raw": 19
   },
   "Deel": {
    "fails": 0,
-   "last_ok": "2026-12-18",
+   "last_ok": "2026-12-19",
    "raw": 1
   },
   "Dell": {
    "fails": 0,
-   "last_ok": "2026-12-18",
-   "raw": 701
+   "last_ok": "2026-12-19",
+   "raw": 700
   },
   "DevRev": {
-   "fails": 15,
+   "fails": 16,
    "last_ok": null,
    "raw": 0
   },
   "DocuSign": {
-   "fails": 1,
+   "fails": 2,
    "last_ok": "2026-12-17",
    "raw": 160
   },
   "Dynatrace": {
    "fails": 0,
-   "last_ok": "2026-12-18",
+   "last_ok": "2026-12-19",
    "raw": 88
   },
   "ElevenLabs": {
    "fails": 0,
-   "last_ok": "2026-12-18",
+   "last_ok": "2026-12-19",
    "raw": 1
   },
   "Ensign": {
-   "fails": 7,
+   "fails": 8,
    "last_ok": "2026-12-11",
    "raw": 32
   },
   "Equinix": {
    "fails": 0,
-   "last_ok": "2026-12-18",
+   "last_ok": "2026-12-19",
    "raw": 90
   },
   "Everpure": {
    "fails": 0,
-   "last_ok": "2026-12-18",
-   "raw": 470
+   "last_ok": "2026-12-19",
+   "raw": 469
   },
   "ExpressVPN": {
-   "fails": 15,
+   "fails": 16,
    "last_ok": null,
    "raw": 0
   },
   "Finastra": {
-   "fails": 2,
+   "fails": 3,
    "last_ok": "2026-12-16",
    "raw": 4
   },
   "Firmable": {
    "fails": 0,
-   "last_ok": "2026-12-18",
+   "last_ok": "2026-12-19",
    "raw": 6
   },
   "Fortinet": {
    "fails": 0,
-   "last_ok": "2026-12-18",
-   "raw": 1160
+   "last_ok": "2026-12-19",
+   "raw": 1164
   },
   "Gartner": {
    "fails": 0,
-   "last_ok": "2026-12-18",
-   "raw": 15
+   "last_ok": "2026-12-19",
+   "raw": 16
   },
   "Gong": {
    "fails": 0,
-   "last_ok": "2026-12-18",
-   "raw": 66
+   "last_ok": "2026-12-19",
+   "raw": 65
   },
   "Google": {
    "fails": 0,
-   "last_ok": "2026-12-18",
-   "raw": 18
+   "last_ok": "2026-12-19",
+   "raw": 17
   },
   "HP": {
    "fails": 0,
-   "last_ok": "2026-12-18",
+   "last_ok": "2026-12-19",
    "raw": 62
   },
   "HPE": {
    "fails": 0,
-   "last_ok": "2026-12-18",
+   "last_ok": "2026-12-19",
    "raw": 81
   },
   "Hitachi Solutions": {
-   "fails": 15,
+   "fails": 16,
    "last_ok": null,
    "raw": 0
   },
   "HubSpot": {
    "fails": 0,
-   "last_ok": "2026-12-18",
-   "raw": 37
+   "last_ok": "2026-12-19",
+   "raw": 34
   },
   "IBM": {
    "fails": 0,
-   "last_ok": "2026-12-18",
-   "raw": 37
+   "last_ok": "2026-12-19",
+   "raw": 38
   },
   "Infor": {
    "fails": 0,
-   "last_ok": "2026-12-18",
+   "last_ok": "2026-12-19",
    "raw": 13
   },
   "Intel": {
    "fails": 0,
-   "last_ok": "2026-12-18",
+   "last_ok": "2026-12-19",
    "raw": 167
   },
   "Kong": {
    "fails": 0,
-   "last_ok": "2026-12-18",
-   "raw": 132
+   "last_ok": "2026-12-19",
+   "raw": 131
   },
   "Kpler": {
    "fails": 0,
-   "last_ok": "2026-12-18",
-   "raw": 95
+   "last_ok": "2026-12-19",
+   "raw": 90
   },
   "Meta": {
    "fails": 0,
-   "last_ok": "2026-12-18",
-   "raw": 66
+   "last_ok": "2026-12-19",
+   "raw": 70
   },
   "Microsoft": {
    "fails": 0,
-   "last_ok": "2026-12-18",
+   "last_ok": "2026-12-19",
    "raw": 78
   },
   "Mistral": {
    "fails": 0,
-   "last_ok": "2026-12-18",
-   "raw": 292
+   "last_ok": "2026-12-19",
+   "raw": 294
   },
   "MongoDB": {
    "fails": 0,
-   "last_ok": "2026-12-18",
+   "last_ok": "2026-12-19",
    "raw": 10
   },
   "NiCE": {
    "fails": 0,
-   "last_ok": "2026-12-18",
+   "last_ok": "2026-12-19",
    "raw": 3
   },
   "Nutanix": {
-   "fails": 15,
+   "fails": 16,
    "last_ok": null,
    "raw": 0
   },
   "Okta": {
    "fails": 0,
-   "last_ok": "2026-12-18",
+   "last_ok": "2026-12-19",
    "raw": 65
   },
   "OpenAI": {
    "fails": 0,
-   "last_ok": "2026-12-18",
-   "raw": 43
+   "last_ok": "2026-12-19",
+   "raw": 48
   },
   "Oracle": {
    "fails": 0,
-   "last_ok": "2026-12-18",
+   "last_ok": "2026-12-19",
    "raw": 3
   },
   "Palo Alto Networks": {
    "fails": 0,
-   "last_ok": "2026-12-18",
-   "raw": 33
+   "last_ok": "2026-12-19",
+   "raw": 34
   },
   "Postman": {
    "fails": 0,
-   "last_ok": "2026-12-18",
+   "last_ok": "2026-12-19",
    "raw": 53
   },
   "Red Hat": {
-   "fails": 3,
+   "fails": 4,
    "last_ok": "2026-12-15",
    "raw": 147
   },
   "Redis": {
    "fails": 0,
-   "last_ok": "2026-12-18",
+   "last_ok": "2026-12-19",
    "raw": 2
   },
   "Revolut": {
    "fails": 0,
-   "last_ok": "2026-12-18",
-   "raw": 8
+   "last_ok": "2026-12-19",
+   "raw": 7
   },
   "SAP": {
    "fails": 0,
-   "last_ok": "2026-12-18",
+   "last_ok": "2026-12-19",
    "raw": 104
   },
   "SAS": {
-   "fails": 15,
+   "fails": 16,
    "last_ok": null,
    "raw": 0
   },
   "Salesforce": {
-   "fails": 15,
+   "fails": 16,
    "last_ok": null,
    "raw": 0
   },
   "Sensata Technologies": {
-   "fails": 3,
+   "fails": 4,
    "last_ok": "2026-12-15",
    "raw": 133
   },
   "SentinelOne": {
    "fails": 0,
-   "last_ok": "2026-12-18",
+   "last_ok": "2026-12-19",
    "raw": 7
   },
   "ServiceNow": {
    "fails": 0,
-   "last_ok": "2026-12-18",
+   "last_ok": "2026-12-19",
    "raw": 43
   },
   "Silverfort": {
    "fails": 0,
-   "last_ok": "2026-12-18",
+   "last_ok": "2026-12-19",
    "raw": 29
   },
   "Snowflake": {
    "fails": 0,
-   "last_ok": "2026-12-18",
-   "raw": 64
+   "last_ok": "2026-12-19",
+   "raw": 80
   },
   "Stripe": {
    "fails": 0,
-   "last_ok": "2026-12-18",
-   "raw": 107
+   "last_ok": "2026-12-19",
+   "raw": 108
   },
   "TD SYNNEX": {
    "fails": 0,
-   "last_ok": "2026-12-18",
+   "last_ok": "2026-12-19",
    "raw": 24
   },
   "Twilio": {
    "fails": 0,
-   "last_ok": "2026-12-18",
+   "last_ok": "2026-12-19",
    "raw": 11
   },
   "Veeam": {
    "fails": 0,
-   "last_ok": "2026-12-18",
+   "last_ok": "2026-12-19",
    "raw": 12
   },
   "Verkada": {
    "fails": 0,
-   "last_ok": "2026-12-18",
+   "last_ok": "2026-12-19",
    "raw": 362
   },
   "Visa": {
    "fails": 0,
-   "last_ok": "2026-12-18",
+   "last_ok": "2026-12-19",
    "raw": 52
   },
   "Wise": {
    "fails": 0,
-   "last_ok": "2026-12-18",
+   "last_ok": "2026-12-19",
    "raw": 18
   },
   "Wiz": {
    "fails": 0,
-   "last_ok": "2026-12-18",
+   "last_ok": "2026-12-19",
    "raw": 1
   },
   "Workday": {
    "fails": 0,
-   "last_ok": "2026-12-18",
+   "last_ok": "2026-12-19",
    "raw": 6
   },
   "Zendesk": {
-   "fails": 3,
+   "fails": 4,
    "last_ok": "2026-12-15",
    "raw": 139
   },
   "Zscaler": {
    "fails": 0,
-   "last_ok": "2026-12-18",
+   "last_ok": "2026-12-19",
    "raw": 8
   }
  },
@@ -4228,7 +4326,8 @@
    "45bc84e16f",
    "a75e115cba",
    "cf6eeada80",
-   "75d41945ec"
+   "75d41945ec",
+   "4b791b24d0"
   ],
   "Adyen": [
    "b916ef5e1e",
@@ -4448,7 +4547,8 @@
    "460312c4f5",
    "413a50c283",
    "9092f6347f",
-   "f45eda54a7"
+   "f45eda54a7",
+   "9fbad798f7"
   ],
   "AlphaSense": [
    "caf6b45d16",
@@ -4543,7 +4643,9 @@
    "0a679d735e",
    "123adc574d",
    "32a22f307d",
-   "129d1dc330"
+   "129d1dc330",
+   "1e7830307e",
+   "7d976592f8"
   ],
   "Autodesk": [
    "de3d772f13",
@@ -4873,7 +4975,14 @@
    "762cc64200",
    "d78b6f4514",
    "f676ad4240",
-   "bc565f951b"
+   "bc565f951b",
+   "4fbd774c6e",
+   "1735f5a46d",
+   "0363f71387",
+   "dc96bac63c",
+   "19a726e9fa",
+   "3e1d107a0f",
+   "0b1e91c47a"
   ],
   "DXC": [
    "9336744c4f",
@@ -4902,7 +5011,8 @@
    "bd6a70232c",
    "c4a799bb9b",
    "6cc00c5736",
-   "1f7dd8635a"
+   "1f7dd8635a",
+   "babede2dc6"
   ],
   "Deel": [
    "0df3d1b8c0",
@@ -4912,7 +5022,10 @@
    "9d9d024f2e",
    "26047144e6",
    "ebe34c14ba",
-   "06b62e8153"
+   "06b62e8153",
+   "66c0e652fa",
+   "2de9b7b87b",
+   "66b42a8cb0"
   ],
   "DocuSign": [
    "e2a2102359",
@@ -5097,7 +5210,8 @@
    "8038e0e9dd",
    "bc8dff861f",
    "4bd43a783b",
-   "2a7c18e65d"
+   "2a7c18e65d",
+   "c0e3522e13"
   ],
   "Equinix": [
    "fadbaf28b2",
@@ -5182,7 +5296,9 @@
    "9c81e36b8b",
    "8e28515222",
    "4f17816f23",
-   "71f62d043a"
+   "71f62d043a",
+   "ea49c257b2",
+   "37f624229a"
   ],
   "Everpure": [
    "6f166e0b42",
@@ -5270,7 +5386,13 @@
    "ee6a0d7137",
    "db40410f5e",
    "2c4bc17823",
-   "1a835d8ab3"
+   "1a835d8ab3",
+   "8d11e89223",
+   "0bd2f10222",
+   "c89e2b111e",
+   "ea2d3b8923",
+   "5371958aa8",
+   "349d958ab8"
   ],
   "Firmable": [
    "c0e5ddf7e9",
@@ -5435,7 +5557,8 @@
    "4bb70ca47b",
    "096eac0088",
    "b15385cf39",
-   "46d3412b92"
+   "46d3412b92",
+   "10530d451b"
   ],
   "HubSpot": [
    "58898afe29",
@@ -5546,7 +5669,8 @@
    "5dfce42747",
    "8a47a46b22",
    "c5a03388a2",
-   "e7740d8c52"
+   "e7740d8c52",
+   "edcea66628"
   ],
   "NiCE": [
    "f0c458aeab",
@@ -5699,7 +5823,10 @@
    "e276636be2",
    "e1b822f369",
    "a38f099b12",
-   "9070304973"
+   "9070304973",
+   "11a36f398d",
+   "12fd17ca71",
+   "c2a05bbc0f"
   ],
   "Postman": [
    "09f39fa808",
@@ -6232,7 +6359,64 @@
    "bfd0483820",
    "f9678cd14e",
    "c301076ee7",
-   "4f890b030e"
+   "4f890b030e",
+   "45dd8a5ff2",
+   "f32642cfa0",
+   "6dc8b411fd",
+   "73270c2474",
+   "5cadf5ae2a",
+   "41090681be",
+   "10e0c233ea",
+   "630c5a15b5",
+   "c3339e479a",
+   "419fc8a571",
+   "2ee6f567f4",
+   "b6e3fff41d",
+   "197863537b",
+   "3d57092913",
+   "be144c90d9",
+   "276bbf8a8b",
+   "329f3dd7f9",
+   "32493bad62",
+   "207247c812",
+   "c5d0cd187b",
+   "4c18d2c9ec",
+   "166569ea7d",
+   "3fdc2a6883",
+   "d8985b98e1",
+   "233905415b",
+   "cd4132a5f5",
+   "9ef63af4cb",
+   "721fdd5c42",
+   "5deac0b805",
+   "31ab27272c",
+   "4249aa827f",
+   "10df7da54d",
+   "5d7da60d09",
+   "84aa7c1a9d",
+   "9711a747c1",
+   "ef8cbf2b40",
+   "6ca3c1bc9d",
+   "289b2a8ee4",
+   "068c54fe04",
+   "3c0e8085db",
+   "9ea7c77546",
+   "900a49cc85",
+   "caaefbcb47",
+   "66e482e7f2",
+   "3614f20f45",
+   "27767bb7c5",
+   "b33a892469",
+   "c88ddada9b",
+   "5f346fee46",
+   "b8cfb3bdf2",
+   "c3374ab8b8",
+   "b8c283f2f9",
+   "c2b706b8e9",
+   "db418175ba",
+   "c23a048853",
+   "e1abc89ae1",
+   "79b35fa300"
   ],
   "Silverfort": [
    "64598f62d2",
@@ -6344,7 +6528,41 @@
    "afe9833bfe",
    "f7b6f86843",
    "f5af40eba4",
-   "99251a0733"
+   "99251a0733",
+   "2013469cda",
+   "e1364989ca",
+   "8c3ecd3715",
+   "599ec3e360",
+   "27754de3c8",
+   "1d9b1402f4",
+   "80cdfa42d6",
+   "38d4252ec2",
+   "16247191e3",
+   "27a785eaa6",
+   "cb326c0188",
+   "93d0c77f8c",
+   "c3dab2edde",
+   "9edc33cd61",
+   "fe2806ef70",
+   "73db0b986c",
+   "fbf520842c",
+   "f607b65c2e",
+   "3654112118",
+   "0992954913",
+   "8051b6c9fc",
+   "2df710b013",
+   "a800528172",
+   "e1e9adea0f",
+   "7663f51a31",
+   "b593550786",
+   "85ca890316",
+   "2b934a0e70",
+   "de1a1ee5df",
+   "ac6faac0ce",
+   "22b0309724",
+   "062cc01117",
+   "89d67767ad",
+   "421e4a0820"
   ],
   "Stripe": [
    "1927d05dd3",
@@ -6478,7 +6696,10 @@
    "7c92fea3a6",
    "8afedb0f59",
    "a7c0a07a20",
-   "4e50108b50"
+   "4e50108b50",
+   "16e08212eb",
+   "42414c0cee",
+   "6db6e6be82"
   ],
   "Verkada": [
    "5585c70c77",
@@ -6518,7 +6739,8 @@
    "9b63ac9394",
    "2f6b9ae92f",
    "8ba2b0d739",
-   "1ce468ff69"
+   "1ce468ff69",
+   "fc1bef73fa"
   ]
  },
  "seen": {
@@ -6706,6 +6928,10 @@
    "10409827": {
     "d": "2026-12-08",
     "t": "Delivery Station Customer Service Associate, Delivery Station Liaison"
+   },
+   "10411405": {
+    "d": "2026-12-19",
+    "t": "EU CXI Sr. Product Manager, Customer Experience Improvement"
    },
    "10412506": {
     "d": "2026-12-08",
@@ -9239,6 +9465,10 @@
     "d": "2026-12-15",
     "t": "\u30b5\u30a4\u30c8\u30e1\u30f3\u30c6\u30ca\u30f3\u30b9\u30b7\u30cb\u30a2\u30c6\u30af\u30cb\u30b7\u30e3\u30f3"
    },
+   "10628144": {
+    "d": "2026-12-19",
+    "t": "Business Development Manager, Amazon Multi-Channel Fulfillment (MCF)"
+   },
    "10628617": {
     "d": "2026-12-15",
     "t": "Forward Deployed Engineer (Model Customization and Optimization), AWS Forward Deployed Engineering"
@@ -9358,6 +9588,18 @@
    "10632152": {
     "d": "2026-12-18",
     "t": "Delivery Station Customer Service Associate, Delivery Station Liaison"
+   },
+   "10632891": {
+    "d": "2026-12-19",
+    "t": "Senior Product Manager, Merchant Fulfilled Network (MFN)"
+   },
+   "10633312": {
+    "d": "2026-12-19",
+    "t": "Sr. Product Manager, Amazon Customer Service, Customer Experience Improvements"
+   },
+   "10633782": {
+    "d": "2026-12-19",
+    "t": "Account Executive - Italy, Amazon Leo, EU Enterprise Direct"
    },
    "3087178": {
     "d": "2026-12-08",
@@ -9834,6 +10076,18 @@
    "https://job-boards.greenhouse.io/alphasense/jobs/8986896002": {
     "d": "2026-12-16",
     "t": "Sales Development Representative"
+   },
+   "https://job-boards.greenhouse.io/alphasense/jobs/8990227002": {
+    "d": "2026-12-19",
+    "t": "Senior Account Executive, High Growth"
+   },
+   "https://job-boards.greenhouse.io/alphasense/jobs/8990527002": {
+    "d": "2026-12-19",
+    "t": "Channel and Customer Research Analyst - Bilingual German"
+   },
+   "https://job-boards.greenhouse.io/alphasense/jobs/8992318002": {
+    "d": "2026-12-19",
+    "t": "Analyst, Directed Content - Bilingual"
    }
   },
   "Alteryx": {
@@ -10193,9 +10447,17 @@
     "d": "2026-12-16",
     "t": "Software Quality/Test Engineer, Emerging Technology (Early Careers)"
    },
+   "https://jobs.apple.com/en-sg/details/200699899-2114/software-engineer-intern-ai-data-platforms-aidp-london?team=SFTWR": {
+    "d": "2026-12-19",
+    "t": "Software Engineer Intern \u2013 AI & Data Platforms (AiDP), London"
+   },
    "https://jobs.apple.com/en-sg/details/200700106-3278/digital-experience-strategist?team=CORSV": {
     "d": "2026-12-18",
     "t": "Digital Experience Strategist"
+   },
+   "https://jobs.apple.com/en-sg/details/200701681-1251/internship-data-science-and-evaluation-methods-siri-agentic-evaluation?team=MLAI": {
+    "d": "2026-12-19",
+    "t": "Internship - Data Science and Evaluation Methods, Siri Agentic Evaluation"
    }
   },
   "Autodesk": {
@@ -10287,6 +10549,10 @@
     "d": "2026-12-08",
     "t": "Sr. Account Executive, Expansion"
    },
+   "https://jobs.autodesk.com/careers/job/1443154808707": {
+    "d": "2026-12-19",
+    "t": "Sr. Manager Sales Strategy & Planning"
+   },
    "https://jobs.autodesk.com/careers/job/1443154841288": {
     "d": "2026-12-15",
     "t": "Preconstruction Sales Specialist"
@@ -10322,6 +10588,10 @@
    "https://jobs.autodesk.com/careers/job/1443155094673": {
     "d": "2026-12-17",
     "t": "Executive Recruiter"
+   },
+   "https://jobs.autodesk.com/careers/job/1443155139889": {
+    "d": "2026-12-19",
+    "t": "\u30d3\u30b8\u30cd\u30b9\u30c7\u30d9\u30ed\u30c3\u30d7\u30e1\u30f3\u30c8\u62c5\u5f53\uff08Business Development Representative)"
    },
    "https://jobs.autodesk.com/careers/settings": {
     "d": "2026-12-08",
@@ -10987,6 +11257,10 @@
     "d": "2026-12-18",
     "t": "Senior Full Stack AI Engineer"
    },
+   "https://careers.cognizant.com/global-en/jobs/00071668931/senior-aws-eks-kubernetes-platform-engineer/": {
+    "d": "2026-12-19",
+    "t": "Senior AWS EKS / Kubernetes Platform Engineer"
+   },
    "https://careers.cognizant.com/global-en/jobs/00071685851/full-stack-engineer/": {
     "d": "2026-12-18",
     "t": "Full Stack Engineer"
@@ -11074,6 +11348,10 @@
    "https://careers.cognizant.com/global-en/jobs/48061/servicenow-developer/": {
     "d": "2026-12-16",
     "t": "ServiceNow Developer"
+   },
+   "https://careers.cognizant.com/global-en/jobs/48086/technical-product-owner-tpo-medical-information/": {
+    "d": "2026-12-19",
+    "t": "Technical Product Owner (TPO) \u2013 Medical Information"
    },
    "https://careers.cognizant.com/global-en/jobs/?location=Japan&radius=100&cname=Japan&ccode=JP&pagesize=10": {
     "d": "2026-12-08",
@@ -11241,6 +11519,10 @@
     "d": "2026-12-08",
     "t": "Sales Manager - Commercial/Enterprise"
    },
+   "https://careers.dxc.com/job/22858473/hss-prism-paas-openshift-system-administrator-gloucester-gb/": {
+    "d": "2026-12-19",
+    "t": "HSS PRISM - PaaS (Openshift) System Administrator"
+   },
    "https://careers.dxc.com/job/23092210/reinsurance-presales-consultant-london-gb/": {
     "d": "2026-12-18",
     "t": "Reinsurance Presales Consultant"
@@ -11327,6 +11609,10 @@
    },
    "https://careers.dxc.com/job/24220381/analyst-ii-software-engineering-tokyo-jp/": {
     "d": "2026-12-08",
+    "t": "Analyst II Software Engineering"
+   },
+   "https://careers.dxc.com/job/24220382/analyst-ii-software-engineering-tokyo-jp/": {
+    "d": "2026-12-19",
     "t": "Analyst II Software Engineering"
    },
    "https://careers.dxc.com/job/24220385/analyst-ii-software-engineering-tokyo-jp/": {
@@ -11688,6 +11974,10 @@
    "https://careers.dxc.com/job/24314500/dxc-graduate-programme-newcastle-newcastle-upon-tyne-gb/": {
     "d": "2026-12-15",
     "t": "DXC Graduate Programme - Newcastle"
+   },
+   "https://careers.dxc.com/job/24330187/hss-prism-network-system-administrator-manchester-gb/": {
+    "d": "2026-12-19",
+    "t": "HSS PRISM - Network System Administrator"
    }
   },
   "Databricks": {
@@ -12631,6 +12921,10 @@
    "https://www.dynatrace.com/careers/jobs/1459081600/": {
     "d": "2026-12-17",
     "t": "Sales Enablement Director"
+   },
+   "https://www.dynatrace.com/careers/jobs/1460006100/": {
+    "d": "2026-12-19",
+    "t": "Data Analytical Consultant (bilingual Spanish & French speaking)"
    }
   },
   "ElevenLabs": {},
@@ -12845,6 +13139,10 @@
     "d": "2026-12-12",
     "t": "Senior Account Executive - FSI"
    },
+   "https://careers.equinix.com/senior-account-executive-fsi/job/JR-165266": {
+    "d": "2026-12-19",
+    "t": "Senior Account Executive - FSI"
+   },
    "https://careers.equinix.com/senior-mechanical-critical-facilities-engineer-level-v/job/JR-164827": {
     "d": "2026-12-12",
     "t": "Senior Mechanical Critical Facilities Engineer- Level V"
@@ -12852,6 +13150,10 @@
    "https://careers.equinix.com/solutions-architect-fsi/job/JR-165090": {
     "d": "2026-12-12",
     "t": "Solutions Architect - FSI"
+   },
+   "https://careers.equinix.com/strategic-talent-advisor-french-german-or-spanish-speaking/job/JR-165423": {
+    "d": "2026-12-19",
+    "t": "Strategic Talent Advisor (French, German or Spanish speaking)"
    }
   },
   "Everpure": {
@@ -13582,6 +13884,10 @@
    "https://job-boards.greenhouse.io/purestorage/jobs/8462372": {
     "d": "2026-12-16",
     "t": "Enterprise Account Executive - Softbank Group  (\u30bd\u30d5\u30c8\u30d0\u30f3\u30af\u30b0\u30eb\u30fc\u30d7\u62c5\u5f53/\u30cf\u30a4\u30bf\u30c3\u30c1\u30bb\u30fc\u30eb\u30b9)"
+   },
+   "https://job-boards.greenhouse.io/purestorage/jobs/8500415": {
+    "d": "2026-12-19",
+    "t": "Territory Account Executive,  Public Sector (UK)"
    }
   },
   "Finastra": {
@@ -13664,6 +13970,10 @@
    "23277": {
     "d": "2026-12-08",
     "t": "Regional Account Manager (Commercial) - Osaka"
+   },
+   "23282": {
+    "d": "2026-12-19",
+    "t": "Regional Account Manager (Commercial) - Tokyo"
    },
    "23284": {
     "d": "2026-12-08",
@@ -13882,6 +14192,10 @@
    "https://jobs.gartner.com/jobs/job/116401-account-executive-le-ge-gts-vietnam-territory/": {
     "d": "2026-12-08",
     "t": "Account Executive, LE/GE, GTS (Vietnam territory)"
+   },
+   "https://jobs.gartner.com/jobs/job/116528-client-success-partner-gtp/": {
+    "d": "2026-12-19",
+    "t": "Client Success Partner - GTP"
    },
    "https://jobs.gartner.com/jobs/job/116600-account-executive-le-gbs/": {
     "d": "2026-12-15",
@@ -14519,6 +14833,10 @@
     "d": "2026-12-12",
     "t": "Sales"
    },
+   "https://careers.ibm.com/en_US/careers/JobDetail?jobId=148909": {
+    "d": "2026-12-19",
+    "t": "Sales"
+   },
    "https://careers.ibm.com/en_US/careers/JobDetail?jobId=149236": {
     "d": "2026-12-16",
     "t": "Product Management"
@@ -14553,6 +14871,10 @@
    "https://intel.wd1.myworkdayjobs.com/en-US/External/job/Malaysia-Kulim/Manufacturing-Technician-Intern_JR0289900": {
     "d": "2026-12-16",
     "t": "Manufacturing Technician Intern"
+   },
+   "https://intel.wd1.myworkdayjobs.com/en-US/External/job/Malaysia-Penang/Factory-Planning-Coordinator_JR0290230": {
+    "d": "2026-12-19",
+    "t": "Factory Planning Coordinator"
    },
    "https://intel.wd1.myworkdayjobs.com/en-US/External/job/Malaysia-Penang/Graduate-Talent--SoC-Functional-Validation-_JR0288989": {
     "d": "2026-12-09",
@@ -14662,6 +14984,10 @@
     "d": "2026-12-18",
     "t": "Customer Success Engineer - Intel Foundry"
    },
+   "https://intel.wd1.myworkdayjobs.com/en-US/External/job/US-Oregon-Hillsboro/Dir-Foundry-Business-Development_JR0287068": {
+    "d": "2026-12-19",
+    "t": "Dir Foundry Business Development"
+   },
    "https://intel.wd1.myworkdayjobs.com/en-US/External/job/US-Oregon-Hillsboro/Research-PhD-Intern---AI-Systems_JR0289305": {
     "d": "2026-12-09",
     "t": "Research PhD Intern - AI Systems"
@@ -14677,6 +15003,10 @@
    "https://intel.wd1.myworkdayjobs.com/en-US/External/job/Virtual-Germany/Account-Executive-Deutsche-Telekom-AG--f-m-d-_JR0289573": {
     "d": "2026-12-11",
     "t": "Account Executive Deutsche Telekom AG (f/m/d)"
+   },
+   "https://intel.wd1.myworkdayjobs.com/en-US/External/job/Virtual-United-Kingdom/Business-Operations-Intern_JR0289969-1": {
+    "d": "2026-12-19",
+    "t": "Business Operations Intern"
    }
   },
   "Kong": {
@@ -14859,6 +15189,10 @@
    "https://www.metacareers.com/profile/job_details/1127102149763705": {
     "d": "2026-12-08",
     "t": "Research Scientist Intern, Generative AI (PhD)"
+   },
+   "https://www.metacareers.com/profile/job_details/1141335791853416": {
+    "d": "2026-12-19",
+    "t": "Forward Deployed Engineer, Enterprise AI (Singapore)"
    },
    "https://www.metacareers.com/profile/job_details/1153892830625320": {
     "d": "2026-12-08",
@@ -15292,6 +15626,10 @@
     "d": "2026-12-08",
     "t": "Product Manager, Context"
    },
+   "5e6f3efd-36a5-48ab-8643-843edaeee578": {
+    "d": "2026-12-19",
+    "t": "Applied Scientist - Frontier Evaluations"
+   },
    "60c65b4d-b8c8-4d98-829f-8fad9256dc50": {
     "d": "2026-12-08",
     "t": "IP Rights Manager"
@@ -15682,6 +16020,10 @@
     "d": "2026-12-18",
     "t": "Director, Product Marketing - Analyst Relations & Market InfluenceNew"
    },
+   "https://www.okta.com/company/careers/job-listing/?gh_jid=8501352": {
+    "d": "2026-12-19",
+    "t": "Executive AssistantNew"
+   },
    "https://www.okta.com/company/careers/marketing/head-of-apj-deal-desk-8222505": {
     "d": "2026-12-08",
     "t": "Business Development"
@@ -15780,6 +16122,10 @@
     "d": "2026-12-08",
     "t": "Account Associate - Singapore (Mandarin-speaking)"
    },
+   "https://jobs.ashbyhq.com/openai/cd843946-276d-47ef-a188-f33266c64955/application": {
+    "d": "2026-12-19",
+    "t": "Executive Recruiter, APAC & Japan"
+   },
    "https://jobs.ashbyhq.com/openai/d9696b77-5b11-49c5-8d0b-b1826bb6115c/application": {
     "d": "2026-12-08",
     "t": "Account Associate - Singapore"
@@ -15874,6 +16220,10 @@
    "https://jobs.paloaltonetworks.com/en/job/singapore/solutions-consultant-cambodia-laos-myanmar/47263/100055557024": {
     "d": "2026-12-08",
     "t": "Solutions Consultant (Cambodia, Laos, Myanmar)"
+   },
+   "https://jobs.paloaltonetworks.com/en/job/singapore/staff-customer-success-engineer/47263/104756224208": {
+    "d": "2026-12-19",
+    "t": "Staff Customer Success Engineer"
    },
    "https://jobs.paloaltonetworks.com/en/job/singapore/transformation-success-engineer-devsecops/47263/101344335168": {
     "d": "2026-12-08",
@@ -16157,6 +16507,14 @@
     "d": "2026-12-18",
     "t": "Forward Deployed AI Engineer"
    },
+   "https://jobs.sap.com/en/jobs/744000167836029/associate-platform-engineer-ibd-ontology/": {
+    "d": "2026-12-19",
+    "t": "Associate Platform Engineer \u2013 IBD & Ontology"
+   },
+   "https://jobs.sap.com/en/jobs/744000167893685/senior-account-executive/": {
+    "d": "2026-12-19",
+    "t": "Senior Account Executive"
+   },
    "https://jobs.sap.com/en/jobs/?page=4": {
     "d": "2026-12-08",
     "t": "Skip to main content"
@@ -16285,6 +16643,10 @@
    "https://careers.servicenow.com/jobs/jbr0001672/crm-sales-executive/": {
     "d": "2026-12-11",
     "t": "CRM Sales Executive"
+   },
+   "https://careers.servicenow.com/jobs/jbr0001745/account-executive-commercial/": {
+    "d": "2026-12-19",
+    "t": "Account Executive - Commercial"
    },
    "https://careers.servicenow.com/jobs/jbr0001745/enterprise-account-executive-manufacturing-process/": {
     "d": "2026-12-08",
@@ -16510,6 +16872,10 @@
     "d": "2026-12-08",
     "t": "Services Account Executive"
    },
+   "https://careers.servicenow.com/jobs/jbr0003226/crm-sr-advisory-solution-consultant/": {
+    "d": "2026-12-19",
+    "t": "CRM Sr Advisory Solution Consultant"
+   },
    "https://careers.servicenow.com/jobs/jbr0003226/sr-advisory-solution-consultant-crm-industry-workflows/": {
     "d": "2026-12-08",
     "t": "Sr Advisory Solution Consultant - CRM & Industry Workflows"
@@ -16533,6 +16899,10 @@
    "https://careers.servicenow.com/jobs/jbr0003291/sr-advisory-solution-consultant/": {
     "d": "2026-12-10",
     "t": "Sr Advisory Solution Consultant"
+   },
+   "https://careers.servicenow.com/jobs/jbr0003364/senior-blackbelt-sales-specialist-data-and-analytics/": {
+    "d": "2026-12-19",
+    "t": "Senior Blackbelt Sales Specialist - Data and Analytics"
    },
    "https://careers.servicenow.com/jobs/jbr0003364/senior-sales-specialist-ai-data-analytics/": {
     "d": "2026-12-08",
@@ -16561,6 +16931,10 @@
    "https://careers.servicenow.com/jobs/jbr0003447/solution-sales-executive-moveworks/": {
     "d": "2026-12-10",
     "t": "Solution Sales Executive, Moveworks"
+   },
+   "https://careers.servicenow.com/jobs/jbr0003482/blackbelt-sales-specialist-data-and-analytics/": {
+    "d": "2026-12-19",
+    "t": "Blackbelt Sales Specialist - Data and Analytics"
    },
    "https://careers.servicenow.com/jobs/jbr0003482/sales-specialist-ai-data-analytics/": {
     "d": "2026-12-08",
@@ -16682,6 +17056,10 @@
     "d": "2026-12-15",
     "t": "AVP Cybersecurity Sales UKI"
    },
+   "https://careers.servicenow.com/jobs/jbr0004364/sr-commercial-account-exec-commercial-accounts/": {
+    "d": "2026-12-19",
+    "t": "Sr Commercial Account Exec - Commercial Accounts"
+   },
    "https://careers.servicenow.com/jobs/jbr0004549/executive-project-manager/": {
     "d": "2026-12-14",
     "t": "Executive Project Manager"
@@ -16721,6 +17099,10 @@
    "https://careers.servicenow.com/jobs/jbr0005415/senior-solution-sales-executive-solution-sales/": {
     "d": "2026-12-16",
     "t": "Senior Solution Sales Executive - Solution Sales"
+   },
+   "https://careers.servicenow.com/jobs/jbr0005908/sr-advisory-solution-consultant-solution-consultant/": {
+    "d": "2026-12-19",
+    "t": "Sr Advisory Solution Consultant - Solution Consultant"
    }
   },
   "Silverfort": {
@@ -16738,6 +17120,30 @@
    }
   },
   "Snowflake": {
+   "https://careers.snowflake.com/us/en/job/SNCOUS17A011F670214E1FBB875CC7F3FB3205EXTERNALENUSE558C15C236047458E851CC4DFA456F7/Senior-Manager-Technical-Account-Management": {
+    "d": "2026-12-19",
+    "t": "Senior Manager, Technical Account Management"
+   },
+   "https://careers.snowflake.com/us/en/job/SNCOUS1A5DCBC2D56C40358579ED6D8EC2318CEXTERNALENUS73C5CCE3EEC14F9B9227E2CDDFD04247/Enterprise-Account-Executive-Finance": {
+    "d": "2026-12-19",
+    "t": "Enterprise Account Executive, Finance"
+   },
+   "https://careers.snowflake.com/us/en/job/SNCOUS3E6C44AFACA44A4BBAFF6E634CA99D5EEXTERNALENUSD9152FCEBB594E6897D14A45F4282AC0/Enterprise-Account-Executive-Telco": {
+    "d": "2026-12-19",
+    "t": "Enterprise Account Executive, Telco"
+   },
+   "https://careers.snowflake.com/us/en/job/SNCOUS603CF775249441EB9B3C68892F30FAA2EXTERNALENUSBA8E32E577714910A30EDED8FEF91948/Executive-Operations-Engineering": {
+    "d": "2026-12-19",
+    "t": "Executive Operations, Engineering"
+   },
+   "https://careers.snowflake.com/us/en/job/SNCOUS7C3830E815F44C94BEA5292CD23DB4FAEXTERNALENUS3413667B29E040D5846ED35F8503222D/Senior-Forward-Deployed-Engineer-Frontier-Engineering-Applied-AI": {
+    "d": "2026-12-19",
+    "t": "Senior Forward Deployed Engineer, Frontier Engineering - Applied AI"
+   },
+   "https://careers.snowflake.com/us/en/job/SNCOUSDB558C7E913D4DF28F1956B67945BB52EXTERNALENUSCFFE3BCC9A6C41EFB35C379BE6966FB9/Applied-AI-Intern-Warsaw-2027": {
+    "d": "2026-12-19",
+    "t": "Applied AI Intern - Warsaw 2027"
+   },
    "https://careers.snowflake.com/us/en/job/SNCOUSF1BE43C211CF4E9E876BF039A17ECC9AEXTERNALENUSC5753F2CE41747B286B945F4F9DF125A/Associate-Solution-Engineer": {
     "d": "2026-12-18",
     "t": "Associate Solution Engineer"
@@ -17071,6 +17477,10 @@
    "https://jobs.twilio.com/careers/job/1099557779066": {
     "d": "2026-12-17",
     "t": "Forward Deployed Engineer"
+   },
+   "https://jobs.twilio.com/careers/job/1099557779266": {
+    "d": "2026-12-19",
+    "t": "Strategic Account Executive"
    },
    "https://jobs.twilio.com/careers/settings": {
     "d": "2026-12-09",
@@ -17880,6 +18290,14 @@
     "d": "2026-12-18",
     "t": "KYC Operations Team Lead - Platform"
    },
+   "https://wise.jobs/job/customer-support-senior-team-lead-in-sao-paulo-jid-4682": {
+    "d": "2026-12-19",
+    "t": "Product Compliance Lead - Remediation"
+   },
+   "https://wise.jobs/job/customer-support-specialist-japanese-speaker-in-sao-paulo-jid-4680": {
+    "d": "2026-12-19",
+    "t": "Product Compliance Lead - Remediation"
+   },
    "https://wise.jobs/job/customer-support-specialist-pt-in-sao-paulo-jid-4652": {
     "d": "2026-12-13",
     "t": "Tax Manager"
@@ -17903,6 +18321,10 @@
    "https://wise.jobs/job/engineering-lead-business-operations-tooling-in-tallinn-jid-4657": {
     "d": "2026-12-15",
     "t": "Engineering Lead - Business Operations Tooling"
+   },
+   "https://wise.jobs/job/engineering-lead-fincrime-aup-in-tallinn-jid-4454": {
+    "d": "2026-12-19",
+    "t": "Product Compliance Lead - Remediation"
    },
    "https://wise.jobs/job/engineering-lead-send-for-partners-in-london-jid-4398": {
     "d": "2026-12-15",
@@ -17968,6 +18390,10 @@
     "d": "2026-12-08",
     "t": "Senior Business Development Manager, Nordics"
    },
+   "https://wise.jobs/job/kyc-operations-associate-analyst-in-sao-paulo-jid-4678": {
+    "d": "2026-12-19",
+    "t": "Product Compliance Lead - Remediation"
+   },
    "https://wise.jobs/job/kyc-operations-senior-analysts-deactivations-in-sao-paulo-jid-4623": {
     "d": "2026-12-10",
     "t": "Privacy Operations Specialist"
@@ -17975,6 +18401,10 @@
    "https://wise.jobs/job/kyc-operations-team-lead-deactivations-in-sao-paulo-jid-4628": {
     "d": "2026-12-08",
     "t": "Senior Business Development Manager, Nordics"
+   },
+   "https://wise.jobs/job/kyc-operations-team-lead-in-sao-paulo-jid-4679": {
+    "d": "2026-12-19",
+    "t": "Product Compliance Lead - Remediation"
    },
    "https://wise.jobs/job/kyc-operations-team-lead-platform-in-sao-paulo-jid-4669": {
     "d": "2026-12-17",
@@ -18015,6 +18445,10 @@
    "https://wise.jobs/job/privacy-operations-specialist-in-tallinn-jid-4639": {
     "d": "2026-12-10",
     "t": "Privacy Operations Specialist"
+   },
+   "https://wise.jobs/job/product-compliance-lead-remediation-in-london-jid-4201": {
+    "d": "2026-12-19",
+    "t": "Product Compliance Lead - Remediation"
    },
    "https://wise.jobs/job/reporting-operations-specialist-in-sao-paulo-jid-4661": {
     "d": "2026-12-16",
@@ -18095,6 +18529,10 @@
    "https://wise.jobs/job/social-media-customer-support-specialist-in-tallinn-jid-4634": {
     "d": "2026-12-09",
     "t": "Senior Product Data Analyst - WISE Platform - Send for Partners"
+   },
+   "https://wise.jobs/job/staff-ml-scientist-engineer-in-tallinn-jid-4509": {
+    "d": "2026-12-19",
+    "t": "Product Compliance Lead - Remediation"
    },
    "https://wise.jobs/job/tax-manager-in-austin-jid-4332": {
     "d": "2026-12-12",
@@ -18471,6 +18909,10 @@
    "https://job-boards.greenhouse.io/zscaler/jobs/5261047007": {
     "d": "2026-12-08",
     "t": "Regional Sales Director, Data Security - EMEA & APJ"
+   },
+   "https://job-boards.greenhouse.io/zscaler/jobs/5271994007": {
+    "d": "2026-12-19",
+    "t": "Sales Account Executive, Enterprise UK"
    },
    "https://job-boards.greenhouse.io/zscaler/jobs/5276814007": {
     "d": "2026-12-08",
