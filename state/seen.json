@@ -1261,7 +1261,9 @@
    "cb4d9c3b00",
    "c2fc7a8324",
    "580bd49121",
-   "fed4c2740f"
+   "fed4c2740f",
+   "5a4507ccc7",
+   "f9b79d09b8"
   ],
   "Acronis": [
    "cccf729188",
@@ -1587,7 +1589,9 @@
    "2040d71271",
    "fce81cf4c6",
    "e32eb2919d",
-   "8bef7ed6c6"
+   "8bef7ed6c6",
+   "00680cb4ad",
+   "77229fe151"
   ],
   "Autodesk": [
    "81b0dee5fc",
@@ -2273,7 +2277,8 @@
    "c95b11dc37",
    "a89bbadab6",
    "0237e57c8e",
-   "f6fa6ea1d9"
+   "f6fa6ea1d9",
+   "22d038422f"
   ],
   "Finastra": [
    "07a73d4fea"
@@ -2422,7 +2427,8 @@
    "25c349f53e",
    "e751104f1f",
    "257c33d024",
-   "1048033354"
+   "1048033354",
+   "a5302dfd07"
   ],
   "HPE": [
    "80fa50555e",
@@ -4092,7 +4098,8 @@
    "f5399efebc",
    "dfe44fc5e8",
    "11e856a06f",
-   "290fa3fa21"
+   "290fa3fa21",
+   "3b7c4396cb"
   ],
   "Wiz": [
    "2df95dea2d",
@@ -4142,442 +4149,442 @@
  "health": {
   "ABBYY": {
    "fails": 0,
-   "last_ok": "2026-12-25",
+   "last_ok": "2026-12-26",
    "raw": 30
   },
   "AMD": {
-   "fails": 8,
+   "fails": 9,
    "last_ok": "2026-12-17",
    "raw": 79
   },
   "AWS": {
    "fails": 0,
-   "last_ok": "2026-12-25",
-   "raw": 1457
+   "last_ok": "2026-12-26",
+   "raw": 1453
   },
   "Accenture": {
-   "fails": 22,
+   "fails": 23,
    "last_ok": null,
    "raw": 0
   },
   "Acronis": {
    "fails": 0,
-   "last_ok": "2026-12-25",
+   "last_ok": "2026-12-26",
    "raw": 13
   },
   "Adyen": {
    "fails": 0,
-   "last_ok": "2026-12-25",
+   "last_ok": "2026-12-26",
    "raw": 5
   },
   "Airwallex": {
    "fails": 0,
-   "last_ok": "2026-12-25",
+   "last_ok": "2026-12-26",
    "raw": 14
   },
   "AlphaSense": {
    "fails": 0,
-   "last_ok": "2026-12-25",
+   "last_ok": "2026-12-26",
    "raw": 158
   },
   "Alteryx": {
    "fails": 0,
-   "last_ok": "2026-12-25",
+   "last_ok": "2026-12-26",
    "raw": 47
   },
   "Anthropic": {
    "fails": 0,
-   "last_ok": "2026-12-25",
+   "last_ok": "2026-12-26",
    "raw": 13
   },
   "Apple": {
    "fails": 0,
-   "last_ok": "2026-12-25",
-   "raw": 140
+   "last_ok": "2026-12-26",
+   "raw": 142
   },
   "Arista": {
-   "fails": 22,
+   "fails": 23,
    "last_ok": null,
    "raw": 0
   },
   "Autodesk": {
    "fails": 0,
-   "last_ok": "2026-12-25",
+   "last_ok": "2026-12-26",
    "raw": 17
   },
   "AvePoint": {
    "fails": 0,
-   "last_ok": "2026-12-25",
+   "last_ok": "2026-12-26",
    "raw": 10
   },
   "Brandwatch": {
    "fails": 0,
-   "last_ok": "2026-12-25",
+   "last_ok": "2026-12-26",
    "raw": 1
   },
   "Broadcom": {
-   "fails": 10,
+   "fails": 11,
    "last_ok": "2026-12-15",
    "raw": 533
   },
   "ByteDance": {
-   "fails": 22,
+   "fails": 23,
    "last_ok": null,
    "raw": 0
   },
   "Check Point": {
-   "fails": 22,
+   "fails": 23,
    "last_ok": null,
    "raw": 0
   },
   "Cisco": {
    "fails": 0,
-   "last_ok": "2026-12-25",
+   "last_ok": "2026-12-26",
    "raw": 80
   },
   "Cloudera": {
-   "fails": 10,
+   "fails": 11,
    "last_ok": "2026-12-15",
    "raw": 47
   },
   "Cloudflare": {
    "fails": 0,
-   "last_ok": "2026-12-25",
-   "raw": 543
+   "last_ok": "2026-12-26",
+   "raw": 542
   },
   "Cognizant": {
    "fails": 0,
-   "last_ok": "2026-12-25",
-   "raw": 59
+   "last_ok": "2026-12-26",
+   "raw": 58
   },
   "Cohesity": {
-   "fails": 22,
+   "fails": 23,
    "last_ok": null,
    "raw": 0
   },
   "Couchbase": {
-   "fails": 22,
+   "fails": 23,
    "last_ok": null,
    "raw": 0
   },
   "Criteo": {
    "fails": 0,
-   "last_ok": "2026-12-25",
+   "last_ok": "2026-12-26",
    "raw": 3
   },
   "CrowdStrike": {
    "fails": 0,
-   "last_ok": "2026-12-25",
+   "last_ok": "2026-12-26",
    "raw": 10
   },
   "Cursor": {
-   "fails": 22,
+   "fails": 23,
    "last_ok": null,
    "raw": 0
   },
   "DXC": {
    "fails": 0,
-   "last_ok": "2026-12-25",
+   "last_ok": "2026-12-26",
    "raw": 26
   },
   "Databricks": {
    "fails": 0,
-   "last_ok": "2026-12-25",
+   "last_ok": "2026-12-26",
    "raw": 22
   },
   "Datadog": {
    "fails": 0,
-   "last_ok": "2026-12-25",
+   "last_ok": "2026-12-26",
    "raw": 19
   },
   "Deel": {
    "fails": 0,
-   "last_ok": "2026-12-25",
+   "last_ok": "2026-12-26",
    "raw": 1
   },
   "Dell": {
    "fails": 0,
-   "last_ok": "2026-12-25",
-   "raw": 656
+   "last_ok": "2026-12-26",
+   "raw": 650
   },
   "DevRev": {
-   "fails": 22,
+   "fails": 23,
    "last_ok": null,
    "raw": 0
   },
   "DocuSign": {
-   "fails": 8,
+   "fails": 9,
    "last_ok": "2026-12-17",
    "raw": 160
   },
   "Dynatrace": {
    "fails": 0,
-   "last_ok": "2026-12-25",
+   "last_ok": "2026-12-26",
    "raw": 88
   },
   "ElevenLabs": {
    "fails": 0,
-   "last_ok": "2026-12-25",
+   "last_ok": "2026-12-26",
    "raw": 1
   },
   "Ensign": {
    "fails": 0,
-   "last_ok": "2026-12-25",
-   "raw": 34
+   "last_ok": "2026-12-26",
+   "raw": 21
   },
   "Equinix": {
    "fails": 0,
-   "last_ok": "2026-12-25",
+   "last_ok": "2026-12-26",
    "raw": 90
   },
   "Everpure": {
    "fails": 0,
-   "last_ok": "2026-12-25",
-   "raw": 453
+   "last_ok": "2026-12-26",
+   "raw": 454
   },
   "ExpressVPN": {
-   "fails": 22,
+   "fails": 23,
    "last_ok": null,
    "raw": 0
   },
   "Finastra": {
    "fails": 0,
-   "last_ok": "2026-12-25",
+   "last_ok": "2026-12-26",
    "raw": 4
   },
   "Firmable": {
    "fails": 0,
-   "last_ok": "2026-12-25",
+   "last_ok": "2026-12-26",
    "raw": 4
   },
   "Fortinet": {
    "fails": 0,
-   "last_ok": "2026-12-25",
-   "raw": 1119
+   "last_ok": "2026-12-26",
+   "raw": 1120
   },
   "Gartner": {
    "fails": 0,
-   "last_ok": "2026-12-25",
+   "last_ok": "2026-12-26",
    "raw": 16
   },
   "Gong": {
    "fails": 0,
-   "last_ok": "2026-12-25",
-   "raw": 64
+   "last_ok": "2026-12-26",
+   "raw": 63
   },
   "Google": {
    "fails": 0,
-   "last_ok": "2026-12-25",
+   "last_ok": "2026-12-26",
    "raw": 15
   },
   "HP": {
    "fails": 0,
-   "last_ok": "2026-12-25",
+   "last_ok": "2026-12-26",
    "raw": 59
   },
   "HPE": {
    "fails": 0,
-   "last_ok": "2026-12-25",
+   "last_ok": "2026-12-26",
    "raw": 81
   },
   "Hitachi Solutions": {
-   "fails": 22,
+   "fails": 23,
    "last_ok": null,
    "raw": 0
   },
   "HubSpot": {
    "fails": 0,
-   "last_ok": "2026-12-25",
+   "last_ok": "2026-12-26",
    "raw": 36
   },
   "IBM": {
-   "fails": 0,
+   "fails": 1,
    "last_ok": "2026-12-25",
    "raw": 40
   },
   "Infor": {
    "fails": 0,
-   "last_ok": "2026-12-25",
+   "last_ok": "2026-12-26",
    "raw": 13
   },
   "Intel": {
-   "fails": 0,
+   "fails": 1,
    "last_ok": "2026-12-25",
    "raw": 167
   },
   "Kong": {
    "fails": 0,
-   "last_ok": "2026-12-25",
+   "last_ok": "2026-12-26",
    "raw": 138
   },
   "Kpler": {
    "fails": 0,
-   "last_ok": "2026-12-25",
+   "last_ok": "2026-12-26",
    "raw": 78
   },
   "Meta": {
    "fails": 0,
-   "last_ok": "2026-12-25",
+   "last_ok": "2026-12-26",
    "raw": 70
   },
   "Microsoft": {
    "fails": 0,
-   "last_ok": "2026-12-25",
+   "last_ok": "2026-12-26",
    "raw": 75
   },
   "Mistral": {
    "fails": 0,
-   "last_ok": "2026-12-25",
+   "last_ok": "2026-12-26",
    "raw": 289
   },
   "MongoDB": {
    "fails": 0,
-   "last_ok": "2026-12-25",
+   "last_ok": "2026-12-26",
    "raw": 10
   },
   "NiCE": {
    "fails": 0,
-   "last_ok": "2026-12-25",
+   "last_ok": "2026-12-26",
    "raw": 3
   },
   "Nutanix": {
-   "fails": 22,
+   "fails": 23,
    "last_ok": null,
    "raw": 0
   },
   "Okta": {
    "fails": 0,
-   "last_ok": "2026-12-25",
+   "last_ok": "2026-12-26",
    "raw": 65
   },
   "OpenAI": {
    "fails": 0,
-   "last_ok": "2026-12-25",
+   "last_ok": "2026-12-26",
    "raw": 47
   },
   "Oracle": {
    "fails": 0,
-   "last_ok": "2026-12-25",
+   "last_ok": "2026-12-26",
    "raw": 3
   },
   "Palo Alto Networks": {
    "fails": 0,
-   "last_ok": "2026-12-25",
+   "last_ok": "2026-12-26",
    "raw": 34
   },
   "Postman": {
    "fails": 0,
-   "last_ok": "2026-12-25",
+   "last_ok": "2026-12-26",
    "raw": 52
   },
   "Red Hat": {
-   "fails": 10,
+   "fails": 11,
    "last_ok": "2026-12-15",
    "raw": 147
   },
   "Redis": {
    "fails": 0,
-   "last_ok": "2026-12-25",
+   "last_ok": "2026-12-26",
    "raw": 2
   },
   "Revolut": {
-   "fails": 0,
+   "fails": 1,
    "last_ok": "2026-12-25",
    "raw": 7
   },
   "SAP": {
    "fails": 0,
-   "last_ok": "2026-12-25",
+   "last_ok": "2026-12-26",
    "raw": 104
   },
   "SAS": {
-   "fails": 22,
+   "fails": 23,
    "last_ok": null,
    "raw": 0
   },
   "Salesforce": {
-   "fails": 22,
+   "fails": 23,
    "last_ok": null,
    "raw": 0
   },
   "Sensata Technologies": {
-   "fails": 1,
+   "fails": 2,
    "last_ok": "2026-12-24",
    "raw": 142
   },
   "SentinelOne": {
    "fails": 0,
-   "last_ok": "2026-12-25",
+   "last_ok": "2026-12-26",
    "raw": 7
   },
   "ServiceNow": {
    "fails": 0,
-   "last_ok": "2026-12-25",
+   "last_ok": "2026-12-26",
    "raw": 43
   },
   "Silverfort": {
    "fails": 0,
-   "last_ok": "2026-12-25",
+   "last_ok": "2026-12-26",
    "raw": 27
   },
   "Snowflake": {
    "fails": 0,
-   "last_ok": "2026-12-25",
+   "last_ok": "2026-12-26",
    "raw": 80
   },
   "Stripe": {
    "fails": 0,
-   "last_ok": "2026-12-25",
+   "last_ok": "2026-12-26",
    "raw": 109
   },
   "TD SYNNEX": {
    "fails": 0,
-   "last_ok": "2026-12-25",
+   "last_ok": "2026-12-26",
    "raw": 25
   },
   "Twilio": {
    "fails": 0,
-   "last_ok": "2026-12-25",
+   "last_ok": "2026-12-26",
    "raw": 11
   },
   "Veeam": {
    "fails": 0,
-   "last_ok": "2026-12-25",
+   "last_ok": "2026-12-26",
    "raw": 11
   },
   "Verkada": {
    "fails": 0,
-   "last_ok": "2026-12-25",
+   "last_ok": "2026-12-26",
    "raw": 365
   },
   "Visa": {
    "fails": 0,
-   "last_ok": "2026-12-25",
+   "last_ok": "2026-12-26",
    "raw": 52
   },
   "Wise": {
    "fails": 0,
-   "last_ok": "2026-12-25",
-   "raw": 18
+   "last_ok": "2026-12-26",
+   "raw": 19
   },
   "Wiz": {
    "fails": 0,
-   "last_ok": "2026-12-25",
+   "last_ok": "2026-12-26",
    "raw": 1
   },
   "Workday": {
    "fails": 0,
-   "last_ok": "2026-12-25",
+   "last_ok": "2026-12-26",
    "raw": 5
   },
   "Zendesk": {
-   "fails": 10,
+   "fails": 11,
    "last_ok": "2026-12-15",
    "raw": 139
   },
   "Zscaler": {
    "fails": 0,
-   "last_ok": "2026-12-25",
+   "last_ok": "2026-12-26",
    "raw": 6
   }
  },
@@ -5392,7 +5399,25 @@
    "b2b92c31d8",
    "7a98cca9a8",
    "ceb121d404",
-   "0c220fc6e9"
+   "0c220fc6e9",
+   "54c301c434",
+   "80c9b895da",
+   "47102a0a66",
+   "a2353f064b",
+   "0a97d8632b",
+   "e36c2ae73f",
+   "fa25da7694",
+   "e6d125414f",
+   "c3daee9e54",
+   "23041cfb3f",
+   "230e72aa01",
+   "4325c6ac3d",
+   "3dc8327fa5",
+   "c178c35fc0",
+   "0f0efc9fa7",
+   "65ea177288",
+   "227af4f9b0",
+   "d709ff9151"
   ],
   "DXC": [
    "9336744c4f",
@@ -5915,7 +5940,9 @@
    "a08f8007d6",
    "dd73aa840a",
    "67f0076acb",
-   "68a3874923"
+   "68a3874923",
+   "4a98eb37c5",
+   "9ca39704d7"
   ],
   "HP": [
    "04d85a34cd",
@@ -7254,7 +7281,8 @@
    "13b01faa61",
    "1da9a954bb",
    "4c6d59dea4",
-   "87f032bea1"
+   "87f032bea1",
+   "d1118560fe"
   ],
   "Stripe": [
    "1927d05dd3",
@@ -10381,6 +10409,10 @@
     "d": "2026-12-23",
     "t": "Sr Solutions Architect, Media Enablement Team"
    },
+   "10636033": {
+    "d": "2026-12-26",
+    "t": "Agency Development Manager, Large Customer Sales, Amazon Ads"
+   },
    "10636345": {
     "d": "2026-12-24",
     "t": "Account Manager, SL, Account Manager, SL"
@@ -10409,6 +10441,10 @@
     "d": "2026-12-24",
     "t": "Associate Business Developer, Amazon Freight"
    },
+   "10637134": {
+    "d": "2026-12-26",
+    "t": "Channel Team Lead, Amazon Hub Delivery"
+   },
    "10637147": {
     "d": "2026-12-25",
     "t": "EasyShip \u30d7\u30ed\u30b0\u30e9\u30e0\u30b5\u30dd\u30fc\u30c8\u30b9\u30da\u30b7\u30e3\u30ea\u30b9\u30c8, Easy Ship, AMZL"
@@ -10421,6 +10457,10 @@
     "d": "2026-12-25",
     "t": "\u30102025-2027\u5e74\u5352 | \u6b63\u793e\u54e1\u3011Associate Forward Deployed Engineer, AWS"
    },
+   "10637219": {
+    "d": "2026-12-26",
+    "t": "\uff08\u969c\u304c\u3044\u8005\u63a1\u7528\uff09\u3010\u5951\u7d04\u793e\u54e1\u3011\u30e1\u30f3\u30c6\u30ca\u30f3\u30b9\u30a2\u30b7\u30b9\u30bf\u30f3\u30c8\uff08\u4e8b\u52d9\u7cfb\u8077\u30fb\u7269\u6d41\u8a2d\u5099\u30e1\u30f3\u30c6\u30ca\u30f3\u30b9\u30b9\u30bf\u30c3\u30d5\uff09\uff08\u52e4\u52d9\u5730\uff1a\u6d41\u5c71\u304a\u304a\u305f\u304b\u306e\u68ee\uff09"
+   },
    "10637345": {
     "d": "2026-12-25",
     "t": "Senior FDE Manager,  AWS Forward Deployed Engineering"
@@ -10428,6 +10468,14 @@
    "10637347": {
     "d": "2026-12-25",
     "t": "Senior AI/ML Sales Specialist, Central Government, Public Sector., AI and Specialist Sales - UK Public Sector"
+   },
+   "10637596": {
+    "d": "2026-12-26",
+    "t": "Technical Customer Support Associate (Spanish), Ring"
+   },
+   "10637614": {
+    "d": "2026-12-26",
+    "t": "\u30102029\u5e74\u5352 | \u30a4\u30f3\u30bf\u30fc\u30f3\u30b7\u30c3\u30d7\u3011Construction Manager Intern"
    },
    "3087178": {
     "d": "2026-12-08",
@@ -15194,6 +15242,10 @@
    "25388": {
     "d": "2026-12-18",
     "t": "Channel Account Manager (Service Provider) - Tokyo/Nagoya/Osaka"
+   },
+   "25511": {
+    "d": "2026-12-26",
+    "t": "Inside Regional Account Manager (Public Sector) - Tokyo"
    }
   },
   "Gartner": {
@@ -18395,6 +18447,10 @@
    "https://careers.servicenow.com/jobs/jbr0006129/senior-solution-consultant-core-business-workflow/": {
     "d": "2026-12-24",
     "t": "Senior Solution Consultant - Core Business Workflow"
+   },
+   "https://careers.servicenow.com/jobs/jbr0006129/senior-solution-consultant-exos/": {
+    "d": "2026-12-26",
+    "t": "Senior Solution Consultant - Exos"
    },
    "https://careers.servicenow.com/jobs/jbr0006236/senior-solution-sales-executive-exos/": {
     "d": "2026-12-25",
