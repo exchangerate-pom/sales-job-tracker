@@ -1836,7 +1836,11 @@
    "3ab1f3dfca",
    "b50f672c65",
    "971d276832",
-   "bab24692f4"
+   "bab24692f4",
+   "cc8652cee7",
+   "934e6c5d50",
+   "85ac09af82",
+   "23817b5b57"
   ],
   "Criteo": [
    "f6e3abfb1a",
@@ -3152,7 +3156,8 @@
    "1f2852940d",
    "6c60bd0af0",
    "0ee9f86667",
-   "6ad9c7715a"
+   "6ad9c7715a",
+   "99fd647f03"
   ],
   "Kong": [
    "2d18106ed4",
@@ -3784,7 +3789,10 @@
    "2c6ad990b4",
    "120c63c820",
    "d0418b93c6",
-   "214561cbe3"
+   "214561cbe3",
+   "f8004b7c60",
+   "44c088fa2e",
+   "791ce3e8a1"
   ],
   "SAP": [
    "050f70b236",
@@ -3902,7 +3910,8 @@
    "90359f6588",
    "dbb98bbccd",
    "dcb0da6942",
-   "83c8acfdaa"
+   "83c8acfdaa",
+   "77d37e8d2a"
   ],
   "Sensata Technologies": [
    "72b2ae36da",
@@ -4263,442 +4272,442 @@
  "health": {
   "ABBYY": {
    "fails": 0,
-   "last_ok": "2027-01-01",
+   "last_ok": "2027-01-02",
    "raw": 31
   },
   "AMD": {
-   "fails": 15,
+   "fails": 16,
    "last_ok": "2026-12-17",
    "raw": 79
   },
   "AWS": {
    "fails": 0,
-   "last_ok": "2027-01-01",
-   "raw": 1446
+   "last_ok": "2027-01-02",
+   "raw": 1444
   },
   "Accenture": {
-   "fails": 29,
+   "fails": 30,
    "last_ok": null,
    "raw": 0
   },
   "Acronis": {
    "fails": 0,
-   "last_ok": "2027-01-01",
+   "last_ok": "2027-01-02",
    "raw": 13
   },
   "Adyen": {
-   "fails": 1,
+   "fails": 2,
    "last_ok": "2026-12-31",
    "raw": 190
   },
   "Airwallex": {
    "fails": 0,
-   "last_ok": "2027-01-01",
+   "last_ok": "2027-01-02",
    "raw": 14
   },
   "AlphaSense": {
    "fails": 0,
-   "last_ok": "2027-01-01",
+   "last_ok": "2027-01-02",
    "raw": 154
   },
   "Alteryx": {
    "fails": 0,
-   "last_ok": "2027-01-01",
+   "last_ok": "2027-01-02",
    "raw": 44
   },
   "Anthropic": {
    "fails": 0,
-   "last_ok": "2027-01-01",
+   "last_ok": "2027-01-02",
    "raw": 13
   },
   "Apple": {
    "fails": 0,
-   "last_ok": "2027-01-01",
+   "last_ok": "2027-01-02",
    "raw": 144
   },
   "Arista": {
-   "fails": 29,
+   "fails": 30,
    "last_ok": null,
    "raw": 0
   },
   "Autodesk": {
    "fails": 0,
-   "last_ok": "2027-01-01",
+   "last_ok": "2027-01-02",
    "raw": 17
   },
   "AvePoint": {
    "fails": 0,
-   "last_ok": "2027-01-01",
+   "last_ok": "2027-01-02",
    "raw": 10
   },
   "Brandwatch": {
    "fails": 0,
-   "last_ok": "2027-01-01",
+   "last_ok": "2027-01-02",
    "raw": 1
   },
   "Broadcom": {
-   "fails": 17,
+   "fails": 18,
    "last_ok": "2026-12-15",
    "raw": 533
   },
   "ByteDance": {
-   "fails": 29,
+   "fails": 30,
    "last_ok": null,
    "raw": 0
   },
   "Check Point": {
-   "fails": 29,
+   "fails": 30,
    "last_ok": null,
    "raw": 0
   },
   "Cisco": {
    "fails": 0,
-   "last_ok": "2027-01-01",
+   "last_ok": "2027-01-02",
    "raw": 80
   },
   "Cloudera": {
-   "fails": 17,
+   "fails": 18,
    "last_ok": "2026-12-15",
    "raw": 47
   },
   "Cloudflare": {
    "fails": 0,
-   "last_ok": "2027-01-01",
+   "last_ok": "2027-01-02",
    "raw": 531
   },
   "Cognizant": {
    "fails": 0,
-   "last_ok": "2027-01-01",
+   "last_ok": "2027-01-02",
    "raw": 52
   },
   "Cohesity": {
-   "fails": 29,
+   "fails": 30,
    "last_ok": null,
    "raw": 0
   },
   "Couchbase": {
-   "fails": 29,
+   "fails": 30,
    "last_ok": null,
    "raw": 0
   },
   "Criteo": {
    "fails": 0,
-   "last_ok": "2027-01-01",
+   "last_ok": "2027-01-02",
    "raw": 3
   },
   "CrowdStrike": {
    "fails": 0,
-   "last_ok": "2027-01-01",
+   "last_ok": "2027-01-02",
    "raw": 12
   },
   "Cursor": {
-   "fails": 29,
+   "fails": 30,
    "last_ok": null,
    "raw": 0
   },
   "DXC": {
    "fails": 0,
-   "last_ok": "2027-01-01",
+   "last_ok": "2027-01-02",
    "raw": 26
   },
   "Databricks": {
    "fails": 0,
-   "last_ok": "2027-01-01",
+   "last_ok": "2027-01-02",
    "raw": 23
   },
   "Datadog": {
    "fails": 0,
-   "last_ok": "2027-01-01",
+   "last_ok": "2027-01-02",
    "raw": 18
   },
   "Deel": {
    "fails": 0,
-   "last_ok": "2027-01-01",
+   "last_ok": "2027-01-02",
    "raw": 1
   },
   "Dell": {
    "fails": 0,
-   "last_ok": "2027-01-01",
-   "raw": 557
+   "last_ok": "2027-01-02",
+   "raw": 551
   },
   "DevRev": {
-   "fails": 29,
+   "fails": 30,
    "last_ok": null,
    "raw": 0
   },
   "DocuSign": {
-   "fails": 15,
+   "fails": 16,
    "last_ok": "2026-12-17",
    "raw": 160
   },
   "Dynatrace": {
    "fails": 0,
-   "last_ok": "2027-01-01",
+   "last_ok": "2027-01-02",
    "raw": 88
   },
   "ElevenLabs": {
    "fails": 0,
-   "last_ok": "2027-01-01",
+   "last_ok": "2027-01-02",
    "raw": 1
   },
   "Ensign": {
-   "fails": 0,
+   "fails": 1,
    "last_ok": "2027-01-01",
    "raw": 33
   },
   "Equinix": {
    "fails": 0,
-   "last_ok": "2027-01-01",
-   "raw": 90
+   "last_ok": "2027-01-02",
+   "raw": 35
   },
   "Everpure": {
    "fails": 0,
-   "last_ok": "2027-01-01",
+   "last_ok": "2027-01-02",
    "raw": 451
   },
   "ExpressVPN": {
-   "fails": 29,
+   "fails": 30,
    "last_ok": null,
    "raw": 0
   },
   "Finastra": {
-   "fails": 0,
+   "fails": 1,
    "last_ok": "2027-01-01",
    "raw": 4
   },
   "Firmable": {
    "fails": 0,
-   "last_ok": "2027-01-01",
+   "last_ok": "2027-01-02",
    "raw": 4
   },
   "Fortinet": {
    "fails": 0,
-   "last_ok": "2027-01-01",
+   "last_ok": "2027-01-02",
    "raw": 1088
   },
   "Gartner": {
    "fails": 0,
-   "last_ok": "2027-01-01",
-   "raw": 16
+   "last_ok": "2027-01-02",
+   "raw": 17
   },
   "Gong": {
    "fails": 0,
-   "last_ok": "2027-01-01",
+   "last_ok": "2027-01-02",
    "raw": 63
   },
   "Google": {
    "fails": 0,
-   "last_ok": "2027-01-01",
+   "last_ok": "2027-01-02",
    "raw": 12
   },
   "HP": {
    "fails": 0,
-   "last_ok": "2027-01-01",
+   "last_ok": "2027-01-02",
    "raw": 59
   },
   "HPE": {
    "fails": 0,
-   "last_ok": "2027-01-01",
+   "last_ok": "2027-01-02",
    "raw": 81
   },
   "Hitachi Solutions": {
-   "fails": 29,
+   "fails": 30,
    "last_ok": null,
    "raw": 0
   },
   "HubSpot": {
    "fails": 0,
-   "last_ok": "2027-01-01",
+   "last_ok": "2027-01-02",
    "raw": 35
   },
   "IBM": {
    "fails": 0,
-   "last_ok": "2027-01-01",
+   "last_ok": "2027-01-02",
    "raw": 39
   },
   "Infor": {
    "fails": 0,
-   "last_ok": "2027-01-01",
+   "last_ok": "2027-01-02",
    "raw": 13
   },
   "Intel": {
    "fails": 0,
-   "last_ok": "2027-01-01",
+   "last_ok": "2027-01-02",
    "raw": 167
   },
   "Kong": {
    "fails": 0,
-   "last_ok": "2027-01-01",
+   "last_ok": "2027-01-02",
    "raw": 139
   },
   "Kpler": {
    "fails": 0,
-   "last_ok": "2027-01-01",
+   "last_ok": "2027-01-02",
    "raw": 77
   },
   "Meta": {
    "fails": 0,
-   "last_ok": "2027-01-01",
+   "last_ok": "2027-01-02",
    "raw": 66
   },
   "Microsoft": {
    "fails": 0,
-   "last_ok": "2027-01-01",
+   "last_ok": "2027-01-02",
    "raw": 67
   },
   "Mistral": {
    "fails": 0,
-   "last_ok": "2027-01-01",
+   "last_ok": "2027-01-02",
    "raw": 293
   },
   "MongoDB": {
    "fails": 0,
-   "last_ok": "2027-01-01",
+   "last_ok": "2027-01-02",
    "raw": 10
   },
   "NiCE": {
    "fails": 0,
-   "last_ok": "2027-01-01",
+   "last_ok": "2027-01-02",
    "raw": 3
   },
   "Nutanix": {
-   "fails": 29,
+   "fails": 30,
    "last_ok": null,
    "raw": 0
   },
   "Okta": {
    "fails": 0,
-   "last_ok": "2027-01-01",
+   "last_ok": "2027-01-02",
    "raw": 65
   },
   "OpenAI": {
    "fails": 0,
-   "last_ok": "2027-01-01",
+   "last_ok": "2027-01-02",
    "raw": 47
   },
   "Oracle": {
    "fails": 0,
-   "last_ok": "2027-01-01",
+   "last_ok": "2027-01-02",
    "raw": 3
   },
   "Palo Alto Networks": {
    "fails": 0,
-   "last_ok": "2027-01-01",
+   "last_ok": "2027-01-02",
    "raw": 34
   },
   "Postman": {
    "fails": 0,
-   "last_ok": "2027-01-01",
+   "last_ok": "2027-01-02",
    "raw": 50
   },
   "Red Hat": {
-   "fails": 17,
+   "fails": 18,
    "last_ok": "2026-12-15",
    "raw": 147
   },
   "Redis": {
    "fails": 0,
-   "last_ok": "2027-01-01",
+   "last_ok": "2027-01-02",
    "raw": 2
   },
   "Revolut": {
    "fails": 0,
-   "last_ok": "2027-01-01",
+   "last_ok": "2027-01-02",
    "raw": 12
   },
   "SAP": {
    "fails": 0,
-   "last_ok": "2027-01-01",
+   "last_ok": "2027-01-02",
    "raw": 104
   },
   "SAS": {
-   "fails": 29,
+   "fails": 30,
    "last_ok": null,
    "raw": 0
   },
   "Salesforce": {
-   "fails": 29,
+   "fails": 30,
    "last_ok": null,
    "raw": 0
   },
   "Sensata Technologies": {
-   "fails": 8,
+   "fails": 9,
    "last_ok": "2026-12-24",
    "raw": 142
   },
   "SentinelOne": {
    "fails": 0,
-   "last_ok": "2027-01-01",
+   "last_ok": "2027-01-02",
    "raw": 5
   },
   "ServiceNow": {
    "fails": 0,
-   "last_ok": "2027-01-01",
+   "last_ok": "2027-01-02",
    "raw": 41
   },
   "Silverfort": {
    "fails": 0,
-   "last_ok": "2027-01-01",
+   "last_ok": "2027-01-02",
    "raw": 29
   },
   "Snowflake": {
    "fails": 0,
-   "last_ok": "2027-01-01",
+   "last_ok": "2027-01-02",
    "raw": 80
   },
   "Stripe": {
    "fails": 0,
-   "last_ok": "2027-01-01",
+   "last_ok": "2027-01-02",
    "raw": 108
   },
   "TD SYNNEX": {
    "fails": 0,
-   "last_ok": "2027-01-01",
+   "last_ok": "2027-01-02",
    "raw": 23
   },
   "Twilio": {
    "fails": 0,
-   "last_ok": "2027-01-01",
+   "last_ok": "2027-01-02",
    "raw": 11
   },
   "Veeam": {
    "fails": 0,
-   "last_ok": "2027-01-01",
+   "last_ok": "2027-01-02",
    "raw": 11
   },
   "Verkada": {
    "fails": 0,
-   "last_ok": "2027-01-01",
+   "last_ok": "2027-01-02",
    "raw": 367
   },
   "Visa": {
    "fails": 0,
-   "last_ok": "2027-01-01",
+   "last_ok": "2027-01-02",
    "raw": 52
   },
   "Wise": {
    "fails": 0,
-   "last_ok": "2027-01-01",
+   "last_ok": "2027-01-02",
    "raw": 18
   },
   "Wiz": {
    "fails": 0,
-   "last_ok": "2027-01-01",
+   "last_ok": "2027-01-02",
    "raw": 1
   },
   "Workday": {
    "fails": 0,
-   "last_ok": "2027-01-01",
+   "last_ok": "2027-01-02",
    "raw": 6
   },
   "Zendesk": {
-   "fails": 17,
+   "fails": 18,
    "last_ok": "2026-12-15",
    "raw": 139
   },
   "Zscaler": {
    "fails": 0,
-   "last_ok": "2027-01-01",
+   "last_ok": "2027-01-02",
    "raw": 5
   }
  },
@@ -5590,7 +5599,10 @@
    "792dd983a6",
    "861edf7771",
    "2dee41147a",
-   "82bc381e83"
+   "82bc381e83",
+   "4fdc1fd8a0",
+   "315116d4db",
+   "12c7a71bbc"
   ],
   "DXC": [
    "9336744c4f",
@@ -6539,7 +6551,8 @@
    "b5ae9e6bba",
    "b0617121ec",
    "28b50c35ad",
-   "55db614bd3"
+   "55db614bd3",
+   "3fae8b179a"
   ],
   "Postman": [
    "09f39fa808",
@@ -7363,7 +7376,10 @@
    "65667870e8",
    "cd412853ec",
    "b469aa0667",
-   "113f20d0ef"
+   "113f20d0ef",
+   "d8412480ed",
+   "ab4f889b89",
+   "845ce17595"
   ],
   "Silverfort": [
    "64598f62d2",
@@ -12164,6 +12180,10 @@
     "d": "2026-12-08",
     "t": "AI Go-to-Market Leader, UK & Ireland"
    },
+   "https://careers.cognizant.com/global-en/jobs/00069841261/cyber-resilience-architect-mfx/": {
+    "d": "2027-01-02",
+    "t": "Cyber-Resilience Architect (M/F/X)"
+   },
    "https://careers.cognizant.com/global-en/jobs/00069900634/sme-pharmacovigilance/": {
     "d": "2026-12-24",
     "t": "SME-Pharmacovigilance"
@@ -12292,6 +12312,10 @@
     "d": "2026-12-08",
     "t": "SAP AP & OpenText VIM Senior Consultant"
    },
+   "https://careers.cognizant.com/global-en/jobs/00070964061/service-delivery-manager-dmf/": {
+    "d": "2027-01-02",
+    "t": "Service Delivery Manager (d/m/f)"
+   },
    "https://careers.cognizant.com/global-en/jobs/00070984171/plant-infrastructure-lead/": {
     "d": "2026-12-08",
     "t": "Plant Infrastructure Lead"
@@ -12303,6 +12327,10 @@
    "https://careers.cognizant.com/global-en/jobs/00071007141/service-line-sales-specialist-enterprise-integration-process-orchestration-eipo-united-kingdom/": {
     "d": "2026-12-08",
     "t": "Service Line Sales Specialist \u2013 Enterprise Integration & Process Orchestration (EIPO) - United Kingdom"
+   },
+   "https://careers.cognizant.com/global-en/jobs/00071043231/service-line-specialist-sap-germany-fdm/": {
+    "d": "2027-01-02",
+    "t": "Service Line Specialist - SAP - Germany (f/d/m)"
    },
    "https://careers.cognizant.com/global-en/jobs/00071043301/service-line-specialist-sap-uk/": {
     "d": "2026-12-08",
@@ -12603,6 +12631,10 @@
    "https://careers.cognizant.com/global-en/jobs/00071769221/solution-architect-kmu-homeland-security-group/": {
     "d": "2026-12-23",
     "t": "Solution Architect KMU - Homeland Security Group"
+   },
+   "https://careers.cognizant.com/global-en/jobs/20000392815/software-engineer/": {
+    "d": "2027-01-02",
+    "t": "Software Engineer"
    },
    "https://careers.cognizant.com/global-en/jobs/45724/maps-reporting-specialist-with-spanish-language/": {
     "d": "2026-12-11",
@@ -20218,6 +20250,10 @@
     "d": "2026-12-16",
     "t": "Senior Software Engineer - Wise Platform"
    },
+   "https://wise.jobs/job/compliance-manager-policy-and-governance-apac-in-hyderabad-jid-4689": {
+    "d": "2027-01-02",
+    "t": "Treasury Operations Senior Team Lead"
+   },
    "https://wise.jobs/job/compliance-manager-policy-and-governance-apac-in-hyderabad-jid-4691": {
     "d": "2027-01-01",
     "t": "Compliance Manager - Issue Management & Oversight - APAC"
@@ -20285,6 +20321,10 @@
    "https://wise.jobs/job/engineering-lead-wise-for-enterprise-in-london-jid-3755": {
     "d": "2026-12-15",
     "t": "Engineering Lead - Business Operations Tooling"
+   },
+   "https://wise.jobs/job/engineering-manager-apac-kyc-and-onboarding-in-hyderabad-jid-4517": {
+    "d": "2027-01-02",
+    "t": "Treasury Operations Senior Team Lead"
    },
    "https://wise.jobs/job/financial-crime-reporting-specialist-in-tallinn-jid-4684": {
     "d": "2026-12-23",
